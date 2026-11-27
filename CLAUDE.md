@@ -8,13 +8,14 @@ Les sections B à G ci-dessous sont recopiées intégralement depuis `prompts/00
 1. [Phases et statuts](#phases-et-statuts)
 2. [Décisions validées en phase 00](#décisions-validées-en-phase-00)
 3. [Décisions validées en phase 01](#décisions-validées-en-phase-01)
-4. [Repères du dépôt](#repères-du-dépôt)
-5. [B. Le projet](#b-le-projet)
-6. [C. Les deux références, décrites plan par plan](#c-les-deux-références-décrites-plan-par-plan)
-7. [D. Direction artistique (obligatoire)](#d-direction-artistique-obligatoire)
-8. [E. Plan du site et chapitres (ordre réel d'affichage)](#e-plan-du-site-et-chapitres-ordre-réel-daffichage)
-9. [F. Contenu (source unique)](#f-contenu-source-unique)
-10. [G. Technique, conventions, budgets, skills et règles de travail](#g-technique-conventions-budgets-skills-et-règles-de-travail)
+4. [Décisions validées en phase 02](#décisions-validées-en-phase-02)
+5. [Repères du dépôt](#repères-du-dépôt)
+6. [B. Le projet](#b-le-projet)
+7. [C. Les deux références, décrites plan par plan](#c-les-deux-références-décrites-plan-par-plan)
+8. [D. Direction artistique (obligatoire)](#d-direction-artistique-obligatoire)
+9. [E. Plan du site et chapitres (ordre réel d'affichage)](#e-plan-du-site-et-chapitres-ordre-réel-daffichage)
+10. [F. Contenu (source unique)](#f-contenu-source-unique)
+11. [G. Technique, conventions, budgets, skills et règles de travail](#g-technique-conventions-budgets-skills-et-règles-de-travail)
 
 ## Phases et statuts
 
@@ -24,7 +25,7 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 |---|---|---|---|
 | 00 | Mise en place du projet | validée (07/11/2026) | prompts/00-mise-en-place.md · prompts/00-reponses-validation.md |
 | 01 | Direction artistique | validée (08/11/2026) | prompts/01-direction-artistique.md · prompts/01-reponses-plan.md · prompts/01-reponses-validation.md |
-| 02 | Avatar | à faire | |
+| 02 | Avatar | validée (27/11/2026) | prompts/02-avatar.md · prompts/02-consignes-prealables.md · prompts/02-reponses-plan.md · prompts/02-etape-f.md · prompts/02-reponses-validation.md (et les autres prompts/02-*.md) |
 | 03 | Scènes 3D Blender | à faire | |
 | 04 | Base du site et loader | à faire | |
 | 05 | Entrée cinématique | à faire | |
@@ -59,7 +60,21 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 - Typographie française (apostrophe ’, espaces insécables avant « : ; ! ? » et entre un nombre et son unité) posée à l'affichage par une seule fonction testée ; les fichiers de `content/` gardent l'apostrophe droite.
 - Textes : les corrections de la section 13 sont appliquées dans `content/fr` et `content/en` (pluriel ICU, bouton « FR / EN », nouvelles clés, crédit honnête). En anglais, « Background » reste pour le parcours ; « Context » sert seulement au contexte d'un projet.
 - General Sans (licence ITF) : pas de fichier de police dans le dépôt ; chargement par Fontshare. Geist Mono : paquet `geist` (SIL OFL 1.1).
-- Le projet doit quitter OneDrive avant la phase 04.
+- Le projet a quitté OneDrive : il est dans `C:\dev\portfolio` depuis le 08/11/2026 (déplacé avant la phase 02).
+
+## Décisions validées en phase 02
+
+- Mobilier assis pour les phases 03 et 07 (validé le 27/11/2026), à la place de l'assise à 0,48 m, du plateau à 0,75 m et du clavier à 0,76 m du brief de la phase 02 : assise 0,315 m · plateau 0,655 m · dessus du clavier 0,705 m · bord du bureau à 0,45 m devant le centre de l'assise · clavier centré à 0,117 m du bord. Avec ces valeurs, les pieds touchent le sol et les doigts sont au-dessus des touches, sans retouche des animations. Décalages de racine depuis `ANCHOR_SEAT` : `blender/avatar-offsets.json` (`assise`).
+- Modèles : `public/models/avatar.glb` (intérieur, 52 os, 9 clips : idle, wave, standToSit, sitIdle, typing, sitToType, typeToSit, walk, waveSeated), `avatar-coat.glb` (en manteau, 34 os, walk et idle), `coat.glb` (manteau sur cintre, statique, origine au bout du crochet, à poser sur `ANCHOR_COAT`). waveSeated se joue par-dessus sitIdle.
+- walk est sur place : la racine avance à 1,22 m/s pendant le clip (phase 05).
+- standToSit recule de 0,42 m en s'asseyant : il a son propre décalage de racine et finit dans la pose de sitIdle.
+- Extérieur : pouce et index seulement (34 os), l'avatar en manteau ne fait que marcher et respirer, vu de loin ; bras écartés de 7° pour ne pas entrer dans le manteau.
+- Lunettes enfants de l'os Head ; montre pondérée sur l'os LeftHand seul.
+- Suivi de la souris : os Neck et Head (répartition et limites dans `avatar-offsets.json`), amorti indépendant de la fréquence d'images (`dev/lib/suivi-tete.mjs`).
+- Mains : main stylisée du pack « Human Base Meshes » de Blender Studio (CC0), mise aux mesures de Kerem ; source et empreintes dans `blender/sources.json`. Rig sur Mixamo en Standard Skeleton (65), avec doigts.
+- Poster de secours : `public/images/avatar-poster.webp` (1 600 × 1 000, 17,6 Ko) ; texte alternatif dans `content/*/ui.json` → `secours.posterAvatar`.
+- Dans Git : `blender/avatar.blend` (3,3 Mo, sans les sources haute définition), les rendus de l'avatar seul, les captures (`making-of/phase-02/angles/`), les vidéos en VP9. Hors Git : `blender/mixamo/`, `blender/export/`, `blender/source/` et les dossiers `brut/` (dont toute planche qui montre une photo ou une image stylisée).
+- Mention à ajouter sur le site plus tard, avec l'accord de Kerem : « avatar généré par IA avec Tencent HY 3D, à partir d'images IA, puis retravaillé dans Blender ».
 
 ## Repères du dépôt
 
@@ -69,9 +84,13 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 - `making-of/phase-XX/` : captures avant, intermédiaires, après. `making-of/notes.md` : une entrée par phase.
 - `design/` : sources de vérité de la DA (`tokens.css`, `motion.json`, `ambiance.json`) et la page de référence `direction-artistique.html`, assemblée depuis `design/src/` par `npm run da:build`.
 - `scripts/da-*.mjs` : assemblage et vérifications de la page DA (captures, ambre, focus, axe, ambiances, mouvement, archive). Tests : `npm test` (Vitest).
+- `blender/` : `avatar.blend` (avatars, rigs, mobilier de test), `avatar-offsets.json` (décalages de racine, mobilier, os du suivi, marche), `sources.json` (assets tiers et licences), `textures/` et `renders/`. Hors Git : `mixamo/` (fichiers bruts de Mixamo), `export/`, `source/`.
+- `public/models/` : `avatar.glb`, `avatar-coat.glb`, `coat.glb` ; `public/images/avatar-poster.webp`.
+- `scripts/avatar/` : scripts Python (dans Blender ou par `py`) de la phase 02 ; `scripts/avatar-optimiser.mjs` (`npm run avatar:optimiser`, gltf-transform et tableau des budgets) et `scripts/avatar-captures.mjs` (`npm run avatar:captures`).
+- `dev/avatar-viewer.html` : visionneuse locale de l'avatar (three.js par importmap), à servir depuis la racine ; `dev/lib/suivi-tete.mjs` et ses tests.
 - `references/photos/` : photos de Kerem. Ne jamais modifier. `references/stylise/` : planches stylisées déposées par Kerem (avatar, extérieur, intérieur, manteau). Ne jamais modifier.
 - `.claude/` : skills, agents, commandes, règles ECC copiés depuis github.com/krm3z/Lelon (282 skills, 71 agents, 98 commandes au 07/11/2026). Règles ECC : `.claude/rules/ecc/` garde common, python, react, typescript, web. Skills du compte : site-3d-immersif, mentor-data, dataviz, deep-research, etc.
-- Environnement : Windows 11, PowerShell. Node 26, npm 11, git 2.56, gh 2.103 connecté au compte krm3z.
+- Environnement : Windows 11, PowerShell. Node 26, npm 11, git 2.56, gh 2.103 connecté au compte krm3z. Dossier du projet : `C:\dev\portfolio`. Blender 5.2.3 LTS (addon MCP 0.5.0). Python 3.14 par la commande `py` (dans Git Bash, `python` pointe vers le raccourci du Microsoft Store) ; uv 0.13. Outils de la phase 02 : `.venv/` à la racine (hors Git ; rembg, Pillow, numpy ; versions dans `scripts/avatar/requirements.txt`) ; `@gltf-transform/cli` 4.5.1 et `sharp` 0.35.5 (dépendances de développement).
 
 ---
 

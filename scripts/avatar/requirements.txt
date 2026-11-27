@@ -1,0 +1,9 @@
+# Phase 02 · outils Python de l'avatar (préparation des photos, texture grise).
+# Installation (PowerShell, depuis la racine du projet) :
+#   py -m venv .venv
+#   .venv\Scripts\python -m pip install -r scripts/avatar/requirements.txt
+# Versions installées et vérifiées le 08/11/2026 avec Python 3.14.2.
+rembg[cpu]==2.0.87
+onnxruntime==1.31.1
+pillow==13.0.0
+numpy==2.5.4

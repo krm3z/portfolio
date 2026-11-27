@@ -1,0 +1,8 @@
+Arrêt V2 :
+1. D'abord, remets references/stylise/exterieur-face.png en état : la photo de voiture rouge vient d'une erreur de ma commande PowerShell. Remplace-la par ma face retouchée, depuis ta copie dans making-of/phase-02/brut/exterieur-retouches/.
+2. Tes notes de ressemblance sont validées. On refait la tête seule, comme tu le proposes. Les 3 nouvelles vues Gemini sont dans references/stylise/ : tete-face, tete-gauche et tete-dos (buste tête et épaules, sans lunettes, visage rond aux joues pleines, nez court et arrondi, barbe de quelques jours et fine moustache, mèche qui retombe devant). Contrôle leur cohérence (échelle, hauteur des yeux, du menton et du col entre les vues), prépare-les dans stylise-prepare avec le même cadrage, et fais le miroir droit (tete-droite-miroir). Puis donne-moi le feu vert pour 2 générations : tete-v1 (face, gauche, dos) et tete-v2 (+ droite miroir).
+3. La tête retenue sera greffée sur les deux corps (intérieur v1 et extérieur), avec les lunettes et le cou réajustés (le cou actuel est trop long).
+4. En plus : si la génération rate encore la barbe et la moustache, peins-les dans la texture grise (gris plus foncé, flou doux, style argile). Fonce la peau d'un cran pour qu'elle ne se confonde plus avec la chemise (cibles #C9C6C0 pour la peau, #E4E3DF pour la chemise).
+5. Le corps plus mince que sur mes photos me va : sur les photos, mon t-shirt me grossissait.
+6. J'ai bien reçu le feu vert pour avatar-exterieur-v3 et v4 : je les lance pendant que tu prépares les vues de la tête.
+Si ma limite d'utilisation risque d'être atteinte : termine la section en cours, enregistre tout sur le disque et écris où tu en es dans making-of/notes.md avant de t'arrêter.

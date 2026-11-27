@@ -145,7 +145,8 @@
   },
   "secours": {
     "sansWebgl": "Your browser can't display the 3D. All the content is still available below.",
-    "mouvementReduit": "Animations reduced to match your system settings."
+    "mouvementReduit": "Animations reduced to match your system settings.",
+    "posterAvatar": "Kerem Uysal as a grey clay figurine, seated, in three-quarter view, wearing his glasses"
   },
   "erreur404": {
     "titre": "Page not found",

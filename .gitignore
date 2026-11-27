@@ -37,6 +37,18 @@ making-of/**/brut/
 # Photos personnelles : non publiées tant que Kerem ne l'a pas validé
 references/photos/
 references/stylise/
+# Phase 02 : vues dérivées des images stylisées (miroirs), même règle
+references/stylise-prepare/
+
+# Phase 02 : fichiers intermédiaires de l'avatar (essais générés, FBX Mixamo, exports, cuissons)
+blender/source/
+blender/mixamo/
+blender/export/
+blender/bake/
+
+# Phase 02 : environnement Python local (rembg, Pillow, numpy)
+.venv/
+__pycache__/
 
 # Systèmes et éditeurs
 .DS_Store

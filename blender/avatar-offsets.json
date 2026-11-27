@@ -1,0 +1,220 @@
+{
+  "phase": "02 · avatar",
+  "date": "2026-11-27",
+  "conventions": {
+    "unites": "mètres, secondes ; 30 images par seconde",
+    "blender": "Z vers le haut ; l'avatar regarde -Y ; sa gauche est +X",
+    "threejs": "Y vers le haut ; conversion : (x, y, z) de Blender = (x, z, -y) de three.js ; l'avatar y regarde +Z",
+    "racine": "origine de l'armature : au sol, entre les pieds, sous les hanches (pose de repos)",
+    "decalage_racine": "position de la racine de l'avatar par rapport à l'ancre (ANCHOR_SEAT), pendant le clip"
+  },
+  "clips": {
+    "avatar.glb": {
+      "idle": {
+        "duree_s": 7.07,
+        "images": 213,
+        "boucle": true
+      },
+      "wave": {
+        "duree_s": 0.7,
+        "images": 22,
+        "boucle": true,
+        "note": "coucou debout, bras droit"
+      },
+      "standToSit": {
+        "duree_s": 2.7,
+        "images": 82,
+        "boucle": false
+      },
+      "sitIdle": {
+        "duree_s": 5.6,
+        "images": 169,
+        "boucle": true
+      },
+      "typing": {
+        "duree_s": 14.3,
+        "images": 430,
+        "boucle": true
+      },
+      "sitToType": {
+        "duree_s": 1.43,
+        "images": 44,
+        "boucle": false,
+        "note": "transition sitIdle → typing (section Compétences)"
+      },
+      "typeToSit": {
+        "duree_s": 1.07,
+        "images": 33,
+        "boucle": false,
+        "note": "transition typing → sitIdle"
+      },
+      "walk": {
+        "duree_s": 1.27,
+        "images": 39,
+        "boucle": true,
+        "note": "sur place"
+      },
+      "waveSeated": {
+        "duree_s": 0.7,
+        "images": 22,
+        "boucle": true,
+        "note": "bras droit de wave seul (épaule, bras, avant-bras, main, doigts), à jouer par-dessus sitIdle"
+      }
+    },
+    "avatar-coat.glb": {
+      "walk": {
+        "duree_s": 1.27,
+        "images": 39,
+        "boucle": true,
+        "note": "sur place"
+      },
+      "idle": {
+        "duree_s": 7.2,
+        "images": 217,
+        "boucle": true
+      }
+    }
+  },
+  "os": {
+    "noms": "sans préfixe « mixamorig: », identiques dans Blender et dans three.js (aucun caractère retiré par PropertyBinding)",
+    "suivi_souris": {
+      "cou": "Neck",
+      "tete": "Head",
+      "haut_du_dos": "Spine2",
+      "repartition": {
+        "Neck": 0.4,
+        "Head": 0.6
+      },
+      "limites_deg": {
+        "gauche_droite": 35,
+        "haut_bas": 20
+      }
+    },
+    "avatar.glb": {
+      "nombre": 52,
+      "doigts": "pouce, index, majeur, annulaire, auriculaire (3 os chacun)"
+    },
+    "avatar-coat.glb": {
+      "nombre": 34,
+      "doigts": "pouce et index seulement (l'auto-rig de Mixamo n'a pas repéré les trois autres sur la main de 799 triangles)"
+    },
+    "lunettes": "enfant de l'os Head (rigide)",
+    "montre": "poids pris sur la peau du poignet gauche : os LeftHand"
+  },
+  "marche": {
+    "vitesse_m_s": 1.223,
+    "longueur_cycle_m": 1.55,
+    "duree_cycle_s": 1.267,
+    "sur_place": true,
+    "note": "Mixamo a rendu Walking avec son avance ; elle est retirée des hanches. Pour que les pieds ne glissent pas, déplacer la racine à 1,22 m/s pendant walk (phase 05)."
+  },
+  "assise": {
+    "mesures_animation": {
+      "dessous_des_cuisses_z": 0.315,
+      "hanches_z_assis": 0.486,
+      "genoux_z_max": 0.56,
+      "paumes_typing_z_min": 0.671,
+      "bouts_des_doigts_typing_z_min": 0.73,
+      "bouts_des_doigts_typing_devant_le_centre_assise": 0.567,
+      "mains_sitIdle_devant_le_centre_assise_max": 0.442,
+      "note": "mesuré pieds au sol, racine à l'origine, hanches 5 cm en arrière du centre de l'assise"
+    },
+    "mobilier_valide": {
+      "valide_le": "27/11/2026 par Kerem (prompts/02-reponses-validation.md), pour les phases 03 et 07",
+      "assise_haut": 0.315,
+      "plateau_haut": 0.655,
+      "clavier_haut": 0.705,
+      "bord_du_bureau_devant_le_centre_assise": 0.45,
+      "clavier_centre_depuis_le_bord": 0.117,
+      "clavier_centre_x": 0.095,
+      "note": "pieds au sol, assis sur l'assise, doigts au-dessus des touches (1,7 cm au plus bas), avant-bras posés sur le plateau, mains de sitIdle et genoux libres devant le bureau. Collection TEST_ASSISE de avatar.blend."
+    },
+    "mobilier_du_brief": {
+      "assise_haut": 0.48,
+      "plateau_haut": 0.75,
+      "clavier_haut": 0.76,
+      "clavier_centre_depuis_le_bord": 0.3,
+      "probleme": "aucun décalage de racine ne tient les quatre contraintes avec ces animations : assise 0,48 m = pieds à 16,5 cm du sol et doigts 14 cm au-dessus du clavier ; pieds au sol = fesses 16,5 cm dans l'assise et mains dans le plateau ; clavier à 0,30 m du bord = genoux et mains de sitIdle sous le plateau. Écarté par Kerem le 27/11/2026 au profit de mobilier_valide."
+    },
+    "decalage_racine_depuis_ANCHOR_SEAT": {
+      "blender": {
+        "sitIdle": [
+          0.0,
+          0.054,
+          -0.315
+        ],
+        "sitToType": [
+          0.0,
+          0.054,
+          -0.315
+        ],
+        "typing": [
+          0.0,
+          0.054,
+          -0.315
+        ],
+        "typeToSit": [
+          0.0,
+          0.054,
+          -0.315
+        ],
+        "waveSeated": [
+          0.0,
+          0.054,
+          -0.315
+        ],
+        "standToSit": [
+          0.0,
+          -0.37,
+          -0.315
+        ]
+      },
+      "threejs": {
+        "sitIdle": [
+          0.0,
+          -0.315,
+          -0.054
+        ],
+        "sitToType": [
+          0.0,
+          -0.315,
+          -0.054
+        ],
+        "typing": [
+          0.0,
+          -0.315,
+          -0.054
+        ],
+        "typeToSit": [
+          0.0,
+          -0.315,
+          -0.054
+        ],
+        "waveSeated": [
+          0.0,
+          -0.315,
+          -0.054
+        ],
+        "standToSit": [
+          0.0,
+          -0.315,
+          0.37
+        ]
+      },
+      "note": "standToSit recule de 0,424 m en s'asseyant : il commence 0,42 m devant la chaise et finit exactement dans la pose du début de sitIdle."
+    },
+    "jonctions_hanches_cm": {
+      "standToSit→sitIdle": 0.0,
+      "sitIdle→sitToType": 0.0,
+      "sitToType→typing": 0.0,
+      "typing→typeToSit": 0.3,
+      "typeToSit→sitIdle": 0.0
+    },
+    "ANCHOR_SEAT": "centre du dessus de l'assise (à poser sur la chaise en phase 03)",
+    "ANCHOR_KEYBOARD": "centre du dessus du clavier"
+  },
+  "exterieur": {
+    "ouverture_des_bras_deg": 7,
+    "note": "bras écartés de 7° à l'épaule dans walk et idle (équivalent du réglage Character Arm-Space de Mixamo) : sans cela, les mains entraient de 4 à 6 cm dans le manteau."
+  }
+}

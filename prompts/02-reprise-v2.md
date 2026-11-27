@@ -1,0 +1,7 @@
+On reprend la phase 02.
+1. Relis making-of/notes.md, making-of/phase-02/plan.md et making-of/phase-02/essais.md, puis fais-moi un point en 5 lignes maximum : ce qui est fait, ce qui reste, et où tu t'es arrêté dans l'étape D.
+2. Ajoute tout de suite blender/bake/ au .gitignore. Pour blender/avatar.blend : à la fin de la phase, retire la collection SRC (ton script sait la réimporter) pour que le fichier reste une source propre sous 50 Mo, à commiter. S'il dépasse encore 50 Mo, mets-le dans le .gitignore et dis-le-moi.
+3. Reprends l'étape D : la montre au poignet gauche, les rendus D8 avec le studio corrigé, le face-à-face avec mes photos et les notes de ressemblance. Puis arrêt V2 : montre-moi les rendus et attends ma validation.
+4. Mets à jour plan.md.
+5. Retouches extérieures faites pendant ta pause, dans references/stylise/ : exterieur-face.png et exterieur-dos.png (bras à environ 30-35°, fond visible entre chaque manche et le manteau, montre retirée, manteau ouvert, PNG 1024 × 1024). Profil gauche d'origine gardé (le nez sera corrigé par la greffe de tête). À un point d'arrêt naturel, contrôle-les, refais le cadrage dans stylise-prepare et le miroir droit, puis donne-moi le feu vert pour 2 générations : avatar-exterieur-v3 (face, gauche, dos) et avatar-exterieur-v4 (+ droite miroir).
+Si ma limite d'utilisation risque d'être atteinte : termine la section en cours, enregistre tout sur le disque et écris où tu en es dans making-of/notes.md avant de t'arrêter.

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visionneuse de l'avatar</title>
+  <meta name="description" content="Visionneuse de test des modèles 3D de l'avatar (phase 02) : clips, suivi de la souris, mesures.">
+  <!-- Phase 02 · étape G. Servie en local depuis la racine du dépôt (npx serve, ou scripts/avatar-captures.mjs). -->
+  <link rel="stylesheet" href="../design/tokens.css">
+  <link rel="stylesheet" href="../design/src/vendor/geist-mono.css">
+  <style>
+    html, body { margin: 0; height: 100%; background: var(--night); color: var(--snow); }
+    body { font-family: var(--font-mono); font-size: var(--fs-etiquette); overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; touch-action: none; }
+    .panneau {
+      position: fixed; top: 16px; left: 16px; max-width: min(340px, calc(100vw - 32px));
+      max-height: calc(100vh - 32px); overflow: auto; padding: 16px; box-sizing: border-box;
+      background: color-mix(in srgb, var(--night-2) 88%, transparent); border: 1px solid var(--line); border-radius: 8px;
+    }
+    h1 { margin: 0 0 12px; font-size: var(--fs-etiquette); font-weight: 500; letter-spacing: var(--ls-etiquette); text-transform: uppercase; }
+    fieldset { margin: 0 0 12px; padding: 0; border: 0; }
+    legend { margin-bottom: 6px; color: var(--mist); letter-spacing: var(--ls-etiquette); text-transform: uppercase; }
+    .rangee { display: flex; flex-wrap: wrap; gap: 6px; }
+    button, .interrupteur {
+      font: inherit; color: var(--snow); background: var(--night-3); border: 1px solid var(--line);
+      border-radius: 999px; padding: 6px 10px; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    button:hover { background: var(--night); }
+    button[aria-pressed="true"] { background: var(--amber-soft); border-color: var(--amber); }
+    .interrupteur { display: inline-flex; align-items: center; gap: 8px; border-radius: 6px; }
+    :focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
+    input[type="checkbox"] { accent-color: var(--amber); }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 12px 0 0; color: var(--mist); }
+    dd { margin: 0; color: var(--snow); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    #etat { position: fixed; bottom: 16px; left: 16px; margin: 0; color: var(--mist); }
+    body.capture .panneau, body.capture #etat { display: none; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene" role="img" tabindex="0" aria-label="Avatar 3D de Kerem Uysal ; flèches du clavier pour déplacer la vue"></canvas>
+  <section class="panneau" aria-labelledby="titre">
+    <h1 id="titre">Visionneuse de l'avatar</h1>
+    <fieldset>
+      <legend>Modèle</legend>
+      <div class="rangee" id="modeles"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Clips</legend>
+      <div class="rangee" id="clips"></div>
+    </fieldset>
+    <div class="rangee">
+      <button type="button" id="lecture" aria-pressed="false">Pause</button>
+      <label class="interrupteur"><input type="checkbox" id="suivi"> Suivi de la souris</label>
+    </div>
+    <dl>
+      <dt>Images/s</dt><dd id="fps">–</dd>
+      <dt>Triangles</dt><dd id="triangles">–</dd>
+      <dt>Appels</dt><dd id="appels">–</dd>
+      <dt>Moteur</dt><dd id="moteur">–</dd>
+    </dl>
+  </section>
+  <p id="etat" role="status" aria-live="polite">Chargement…</p>
+  <script type="module" src="./avatar-viewer.mjs"></script>
+</body>
+</html>

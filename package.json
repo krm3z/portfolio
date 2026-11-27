@@ -2,7 +2,7 @@
   "name": "portfolio-kerem-uysal",
   "version": "0.1.0",
   "private": true,
-  "description": "Portfolio de Kerem Uysal. Outils de la phase 01 : assemblage et contrôle de la page de direction artistique.",
+  "description": "Portfolio de Kerem Uysal. Outils de la phase 01 (page de direction artistique) et de la phase 02 (avatar : optimisation des modèles, visionneuse, captures).",
   "scripts": {
     "test": "vitest run",
     "da:vendor": "node scripts/da-vendor.mjs",
@@ -15,12 +15,16 @@
     "da:mouvement": "node scripts/da-mouvement.mjs",
     "da:axe": "node scripts/da-axe.mjs",
     "da:zoom": "node scripts/da-zoom.mjs",
-    "da:archive": "node scripts/da-archive.mjs"
+    "da:archive": "node scripts/da-archive.mjs",
+    "avatar:optimiser": "node scripts/avatar-optimiser.mjs",
+    "avatar:captures": "node scripts/avatar-captures.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
+    "@gltf-transform/cli": "4.5.1",
     "playwright": "1.65.0",
     "pngjs": "7.0.0",
+    "sharp": "0.35.5",
     "vitest": "5.1.0"
   }
 }

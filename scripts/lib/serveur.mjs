@@ -8,7 +8,9 @@ const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8', // phase 02 : modules de la visionneuse (sinon le navigateur refuse le module)
   '.json': 'application/json; charset=utf-8',
+  '.glb': 'model/gltf-binary', // phase 02 : modèles de l'avatar
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.webp': 'image/webp',
@@ -37,7 +39,8 @@ export function demarrerServeur(dossier, port = 4310) {
       return
     }
     reponse.writeHead(200, { 'Content-Type': TYPES[extname(fichier)] ?? 'application/octet-stream', 'Cache-Control': 'no-store' })
-    createReadStream(fichier).pipe(reponse)
+    // Fichier verrouillé ou illisible : la réponse est coupée, le serveur ne tombe pas (phase 02)
+    createReadStream(fichier).on('error', () => reponse.destroy()).pipe(reponse)
   })
   return new Promise((resoudre, rejeter) => {
     serveur.once('error', rejeter)

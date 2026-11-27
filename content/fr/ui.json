@@ -145,7 +145,8 @@
   },
   "secours": {
     "sansWebgl": "Votre navigateur n'affiche pas la 3D. Tout le contenu reste disponible ci-dessous.",
-    "mouvementReduit": "Animations réduites selon vos préférences système."
+    "mouvementReduit": "Animations réduites selon vos préférences système.",
+    "posterAvatar": "Kerem Uysal en figurine d'argile grise, assis, de trois quarts, avec ses lunettes"
   },
   "erreur404": {
     "titre": "Page introuvable",

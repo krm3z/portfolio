@@ -1,0 +1,14 @@
+[
+  {
+    "fichier": "blender/source/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip (hors Git, comme tout blender/source/)",
+    "source": "https://download.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip",
+    "page": "https://www.blender.org/download/demo-files/ (Asset Bundles : « Human Base Meshes v1.4.1 », Blender Studio)",
+    "version": "Human Base Meshes v1.4.1, daté du 20/01/2026 sur le serveur, téléchargé le 26/11/2026",
+    "licence": "CC0 : métadonnées des assets dans le .blend (champ licence « CC0 »), confirmé par la page des fichiers de démo",
+    "auteurs": "Blender Studio ; « Hand - Stylized » : Julien Kaspar",
+    "utilise": "asset « Hand - Stylized » : les mains des deux avatars (scripts/avatar/blender/mains.py), mises à l'échelle et greffées",
+    "taille_octets": 50643039,
+    "sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+    "sha256_blend": "3c121505651140ceb4d69fd1d8923f7788ffadd81672f5be14845a5f2c75c137"
+  }
+]

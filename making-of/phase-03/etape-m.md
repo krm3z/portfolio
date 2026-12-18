@@ -160,3 +160,32 @@ Ce que montrent les planches :
 | site-3d-immersif | Appliqué : WebGLRenderer, lumière précalculée, composition asymétrique de l'accueil. |
 | threejs-fundamentals, threejs-postprocessing, threejs-animation, threejs-shaders, threejs-interaction | Appliqués dans la visionneuse : brouillard, AgX, bloom sélectif, clips de l'avatar, ciel et feu en shader, OrbitControls. |
 | threejs-react-three-fiber, react-three-fiber, web3d-integration-patterns | Non applicables : pas de React dans cette phase. `anchors.json` est prêt pour la phase 05. |
+
+## Ouvert pour la phase 05
+
+- Choisir la variante (`public/models/` ou `public/models/mobile/`) selon l'appareil, au chargement.
+- Reporter dans le site les réglages de la visionneuse :
+  - bloom × 2/3 ;
+  - chemise × 0,86 ;
+  - correction de la lampe (+4,7 %) ;
+  - dégradé de la vitre ;
+  - shaders du terrain détaillé et du feu.
+- `ambiance.json` : émission de la vitre à 0,18. Neige de nuit : 55 contre 46, à régler.
+- Rendus fixes de Blender pour le secours sans WebGL et pour `prefers-reduced-motion` : pas encore faits.
+- Marge de poids sur ordinateur :
+  - 15 Kio sur interior.glb et 80 Kio sur le total ;
+  - tout ajout de texture à l'intérieur demande une économie ailleurs, ou une décision sur le budget.
+
+## Pistes de réalisme pour la phase 05 (estimations, rien n'est mesuré)
+
+| Piste | Poids ajouté | Coût au rendu | Travail |
+|---|---|---|---|
+| Neige : ondulations (deuxième échelle des normales de neige déjà chargées, mélangée selon la distance) | 0 Ko | négligeable (2 lectures de texture de plus) | ½ jour |
+| Neige : lumière rasante (lune basse et froide qui éclaire le relief du terrain dans le shader, sans ombres portées) | 0 Ko | faible | 1 jour |
+| Lumière rasante avec ombres des rochers et des sapins (carte d'ombre) | 0 Ko | 1 passe d'ombre, environ +15 à 25 appels à ARRIVÉE ; à couper sur mobile | 1 jour |
+| Neige : scintillement (paillettes selon l'angle de vue, sous le seuil du bloom pour garder l'ambre seul) | 0 Ko | négligeable | ½ jour |
+| Neige qui tombe (2 000 à 5 000 points) | 0 Ko | 1 appel | ½ à 1 jour |
+| Traces de pas le long du chemin de l'avatar | 50 à 100 Ko | 1 appel | 1 jour |
+| Nappes de brume basses animées | 0 à 50 Ko | 1 ou 2 appels, transparence | 1 jour |
+| Tous les sapins visibles en volume (même maillage instancié) | environ 0 Ko | +8 700 triangles par sapin, environ +100 000 sur ordinateur ; à garder plat sur mobile | ½ jour |
+| Profondeur de champ légère (DA) | 0 Ko | 2 passes plein écran ; à réduire ou couper sur mobile | ½ jour |

@@ -1,0 +1,37 @@
+{
+  "ARRIVÉE, neige du premier plan": {
+    "blender": 1.09,
+    "valide": 0.08,
+    "test_l2": 0.32,
+    "adopte": 0.32
+  },
+  "ACCUEIL, pierre de la cheminée (haut)": {
+    "blender": 2.44,
+    "valide": 1.51,
+    "test_l2": 2.18,
+    "adopte": 1.58
+  },
+  "ACCUEIL, pierre de la cheminée (bas)": {
+    "blender": 1.69,
+    "valide": 1.22,
+    "test_l2": 1.52,
+    "adopte": 1.26
+  },
+  "ACCUEIL, âtre": {
+    "blender": 21.54,
+    "valide": 21.62,
+    "test_l2": 24.25,
+    "adopte": 21.86
+  },
+  "ARRIVÉE mobile, neige": {
+    "valide": 0.03,
+    "test_l2_mobile": 0.23,
+    "adopte": 0.23
+  },
+  "ACCUEIL mobile, pierre": {
+    "blender": 2.29,
+    "valide": 1.53,
+    "test_l2_mobile": 1.71,
+    "adopte": 1.6
+  }
+}

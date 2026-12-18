@@ -1,0 +1,32 @@
+{
+  "nuit-accueil": {
+    "visage": 0.0634,
+    "image": 0.0328,
+    "rapport_visage_image": 1.93
+  },
+  "nuit-accueil-mobile": {
+    "visage": 0.0771,
+    "image": 0.0211,
+    "rapport_visage_image": 3.66
+  },
+  "nuit-apropos": {
+    "visage": 0.0108,
+    "image": 0.0224,
+    "rapport_visage_image": 0.48
+  },
+  "nuit-competences": {
+    "visage": 0.0055,
+    "image": 0.0199,
+    "rapport_visage_image": 0.28
+  },
+  "nuit-contact": {
+    "visage": 0.012,
+    "image": 0.0219,
+    "rapport_visage_image": 0.55
+  },
+  "nuit-contact-mobile": {
+    "visage": 0.0123,
+    "image": 0.0123,
+    "rapport_visage_image": 1
+  }
+}

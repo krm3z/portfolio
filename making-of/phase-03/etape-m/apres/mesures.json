@@ -1,0 +1,32 @@
+{
+  "arrivee-bureau": {
+    "appels": "25 scène · 65 avec lueur et post-traitement",
+    "triangles": "138 518",
+    "textures": "34",
+    "ips": "60"
+  },
+  "accueil-bureau": {
+    "appels": "35 scène · 83 avec lueur et post-traitement",
+    "triangles": "169 661",
+    "textures": "40",
+    "ips": "61"
+  },
+  "competences-bureau": {
+    "appels": "37 scène · 87 avec lueur et post-traitement",
+    "triangles": "164 332",
+    "textures": "40",
+    "ips": "60"
+  },
+  "contact-bureau": {
+    "appels": "39 scène · 91 avec lueur et post-traitement",
+    "triangles": "135 442",
+    "textures": "43",
+    "ips": "60"
+  },
+  "arrivee-chemin-bureau": {
+    "appels": "26 scène · 66 avec lueur et post-traitement",
+    "triangles": "138 518",
+    "textures": "34",
+    "ips": "60"
+  }
+}

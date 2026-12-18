@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-10",
+  "facteur_lumiere": 0.1483,
+  "zone_comparee_px": {
+    "left": 1088,
+    "top": 960,
+    "width": 192,
+    "height": 192
+  },
+  "plage_sombre_niveaux": [
+    4,
+    48
+  ],
+  "original": {
+    "octets_png": 1686522,
+    "taille_px": 2048
+  },
+  "uastc": {
+    "octets_glb": 1008708,
+    "octets_texture": 916028,
+    "memoire_gpu_mo": 5.3,
+    "format_gpu": "BC7 / ASTC 4×4",
+    "noirs": {
+      "texels_sombres": 524421,
+      "ecart_moyen_niveaux": 1.2,
+      "ecart_p99_niveaux": 4,
+      "part_ecart_3_niveaux_ou_plus_pct": 8.28,
+      "blocs_aplatis_pct": 11.57
+    }
+  },
+  "uastc-rdo4": {
+    "octets_glb": 885324,
+    "octets_texture": 796861,
+    "memoire_gpu_mo": 5.3,
+    "format_gpu": "BC7 / ASTC 4×4",
+    "noirs": {
+      "texels_sombres": 524421,
+      "ecart_moyen_niveaux": 1.58,
+      "ecart_p99_niveaux": 7,
+      "part_ecart_3_niveaux_ou_plus_pct": 16.83,
+      "blocs_aplatis_pct": 20.85
+    }
+  },
+  "etc1s": {
+    "octets_glb": 217300,
+    "octets_texture": 169381,
+    "memoire_gpu_mo": 5.3,
+    "format_gpu": "BC7 sur ordinateur (BC1 : 0,5 o/px) ; ETC2 sur mobile",
+    "noirs": {
+      "texels_sombres": 524421,
+      "ecart_moyen_niveaux": 2.93,
+      "ecart_p99_niveaux": 8,
+      "part_ecart_3_niveaux_ou_plus_pct": 54.1,
+      "blocs_aplatis_pct": 56.41
+    }
+  },
+  "webp": {
+    "octets_glb": 129188,
+    "octets_texture": 84466,
+    "memoire_gpu_mo": 21.3,
+    "format_gpu": "RGBA8 non compressé",
+    "noirs": {
+      "texels_sombres": 524421,
+      "ecart_moyen_niveaux": 1.47,
+      "ecart_p99_niveaux": 4,
+      "part_ecart_3_niveaux_ou_plus_pct": 10.7,
+      "blocs_aplatis_pct": 25.07
+    }
+  },
+  "terrain": {
+    "octets_glb": 30792,
+    "donnees_png": 878782,
+    "donnees_webp_sans_perte": 448472
+  }
+}

@@ -101,7 +101,7 @@ Une entrée par phase : ce qui a été demandé, ce qui a été refait et pourqu
 
 ---
 
-## Phase 02 · Avatar (en cours)
+## Phase 02 · Avatar (validée)
 
 **Point d'étape (08/11/2026, avant validation du plan)**
 - Projet déplacé hors de OneDrive par Kerem, dans `C:\dev\portfolio`. CLAUDE.md et ce journal le disent ; aucun chemin de l'ancien dossier n'y figurait.
@@ -317,3 +317,169 @@ Une entrée par phase : ce qui a été demandé, ce qui a été refait et pourqu
 - Bilan de la phase (08/11 → 27/11/2026) : trois livraisons (V1, V2, V3), visage refait jusqu'à 4 sur 5, trois essais de mains (poing généré, moufle, main CC0), Mixamo n'a accepté que le quatrième export (l'OBJ nu). Poids : avatar.glb 1,27 Mo (budget 3), avatar-coat.glb 375 Ko (1,5 Mo), coat.glb 66 Ko (300 Ko), poster 17,6 Ko. 60 images/s dans la visionneuse à 1 440 × 900, 7 appels de dessin. 64 tests.
 - Contrôle avant le commit, sur les 165 fichiers à ajouter : aucun ne dépasse 50 Mo (le plus gros : `blender/avatar.blend`, 3,3 Mo). Aucun n'est identique à l'un des 51 fichiers de `references/photos/`, `references/stylise/` et `references/stylise-prepare/` (empreintes SHA-256). Ressemblance d'image (dHash sur l'image entière, ses quarts et ses tiers, pour repérer une photo collée dans une planche) : une seule paire proche, `blender/renders/avatar-exterieur-profil.webp` et une vue stylisée de profil (38 bits sur 256) ; c'est bien un rendu Blender, deux silhouettes de profil sur fond uni. Les 89 images ont été regardées une par une sur planches-contact : uniquement des rendus de l'avatar, des textures grises et des captures de la visionneuse. `avatar.blend` ne contient que les 5 textures d'argile de `blender/textures/`, liées en relatif, aucune image empaquetée, aucune bibliothèque. Dossiers `brut/`, `blender/mixamo/`, `blender/export/`, `blender/source/` et `references/` hors Git.
 - Refait avant le commit : ce contrôle a montré que les 8 captures du manteau seul étaient presque vides. Son origine est au bout du crochet (pour `ANCHOR_COAT`), il pendait donc sous le cadre prévu pour un avatar debout. La visionneuse vise maintenant le centre de la boîte d'un modèle statique, à une distance qui le fait tenir en hauteur et en largeur, en gardant l'angle de la caméra. Captures refaites (`npm run avatar:captures -- --sans-videos`) : manteau entier à 1 440 × 900 et 390 × 844, captures des avatars inchangées, console propre, 60 images/s.
+
+## Phase 03 · Scènes 3D Blender (validée le 18/12/2026)
+
+**Préparation et plan (27/11/2026)** · consignes mot pour mot : `prompts/03-consignes-prealables.md`, prompt : `prompts/03-scene.md`
+- `references/stylise-originaux/` ajouté au `.gitignore` ; dans `references/`, seul `projets/.gitkeep` est suivi par Git (historique compris).
+- Blender 5.2.3 joint par le serveur MCP, Cycles et OptiX disponibles ; manquent A.N.T. Landscape et l’outil `ktx` (KTX-Software).
+- Skills lus (15 demandés, 6 trouvés par mots-clés). Plan au sol, façade et coupes de l’A-frame : `making-of/phase-03/plan-cabane-v1.webp` (6 × 6 m, faîtage 7 m, bureau en long près de la vitre, chaise au repos face à la vitre).
+- Plan fusionné avec l’agent planner : `making-of/phase-03/plan.md`. Écarts relevés : montagnes du prompt invisibles dans le brouillard validé (anneaux proposés vers 60, 85 et 120 m), poids des atlas UASTC, cadrage mobile, marches du perron.
+- Où j’en suis : plan envoyé à Kerem, en attente de ses réponses (section 12 du plan). Rien n’est modélisé ni commité.
+
+**Exécution A à E (10/12/2026)** · réponses au plan mot pour mot : `prompts/03-reponses-plan.md`
+- A : 9 textures et 6 modèles CC0 de Poly Haven téléchargés (78,8 Mo, hors Git, MD5 de l’API contrôlé, SHA-256 dans `blender/sources.json`, crédits dans `making-of/credits.md`) par `scripts/scene-telecharger-cc0.mjs`. Cotes uniques : `blender/scene-cotes.json`. `ktx` pas encore installé (Kerem s’en charge) : rien des étapes A à E n’en dépend.
+- B : `dev/lib/repere.mjs`, `ambiance.mjs`, `chemin.mjs`, tests écrits d’abord (en échec), puis le code : 83 tests passent.
+- C et D : `blender/scene.blend` (scènes EXTERIEUR et INTERIEUR) construit par `scripts/scene/*.py` (preparer, cabane, terrain, decor, interieur, ancres, avatar_test). 30 ancres, 14 caméras (dont 7 mobiles). Assise mesurée sur sitIdle, typing et standToSit : pieds au plancher, aucune traversée du plateau, des accoudoirs ni du dossier, doigts à 1,7 cm au-dessus des touches.
+- Refait en route : jointure des pans du toit (matrices pas encore recalculées : la fusion passe par matrix_basis), normalisation du bruit (NaN sur un point isolé), bruit trop fort (60 % de roche → 10 %), chaise élargie à 58 cm et dossier reculé (les bras entraient de 8 cm dans les accoudoirs, le dos de 4 cm dans le dossier), sommet trop proche (il cachait le ciel), cadrages de l’accueil, d’à propos, des compétences et de l’arrivée (3 tours de rendus).
+- E : 21 rendus (14 caméras en argile, 2 vues de dessus, 5 silhouettes de nuit), 3 tours de correction ; synthèse : `making-of/phase-03/blockout.md`.
+- Où j’en suis : arrêt 1, en attente de la validation de Kerem (volumes, cadrages, chemin, anneaux, décisions du § 6), de sa réponse sur `docs/missions.png` et de l’installation de `ktx`. Rien n’est commité.
+
+**Corrections de l’arrêt 1 (10/12/2026, en cours)** · réponse mot pour mot : `prompts/03-reponses-arret1.md` (70 mm et chaise 58 × 52 validés ; `docs/missions.png` confirmé, en ambre monochrome)
+- Fait : la « forme sombre » à droite de la façade n’était pas un rocher (le plus proche est à 8,3 m) mais la fin de la neige du toit (40 cm du sol) et le bas du pan droit à l’ombre : congère ajoutée au pied des pans dans `terrain.py`. Rochers regroupés en 5 amas au pied des pentes + 5 isolés (`decor.py`, `placer_amas`) ; les 5 amas sont tous tombés sous la falaise (x = 18 à 21) : à vérifier sur rendu, peut-être forcer un amas au pied du sommet. CAM_COMPETENCES recadrée (1,7 ; 1,3 ; 1,85), CAM_ARRIVEE_MOBILE recadrée. Deux options de contact décrites dans `scene-cotes.json` → propositionsContact (A : debout, coucou, près de la porte, plan large depuis le fond ; B : sur le seuil, porte ouverte, vu du perron). `scene.blend` reconstruit et enregistré sans fenêtre (`scripts/scene/reconstruire.py`), mesures d’assise inchangées.
+- Reste à faire : script de rendu des corrections (options de contact A et B en bureau et mobile avec le clip wave, compétences, arrivée mobile, genèse et vue de dessus pour les rochers et la congère), planche unique, envoi à Kerem, attente de sa réponse avant l’étape F. Le serveur MCP de Blender ne répond plus (Blender fermé) : tout passe par blender.exe --background.
+- Pour l’arrêt 2 (Kerem) : visage bien lisible sur nuit-accueil, avec une vraie lumière d’écran et de lampe ; vitre plus ambre ; feu moins fort. `ktx` : Kerem l’installe et prévient.
+
+**Corrections de l’arrêt 1, suite (10/12/2026)** · consigne mot pour mot : message de Kerem du 10/12 (« continue »), rendus sur une seule planche
+- `ktx` v4.4.2 installé par Kerem, vu dans le PATH ; version et empreinte de ktx.exe notées dans `blender/sources.json`.
+- Rochers : 5 amas mieux répartis (au plus 2 par quart, au plus 3 du même côté, un amas garanti au pied du sommet) : pied du sommet (-10,5 ; 19,5), loin à gauche (-51 ; 3), sous la falaise devant à droite et derrière à droite ; 5 isolés. Aucun rocher à moins de 12 m du centre de la cabane.
+- Rendus des corrections (`scripts/scene/rendus_corrections.py`, sans fenêtre) : contact A (debout près de la porte, plan large depuis le fond) et B (sur le seuil, porte ouverte, vu du perron), en bureau et mobile, clip wave à l’image 10 (main droite au plus haut) ; compétences recadrée (40 % libres à droite) ; arrivée mobile (cabane entière) ; genèse, plan large, pied du pan (congère) et vue de dessus des amas. Planche : `making-of/phase-03/corrections-arret1/planche-corrections.webp` (`scripts/scene-planche-corrections.mjs`).
+- Où j’en suis : planche envoyée à Kerem ; en attente de son choix entre les options de contact A et B, et de son accord avant l’étape F. Rien n’est commité.
+
+**Étape F et arrêt 2 (10/12/2026)** · consigne mot pour mot : `prompts/03-reponses-corrections.md` ; détail et chiffres : `making-of/phase-03/arret2.md`
+- Décisions de Kerem : CONTACT = option A (debout près de la porte, coucou, plan large), B abandonnée ; CONTACT A mobile plus proche ; ARRIVÉE mobile, cabane environ 30 % plus grande.
+- Lumière (étape F) :
+  - lampe déplacée au bout du bureau, côté vitre ; écran en vraie source de lumière ; lune intérieure douce ;
+  - lumière projetée en « ambre adouci » (70 % vers snow) ; l'ambre pur est réservé aux surfaces émissives ;
+  - vitre émissive sur sa face extérieure seulement, plus une lueur de 60 W sur le perron ;
+  - feu en langues de flamme, force 1,1 ;
+  - EMI_JOINTS éteint par défaut ;
+  - monde de nuit corrigé (8 fois trop sombre) ; ciel de nuit en dégradé selon l'élévation.
+- Textures de travail : 28 fichiers gris 1K (6,8 Mo, dans Git), tirés des cartes Poly Haven 2K. Dashboard NASA de Kerem en ambre sur night pour l'écran.
+- 9 rendus Cycles (environ 4 min en tout). Visage sur nuit-accueil : 1,9 fois la luminance moyenne de l'image. Le « pied droit » de GENÈSE est le bout du pan de toit dans la neige : rien à corriger.
+- Tranche finie : atlas du coin bureau (2 048 px, 1 024 échantillons, OIDN, facteur 0,148) et texture de données du terrain. Export glTF (non éclairé), gltf-transform, puis visionneuse three.js (12 appels, 4 926 triangles, 60 images/s).
+- Formats de l'atlas : UASTC λ 1 = 895 Ko, 11,6 % de blocs aplatis dans les noirs ; WebP = 82 Ko, 25,1 % ; ETC1S = 165 Ko, 56,4 % et taches jaune-vert (écarté). Recommandation : UASTC pour le coin bureau.
+- Refait et pourquoi :
+  - premiers atlas uniformes : Cycles cuit selon la couche d'UV active ;
+  - UV qui se chevauchaient : `lightmap_uvpack` remplacé par smart_project + pack_islands ;
+  - sphères blanches dans les rendus : les lampes étaient visibles par la caméra ;
+  - parquet miroir : rugosité remappée ;
+  - teinte sépia : ambre adouci.
+- Où j'en suis : arrêt 2, planches envoyées à Kerem. J'attends son choix de format avant l'étape G. Rien n'est commité.
+
+### Étape G : extérieur détaillé (10/12/2026)
+
+- Demandé (réponse de l'arrêt 2, `prompts/03-reponses-arret2.md`) :
+  - cabane détaillée : neige du toit, stalactites, cheminée, menuiseries, vitre, porte, perron, lanterne ;
+  - terrain final avec neige et roche, rochers sculptés, sapins, anneaux de montagnes ;
+  - ciel et brouillard de nuit tombée ;
+  - arrêt avec 3 rendus : GENÈSE, ARRIVÉE (bureau et mobile), gros plan de la façade et du perron.
+- Fait :
+  - cabane : 19 objets ; neige du toit 5 840 triangles ; 26 stalactites ; cheminée relevée à 5,75 m ; lanterne Poly Haven réduite de 30 000 à 1 759 triangles ;
+  - terrain : 87 496 → 40 000 triangles, détail gardé près de la cabane, du chemin et des premiers plans ; 13,7 % de roche ;
+  - décor : 3 rochers Poly Haven à 700 triangles (36 doublons liés), 2 sapins générés de 432 et 372 triangles (14 doublons), 3 anneaux (5 992, 3 990, 1 988) ;
+  - ciel : dégradé à l'élévation, vu par la caméra seulement ; brouillard exp² et deux nappes, dans le compositeur.
+- Chiffres : 4 tours de boucle visuelle ; rendus Cycles à 192 échantillons, environ 12 s par image de 1 440 × 900 ; `scene.blend` 5,5 Mo.
+- Refait et pourquoi :
+  - avatar sorti de sa chaise : la reconstruction des ancres recrée ANCHOR_SEAT ;
+  - rocher à 26 611 triangles : scan coupé le long des coutures d'UV, sommets fusionnés avant la décimation ;
+  - neige du toit qui ressemblait à du bois, neige du sol en gravier : photos ramenées à 30 et 45 % de leur contraste ;
+  - piliers dans le brouillard : face intérieure du premier anneau presque verticale, élargie à 22 m, montée à 40° au plus depuis le bord du terrain ;
+  - affleurements en taches d'huile : deux octaves et plaques de neige dans la roche.
+- Question ouverte : la neige du toit se lit par sa silhouette, pas par sa clarté (36 contre 46 sur 255 au sol, juste pour une pente de 67°). Options A, B et C dans `phase-03/etape-g.md`.
+- Où j'en suis : arrêt de fin d'étape G, planche envoyée à Kerem. J'attends sa validation avant l'étape H. Rien n'est commité.
+
+### Étape H : intérieur détaillé et cuisson complète (10/12/2026)
+
+- Demandé (réponse de l'étape G, `prompts/03-reponses-etape-g.md`) :
+  - neige du toit : option A, plus une lune froide rasante sur le bord de la neige et le faîtage ;
+  - extérieur : bande crème en bas de la vitre, traînées diagonales, sapins plus étoffés, neige du perron moins boudinée ;
+  - intérieur détaillé et cuisson complète, avec les 4 points de l'arrêt 2 : vraies flammes, CONTACT A sans reflet blanc et abat-jour plus doux, lumière froide faible à gauche dans ACCUEIL, atlas mieux rempli (UASTC λ 1) ;
+  - arrêt avec ACCUEIL, À PROPOS, COMPÉTENCES et CONTACT A en vraie lumière (bureau et mobile) et un tableau des poids.
+- Fait :
+  - mobilier complet (`scripts/scene/mobilier.py`) : bureau, écran sur bras, clavier, souris, carnet, tasse, lampe de banquier, chaise capitonnée, cheminée creuse, feu, braises, bibliothèque et livres, cadre, vase et branche, portemanteau, skis, tapis, plan d'ombre ; tout procédural ;
+  - bande crème : la lumière de lueur au pied de la vitre, vue par les rayons qui traversent le verre ; plus aucune lumière n'est visible à travers le verre ;
+  - lune rasante liée à la seule neige du toit et de la cheminée ;
+  - cuisson : un atlas de 2 048 px (12 objets, 62 % rempli) et une cuisson par sommet pour 14 objets petits et nombreux ;
+  - poids : intérieur 2,4 Mo (budget 3 Mo), 19 appels de dessin avec l'avatar et le manteau (budget 40), 45 529 triangles.
+- Refait et pourquoi :
+  - deux atlas remplis à 60 % et 41 % : les centaines d'îlots des livres et des touches ; une dizaine de rangements mesurés sans dépasser 64 %, d'où la cuisson par sommet ;
+  - cuir de la chaise à 3 Mo (trois cartes de 1 024 px) : ramené à 512 px sans carte de rugosité ;
+  - flammes en cônes pleins couleur crème et bûches à facettes au premier rendu : 14 langues plus fines et ondulées, cœur ambre, bûches lisses (2 tours) ;
+  - traînées de la vitre : la mesure est passée de 3,15 à 1,11 (plancher 1,04, sans doublage ni chevrons).
+- Laissé pour l'étape J : la texture de données du terrain (étape F) sort presque noire avec la scène des étapes G et H (cause non trouvée) ; version provisoire en place.
+- Où j'en suis : arrêt de fin d'étape H, planches envoyées à Kerem. J'attends sa validation avant les étapes I à K. Rien n'est commité.
+
+### Étapes I, J et K : genèse, export et visionneuse (11/12/2026)
+
+- Demandé (réponse de l'étape H, `prompts/03-reponses-etape-h.md`) :
+  - I : cabane filaire, nuage de points, chemin PATH_AVATAR ;
+  - J : exterior.glb et interior.glb, anchors.json, optimisation (KTX2 UASTC, meshopt en dernier), validation à 0 erreur, `scene-verifier.mjs`, tableau des budgets ; refaire la texture de données du terrain (cause trouvée, pas de version provisoire) ;
+  - K : visionneuse `dev/scene-viewer.html` ; écart entre la sphère de contrôle cuite et la même sphère éclairée par le code.
+- Fait :
+  - genèse : 1 375 arêtes, 1 200 points ; chemin de 17,8 m (14,5 s de marche), le même en Python et en JavaScript ;
+  - poids : exterior.glb 3 029 Ko, interior.glb 2 385 Ko, 6,96 Mo avant l'accueil (budget 8 Mo), 21 Mo de textures, 47 appels de dessin ; validation : 0 erreur ; 31 ancres à 0 mm ;
+  - sphère de contrôle : +4,7 % de luminance avec la part visible de chaque lumière (+26,9 % sans), +0,2 % sur la moitié à l'ombre ;
+  - visionneuse : 60 images par seconde sur ce PC dans toutes les vues ; récapitulatif dans `making-of/phase-03/etape-ijk.md`.
+- Refait et pourquoi :
+  - texture du terrain, première cause : la cuisson suivait la couche UV en mètres ; couche `UV_DONNEES` à part ;
+  - texture du terrain, deuxième cause (vue dans la visionneuse : neige noire) : KTX2 ne gardait que le canal R ; réencodée en RGBA, décodée et comparée à la cuisson à chaque optimisation ;
+  - lampe et feu trop forts sur la sphère (+27 %) : la tige de laiton cache 22 % de la lampe, le clavier et le bureau cachent 58 % du feu ; le site applique la part visible depuis la tête de l'avatar ;
+  - vitre ambre dans les vues de l'intérieur : face arrière dessinée dans une passe à part, sens des faces inversé ; une seule passe ;
+  - feu blanc et brûlé : l'exporteur perd les nœuds procéduraux ; shader refait d'après les réglages de `mobilier.py`, chaleur remise en COLOR_0 ;
+  - halo blanc sur la manche : bloom sur toute l'image ; bloom sélectif (sources de lumière seules) ;
+  - fenêtre crème, halo sur la moitié de l'écran : émission × 5 et vitre grise opaque ; émission propre de la vitre de Blender (0,18), sans diffus vu de dehors ;
+  - cadrages mobiles trop serrés : capteur posé sur la largeur, comme dans Blender ; avatar debout pour le contact ;
+  - genèse invisible au jour : hors brouillard et plus claire que la brume.
+- Chiffres : 3 étapes, 4 tours de captures de la visionneuse, 20 captures par tour.
+- Où j'en suis : arrêt de fin d'étape K, planches envoyées à Kerem. J'attends sa validation avant les étapes L à O. Rien n'est commité.
+
+### Étapes L et L2 : corrections et test de réalisme (16/12/2026)
+
+- Demandé (réponse des étapes I à K, `prompts/03-reponses-etape-ijk.md`) :
+  - décisions : émission de la vitre gardée à 0,18, correction de la lampe dans le code sans recuisson, neige de nuit réglée en phase 05 ;
+  - L : halo de l'écran réduit d'un tiers avec la lueur de la fenêtre ; chemise 12 à 15 % plus sombre sans toucher `avatar.glb` ; coutures de cuisson vérifiées et corrigées si réelles ; dégradé vertical sur la vitre vue de dehors, gardé seulement s'il améliore l'image ;
+  - L2 : test de réalisme sur un petit périmètre (rochers, neige et sapin à ARRIVÉE ; pierre et bois à ACCUEIL), même méthode de cuisson, rapport de poids, budget ordinateur de 12 à 15 Mo et version mobile ; arrêt avant M, N et O, rien de commité.
+- Fait :
+  - L : bloom × 2/3 (halo sur la tête divisé par deux) ; chemise × 0,86 dans le shader ; coutures réelles (bords d'îlots 24 % plus sombres dans Cycles, fond noir de l'atlas dans les mipmaps), réparées dans `cuisson.py` ; dégradé de la vitre gardé (profil de Blender, moyenne −2 %) ;
+  - L2 : rochers fins, sapin en volume, neige et roche détaillées près de la cabane, second atlas cuit pour la cheminée, l'âtre, la tablette, la bibliothèque et les poutres ; version mobile ; tout dans `dev/test-l2/` (hors Git), le site validé n'a pas changé ;
+  - poids : test ordinateur 13,64 Mo avant l'accueil, test mobile 7,58 Mo (site validé : 7,21 Mo) ; validation glTF à 0 erreur, 31 ancres à 0 mm ; 60 images par seconde sur ce PC ; détail dans `making-of/phase-03/etape-l2.md`.
+- Refait et pourquoi :
+  - premier sapin remplacé caché par la cabane (SAPIN_12) : remplacé par SAPIN_06, le sapin entier à droite ;
+  - ombre au pied du nouveau sapin gardant la forme de l'ancien : texture de données du terrain recuite pour le test ;
+  - atlas de détail exporté sans texture (chemin d'image écrit en dur vers `blender/bake/`) : chemin tiré du vrai fichier ; l'optimiseur refuse maintenant un atlas sans texture ;
+  - normales de la neige en 2K (4,9 Mo pour un écart de 0,12 niveau) : normales partagées avec la neige de la cabane ;
+  - âtre ajouté à l'atlas de détail : c'est la pierre la plus visible d'ACCUEIL.
+- Chiffres : L, 3 tours de captures ; L2, 5 tours ; recuisson de L 281 s ; test L2 120 s dans Blender, 34 s d'optimisation (22 s en mobile).
+- Où j'en suis : arrêt de fin d'étape L2, planches et rapport envoyés à Kerem. J'attends sa validation du test. Les étapes M, N et O ne sont pas commencées. Rien n'est commité.
+
+### Étapes M, N et O : L2 allégé adopté, captures finales, tests, commit (16 au 18/12/2026)
+
+- Demandé : `prompts/03-reponses-etape-l2.md` :
+  - L2 allégé : rochers fins, sapins en volume, roche du terrain, neige en 1K, atlas de la pierre en 1K ;
+  - budgets : ordinateur 6 / 3 / 10 Mo, mobile 8 Mo ;
+  - deux variantes ;
+  - M : captures avant / après ;
+  - N : tests et mesures ;
+  - O : contrôles Git, commit, push.
+- Fait :
+  - chaîne Blender : sapin en volume et rochers fins dans `decor.py` (réglages : `scene-cotes.json` → `decor.sapins.volume`, `decor.rochers.finsArrivee`) ;
+  - atlas de la pierre en 1 024 px dans `cuisson.py` (CHEMINEE_INT, ATRE, MANTEAU) ; la bibliothèque reste dans l'atlas principal (168 texels par mètre) et les poutres restent cuites par sommet ;
+  - `scripts/scene/test_l2.py` retiré (note dans `etape-l2.md`) ;
+  - `scene-optimiser.mjs` : deux variantes (`public/models/` et `public/models/mobile/`), neige en 1 024 px pour les deux, nouveaux budgets, code de sortie 1 si un budget est dépassé ;
+  - `scene-verifier.mjs` vérifie les deux variantes ;
+  - visionneuse : `?modeles=mobile` ;
+  - CLAUDE.md section G (budgets) et `making-of/credits.md` (Poly Haven, Hunyuan art. 6.6, KTX-Software) mis à jour ;
+  - captures avant / après et planches : `making-of/phase-03/etape-m/` ; rapport : `making-of/phase-03/etape-m.md`.
+- Refait et pourquoi :
+  - après la première recuisson, interior.glb faisait 3 090 Ko : le budget de 3 Mo était dépassé de 18 Ko ;
+  - cause : `rangees_de_sommets` recoupait les poutres à chaque cuisson (5 044 → 8 448 sommets) ;
+  - correction : tolérance de coupe de 0,1 mm. `scene.blend` a été remis depuis la copie du site validé, puis recuit : les poutres sont à 5 044 sommets.
+- Chiffres :
+  - ordinateur : exterior.glb 5 391 Kio, interior.glb 3 057 Kio, 9,92 Mio avant l'accueil (10,40 Mo décimaux) ;
+  - mobile : 4 123 + 1 747 Kio, 7,40 Mio ;
+  - 52 appels de dessin dans les fichiers ; 60 images par seconde sur ce PC ;
+  - validateur glTF : 0 erreur ; 31 ancres à 0 mm et chemin à 0,6 mm, dans les deux variantes ; 97 tests Vitest ;
+  - netteté : neige 0,32 en 1K comme en 2K (écart moyen de 0,14 niveau sur 255) ; pierre 1,58 / 1,26 (site validé 1,55 / 1,23) ;
+  - deux recuissons, de 5 min 41 s puis 5 min 55 s ; optimisation des deux variantes en 41 s.
+- Où j'en suis : phase 03 terminée, commitée (« phase 03 : scènes 3D ») et poussée. La suite est pour la phase 05 : choix de la variante selon l'appareil, neige de nuit et pistes de réalisme (`etape-m.md`).

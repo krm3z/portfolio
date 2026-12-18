@@ -1,0 +1,170 @@
+{
+  "ancres": {
+    "ANCHOR_CAM_ARRIVEE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_ARRIVEE_MOBILE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_GENESE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_GENESE_MOBILE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_LARGE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_LARGE_MOBILE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_DOOR": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_DOOR_LIGHT": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_FUMEE": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_PATH_START": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_WINDOW_OUT": {
+      "fichier": "exterior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_ACCUEIL": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_ACCUEIL_MOBILE": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_APROPOS": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_APROPOS_MOBILE": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_COMPETENCES": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_COMPETENCES_MOBILE": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_CONTACT": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CAM_CONTACT_MOBILE": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_COAT": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_CONTACT": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_DOOR_IN": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_LIGHT_ECRAN": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_LIGHT_FENETRE": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_LIGHT_FEU": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_LIGHT_LAMPE": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_SEAT": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_WALK_DESK_1": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_WALK_DESK_2": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_WALK_DESK_3": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    },
+    "ANCHOR_WALK_DESK_4": {
+      "fichier": "interior.glb",
+      "ecart_mm": 0,
+      "ecart_deg": 0
+    }
+  },
+  "chemin": {
+    "points": 178,
+    "pire_ecart_mm": 0.6,
+    "longueur_m": 17.776,
+    "duree_s": 14.53
+  },
+  "genese": {
+    "aretes": 1375,
+    "points": 1200
+  },
+  "ecarts": []
+}

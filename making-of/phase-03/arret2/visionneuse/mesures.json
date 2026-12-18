@@ -1,0 +1,62 @@
+{
+  "bureau-uastc-nuit-bureau": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "bureau-webp-nuit-bureau": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-webp.glb"
+  },
+  "terrain-nuit-bureau": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "terrain-heure-bleue-bureau": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "terrain-jour-bureau": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "bureau-uastc-nuit-mobile": {
+    "appels": "9",
+    "triangles": "4 824",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "bureau-webp-nuit-mobile": {
+    "appels": "9",
+    "triangles": "4 824",
+    "ips": "60",
+    "fichier": "tranche-bureau-webp.glb"
+  },
+  "terrain-nuit-mobile": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "terrain-heure-bleue-mobile": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  },
+  "terrain-jour-mobile": {
+    "appels": "12",
+    "triangles": "4 926",
+    "ips": "60",
+    "fichier": "tranche-bureau-uastc.glb"
+  }
+}

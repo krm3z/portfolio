@@ -9,13 +9,14 @@ Les sections B à G ci-dessous sont recopiées intégralement depuis `prompts/00
 2. [Décisions validées en phase 00](#décisions-validées-en-phase-00)
 3. [Décisions validées en phase 01](#décisions-validées-en-phase-01)
 4. [Décisions validées en phase 02](#décisions-validées-en-phase-02)
-5. [Repères du dépôt](#repères-du-dépôt)
-6. [B. Le projet](#b-le-projet)
-7. [C. Les deux références, décrites plan par plan](#c-les-deux-références-décrites-plan-par-plan)
-8. [D. Direction artistique (obligatoire)](#d-direction-artistique-obligatoire)
-9. [E. Plan du site et chapitres (ordre réel d'affichage)](#e-plan-du-site-et-chapitres-ordre-réel-daffichage)
-10. [F. Contenu (source unique)](#f-contenu-source-unique)
-11. [G. Technique, conventions, budgets, skills et règles de travail](#g-technique-conventions-budgets-skills-et-règles-de-travail)
+5. [Décisions validées en phase 03](#décisions-validées-en-phase-03)
+6. [Repères du dépôt](#repères-du-dépôt)
+7. [B. Le projet](#b-le-projet)
+8. [C. Les deux références, décrites plan par plan](#c-les-deux-références-décrites-plan-par-plan)
+9. [D. Direction artistique (obligatoire)](#d-direction-artistique-obligatoire)
+10. [E. Plan du site et chapitres (ordre réel d'affichage)](#e-plan-du-site-et-chapitres-ordre-réel-daffichage)
+11. [F. Contenu (source unique)](#f-contenu-source-unique)
+12. [G. Technique, conventions, budgets, skills et règles de travail](#g-technique-conventions-budgets-skills-et-règles-de-travail)
 
 ## Phases et statuts
 
@@ -26,7 +27,7 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 | 00 | Mise en place du projet | validée (07/11/2026) | prompts/00-mise-en-place.md · prompts/00-reponses-validation.md |
 | 01 | Direction artistique | validée (08/11/2026) | prompts/01-direction-artistique.md · prompts/01-reponses-plan.md · prompts/01-reponses-validation.md |
 | 02 | Avatar | validée (27/11/2026) | prompts/02-avatar.md · prompts/02-consignes-prealables.md · prompts/02-reponses-plan.md · prompts/02-etape-f.md · prompts/02-reponses-validation.md (et les autres prompts/02-*.md) |
-| 03 | Scènes 3D Blender | à faire | |
+| 03 | Scènes 3D Blender | validée (18/12/2026) | prompts/03-scene.md · prompts/03-consignes-prealables.md · prompts/03-reponses-plan.md · prompts/03-reponses-etape-l2.md (et les autres prompts/03-*.md) |
 | 04 | Base du site et loader | à faire | |
 | 05 | Entrée cinématique | à faire | |
 | 06 | Accueil et À propos | à faire | |
@@ -76,6 +77,16 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 - Dans Git : `blender/avatar.blend` (3,3 Mo, sans les sources haute définition), les rendus de l'avatar seul, les captures (`making-of/phase-02/angles/`), les vidéos en VP9. Hors Git : `blender/mixamo/`, `blender/export/`, `blender/source/` et les dossiers `brut/` (dont toute planche qui montre une photo ou une image stylisée).
 - Mention à ajouter sur le site plus tard, avec l'accord de Kerem : « avatar généré par IA avec Tencent HY 3D, à partir d'images IA, puis retravaillé dans Blender ».
 
+## Décisions validées en phase 03
+
+- Scènes : `blender/scene.blend` (EXTERIEUR et INTERIEUR), reconstruit par `scripts/scene/reconstruire.py` ; cotes uniques dans `blender/scene-cotes.json` ; 31 ancres et 14 caméras (7 mobiles) dans `blender/anchors.json`, lues telles quelles en phase 05.
+- CONTACT : option A (debout près de la porte, coucou, plan large depuis le fond). Neige du toit : option A, avec une lune froide rasante liée à la seule neige du toit et de la cheminée.
+- Lumière de l'intérieur cuite dans Cycles : atlas en UASTC λ 1 (ETC1S et WebP écartés), matériaux non éclairés ; lumière projetée en « ambre adouci », l'ambre pur reste aux surfaces émissives.
+- Réglages repris de la visionneuse, à reporter dans le site en phase 05 : bloom × 2/3 (avec la lueur de la fenêtre), chemise × 0,86 dans le shader (`avatar.glb` inchangé), correction de la lampe dans le code (+4,7 %, sans recuisson), vitre en dégradé vertical. Émission de la vitre gardée à 0,18 : `ambiance.json` à mettre à jour en phase 05. Neige de nuit (55 contre 46) : réglage en phase 05.
+- Réalisme (16/12/2026) : version allégée du test L2. Rochers Poly Haven fins à l'arrivée, sapins SAPIN_13 et SAPIN_06 en volume, roche et neige détaillées sur le terrain (neige en 1 024 px), atlas de la pierre en 1 024 px. Neige 2K et atlas de détail 2K abandonnés.
+- Deux variantes des scènes : ordinateur dans `public/models/`, mobile dans `public/models/mobile/` (textures réduites). Les avatars sont communs. Le choix selon l'appareil se fait en phase 05 ; la visionneuse `dev/scene-viewer.html` prend `?modeles=mobile`.
+- Budgets en Mio (1 024 × 1 024 octets), comme en phase 02.
+
 ## Repères du dépôt
 
 - `content/fr/` et `content/en/` : six fichiers JSON (identite, projets, parcours, competences, stack, ui). Seule source des textes du site. Même structure dans les deux langues.
@@ -85,7 +96,8 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 - `design/` : sources de vérité de la DA (`tokens.css`, `motion.json`, `ambiance.json`) et la page de référence `direction-artistique.html`, assemblée depuis `design/src/` par `npm run da:build`.
 - `scripts/da-*.mjs` : assemblage et vérifications de la page DA (captures, ambre, focus, axe, ambiances, mouvement, archive). Tests : `npm test` (Vitest).
 - `blender/` : `avatar.blend` (avatars, rigs, mobilier de test), `avatar-offsets.json` (décalages de racine, mobilier, os du suivi, marche), `sources.json` (assets tiers et licences), `textures/` et `renders/`. Hors Git : `mixamo/` (fichiers bruts de Mixamo), `export/`, `source/`.
-- `public/models/` : `avatar.glb`, `avatar-coat.glb`, `coat.glb` ; `public/images/avatar-poster.webp`.
+- `public/models/` : `avatar.glb`, `avatar-coat.glb`, `coat.glb`, `exterior.glb`, `interior.glb` ; `public/models/mobile/` : `exterior.glb` et `interior.glb` allégés ; `public/images/avatar-poster.webp`.
+- Phase 03 : `scripts/scene/*.py` (chaîne Blender : décor, intérieur, cuisson, export), `scripts/scene-optimiser.mjs` (deux variantes, budgets), `scripts/scene-verifier.mjs` (ancres, chemin, genèse), `scripts/scene-visionneuse-captures.mjs` ; visionneuse `dev/scene-viewer.html` et `dev/lib/` (repère, ambiance, chemin, feu, shader, mesure de la sphère) ; crédits dans `making-of/credits.md`. Hors Git : `blender/bake/`, `dev/tranche/`, `dev/test-l2/`, `references/stylise-originaux/`.
 - `scripts/avatar/` : scripts Python (dans Blender ou par `py`) de la phase 02 ; `scripts/avatar-optimiser.mjs` (`npm run avatar:optimiser`, gltf-transform et tableau des budgets) et `scripts/avatar-captures.mjs` (`npm run avatar:captures`).
 - `dev/avatar-viewer.html` : visionneuse locale de l'avatar (three.js par importmap), à servir depuis la racine ; `dev/lib/suivi-tete.mjs` et ses tests.
 - `references/photos/` : photos de Kerem. Ne jamais modifier. `references/stylise/` : planches stylisées déposées par Kerem (avatar, extérieur, intérieur, manteau). Ne jamais modifier.
@@ -327,7 +339,7 @@ Conventions :
 Budgets :
 - Loader visible en moins de 1 s ; LCP inférieur à 2.5 s.
 - JavaScript initial hors three.js inférieur à 250 Ko gzip ; three.js chargé après l'affichage du loader.
-- Modèles : avatar 3 Mo maximum, chaque scène 3 Mo maximum, 8 Mo au total pour tout ce qui est affiché avant l'accueil.
+- Modèles : avatar 3 Mo maximum. Sur ordinateur : exterior.glb 6 Mo maximum, interior.glb 3 Mo maximum, 10 Mo au total pour tout ce qui est affiché avant l'accueil. Sur mobile : 8 Mo au total pour tout ce qui est affiché avant l'accueil. (Budgets décidés par Kerem le 16/12/2026, en phase 03 ; avant : chaque scène 3 Mo maximum, 8 Mo au total.)
 - Moins de 150 draw calls ; mémoire des textures inférieure à 150 Mo.
 - 60 images par seconde sur un ordinateur portable récent ; au moins 30 sur un mobile de milieu de gamme.
 

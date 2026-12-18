@@ -10,5 +10,538 @@
     "taille_octets": 50643039,
     "sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
     "sha256_blend": "3c121505651140ceb4d69fd1d8923f7788ffadd81672f5be14845a5f2c75c137"
+  },
+  {
+    "id": "snow_field_aerial",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/snow_field_aerial/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/snow_field_aerial)",
+    "page": "https://polyhaven.com/a/snow_field_aerial",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rob Tuytel",
+    "utilise": "neige du terrain, vue de loin",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/snow_field_aerial/snow_field_aerial_col_2k.jpg",
+        "taille_octets": 2769596,
+        "sha256": "aa52efea36819ea5bdbefad370cbcd587952f622eb526218bcfa0c72c3fd047a"
+      },
+      {
+        "fichier": "blender/source/polyhaven/snow_field_aerial/snow_field_aerial_nor_gl_2k.jpg",
+        "taille_octets": 2320174,
+        "sha256": "1b5807059f13b46adfef3aa8fbbaea61495f3ff97659145a2430f2e1e0f684b3"
+      },
+      {
+        "fichier": "blender/source/polyhaven/snow_field_aerial/snow_field_aerial_rough_2k.jpg",
+        "taille_octets": 1818332,
+        "sha256": "e41cf2c3d4af5b0f67665d0f41a3f94e26556b298944d3f19687ac172ea320a8"
+      }
+    ]
+  },
+  {
+    "id": "snow_02",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/snow_02/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/snow_02)",
+    "page": "https://polyhaven.com/a/snow_02",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rob Tuytel",
+    "utilise": "neige de près : chemin, perron, toit",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/snow_02/snow_02_diff_2k.jpg",
+        "taille_octets": 1314409,
+        "sha256": "d185c2853c7e674161789db4eed1c5708d85e4f6e3dcb5698209568adf02aa98"
+      },
+      {
+        "fichier": "blender/source/polyhaven/snow_02/snow_02_nor_gl_2k.jpg",
+        "taille_octets": 4761595,
+        "sha256": "288539ee33387e91035be4dc8d10da574bf6a95c8374d33b6b1dc465c6949e8f"
+      },
+      {
+        "fichier": "blender/source/polyhaven/snow_02/snow_02_rough_2k.jpg",
+        "taille_octets": 628467,
+        "sha256": "9cfa994318ef190d4540875a166c7c745184c1a166e82271bca7c0a628f8820f"
+      }
+    ]
+  },
+  {
+    "id": "aerial_rocks_02",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/aerial_rocks_02/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/aerial_rocks_02)",
+    "page": "https://polyhaven.com/a/aerial_rocks_02",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rob Tuytel",
+    "utilise": "roche du terrain (pentes de plus de 38°)",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
+        "taille_octets": 2914545,
+        "sha256": "f759d2471cb6a4b3b37d0a5a249adbad1d4d48d67825f37622a603dac8d9bb22"
+      },
+      {
+        "fichier": "blender/source/polyhaven/aerial_rocks_02/aerial_rocks_02_nor_gl_2k.jpg",
+        "taille_octets": 4300188,
+        "sha256": "e7ad2a65b446ef70c3eb8b32267bee74d91d9759ed52c349c38e34cfd62d079e"
+      },
+      {
+        "fichier": "blender/source/polyhaven/aerial_rocks_02/aerial_rocks_02_rough_2k.jpg",
+        "taille_octets": 1475961,
+        "sha256": "f1808dec1ad6dd77881baa41813d9718bb93e9aa1dabdcd9d6dc9b7f45dd90da"
+      }
+    ]
+  },
+  {
+    "id": "weathered_planks",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/weathered_planks/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/weathered_planks)",
+    "page": "https://polyhaven.com/a/weathered_planks",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Dario Barresi, Dimitrios Savva",
+    "utilise": "toit, perron, porte",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/weathered_planks/weathered_planks_diff_2k.jpg",
+        "taille_octets": 2385451,
+        "sha256": "e763f1257acdfdbb31764c9ec9d480fd4efa5cc008f8b63d73a916d53d938942"
+      },
+      {
+        "fichier": "blender/source/polyhaven/weathered_planks/weathered_planks_nor_gl_2k.jpg",
+        "taille_octets": 3184832,
+        "sha256": "d851c42bb0dbcf21012e9ca1ac308b04bc9071a4e87118ccd79eec762fd030dc"
+      },
+      {
+        "fichier": "blender/source/polyhaven/weathered_planks/weathered_planks_rough_2k.jpg",
+        "taille_octets": 989704,
+        "sha256": "964c154545e1ac4e1cb4b2ba60960a1effa2c56c31a2c300bf78fcc499b17c52"
+      }
+    ]
+  },
+  {
+    "id": "wood_planks_grey",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/wood_planks_grey/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/wood_planks_grey)",
+    "page": "https://polyhaven.com/a/wood_planks_grey",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rob Tuytel",
+    "utilise": "planches intérieures sous les pans",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/wood_planks_grey/wood_planks_grey_diff_2k.jpg",
+        "taille_octets": 998333,
+        "sha256": "31bdd475c6f1520fccc34a6823bfab8ba61ce5fd6dd97a3d1d868c21295e1000"
+      },
+      {
+        "fichier": "blender/source/polyhaven/wood_planks_grey/wood_planks_grey_nor_gl_2k.jpg",
+        "taille_octets": 647815,
+        "sha256": "466b35df82e1af23ece3882bda9b272a25ab6b89876dbeb369faf2eb50b4cb3a"
+      },
+      {
+        "fichier": "blender/source/polyhaven/wood_planks_grey/wood_planks_grey_rough_2k.jpg",
+        "taille_octets": 829157,
+        "sha256": "6df08068860c68dbdc1f5b37a69814bc981866ee9f60a9e3b9de67e498684039"
+      }
+    ]
+  },
+  {
+    "id": "herringbone_parquet",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/herringbone_parquet/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/herringbone_parquet)",
+    "page": "https://polyhaven.com/a/herringbone_parquet",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Jenelle van Heerden, Sergej Majboroda",
+    "utilise": "parquet en chevrons",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/herringbone_parquet/herringbone_parquet_diff_2k.jpg",
+        "taille_octets": 3482793,
+        "sha256": "8305c12adf1da61f4d267611948bfdc9293c9b9915da64e41cc1ab68c0167ff1"
+      },
+      {
+        "fichier": "blender/source/polyhaven/herringbone_parquet/herringbone_parquet_nor_gl_2k.jpg",
+        "taille_octets": 1854683,
+        "sha256": "8891325197ab8a77689506118fade7bc812944a03bcce47b802e4b8742e590cd"
+      },
+      {
+        "fichier": "blender/source/polyhaven/herringbone_parquet/herringbone_parquet_rough_2k.jpg",
+        "taille_octets": 2285252,
+        "sha256": "9fd86e1c5bff348625bab72091d7ea2fa80d197f8e4a5452b378ce8ae0abd9e5"
+      }
+    ]
+  },
+  {
+    "id": "stacked_stone_wall",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/stacked_stone_wall/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/stacked_stone_wall)",
+    "page": "https://polyhaven.com/a/stacked_stone_wall",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Dimitrios Savva",
+    "utilise": "cheminée intérieure et extérieure",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/stacked_stone_wall/stacked_stone_wall_diff_2k.jpg",
+        "taille_octets": 2812965,
+        "sha256": "90735b540339cbc273807755e6b2359fd0328fcd84fe96c50e9ce02ffe921b00"
+      },
+      {
+        "fichier": "blender/source/polyhaven/stacked_stone_wall/stacked_stone_wall_nor_gl_2k.jpg",
+        "taille_octets": 4072631,
+        "sha256": "d51530d724bc510796301f6bede9692b19793bbd35cbb07bb50bc80c7ca3db9b"
+      },
+      {
+        "fichier": "blender/source/polyhaven/stacked_stone_wall/stacked_stone_wall_rough_2k.jpg",
+        "taille_octets": 2397672,
+        "sha256": "5154eb0a3ea6242a895f58d45c960826eb683933ebd16461b2d44d511e033558"
+      }
+    ]
+  },
+  {
+    "id": "american_walnut_veneer",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/american_walnut_veneer/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/american_walnut_veneer)",
+    "page": "https://polyhaven.com/a/american_walnut_veneer",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Jenelle van Heerden",
+    "utilise": "bureau en noyer",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/american_walnut_veneer/american_walnut_veneer_diff_2k.jpg",
+        "taille_octets": 2418767,
+        "sha256": "278ed3382b3a28a95861a84ccf4f3b591abf96a203698152064d65fcc6425271"
+      },
+      {
+        "fichier": "blender/source/polyhaven/american_walnut_veneer/american_walnut_veneer_nor_gl_2k.jpg",
+        "taille_octets": 1959270,
+        "sha256": "1a78784fc40a10f72582cd91dadce3ba2dbe9ab08f8622c909d1c0647162a130"
+      },
+      {
+        "fichier": "blender/source/polyhaven/american_walnut_veneer/american_walnut_veneer_rough_2k.jpg",
+        "taille_octets": 2865130,
+        "sha256": "9a4df282cf8ea10e005c2c28abc77ee5287793738c1e1db619b600c9e9caa4f8"
+      }
+    ]
+  },
+  {
+    "id": "brown_leather",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/brown_leather/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/brown_leather)",
+    "page": "https://polyhaven.com/a/brown_leather",
+    "version": "2K JPG, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rob Tuytel",
+    "utilise": "chaise en cuir",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/brown_leather/brown_leather_albedo_2k.jpg",
+        "taille_octets": 2137518,
+        "sha256": "b0de2403a31efa31e501b0028c0bd8e504d5bd6318f4a5ce90c550c3067f96d8"
+      },
+      {
+        "fichier": "blender/source/polyhaven/brown_leather/brown_leather_nor_gl_2k.jpg",
+        "taille_octets": 3030702,
+        "sha256": "3386277290af50b4d464dc9a9f195bbf8dd6f137b9ae0274552397d2f0135c98"
+      },
+      {
+        "fichier": "blender/source/polyhaven/brown_leather/brown_leather_rough_2k.jpg",
+        "taille_octets": 2801956,
+        "sha256": "8a47afca2630310849034fe40ca9497db0956c67c0d933e6efd49d3cd2befe83"
+      }
+    ]
+  },
+  {
+    "id": "Lantern_01",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/Lantern_01/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/Lantern_01)",
+    "page": "https://polyhaven.com/a/Lantern_01",
+    "version": "glTF 1K, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rajil Jose Macatangay",
+    "utilise": "lanterne de la porte",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/Lantern_01/Lantern_01_1k.gltf",
+        "taille_octets": 4866,
+        "sha256": "d3f8d7a7afec96d55d3b7f20c3e329c909d19d37047902a826bc157f77c27819"
+      },
+      {
+        "fichier": "blender/source/polyhaven/Lantern_01/textures/Lantern_01_brass_arm_1k.jpg",
+        "taille_octets": 229054,
+        "sha256": "479e7105b170713373fdcca0c2f7dcce81913990f60cd4cfba1631f80f550191"
+      },
+      {
+        "fichier": "blender/source/polyhaven/Lantern_01/Lantern_01.bin",
+        "taille_octets": 864852,
+        "sha256": "cb0c7eaaea361546201ba1c4324581ac7147c221851657b6e23d2f854beabe49"
+      },
+      {
+        "fichier": "blender/source/polyhaven/Lantern_01/textures/Lantern_01_brass_nor_gl_1k.jpg",
+        "taille_octets": 180646,
+        "sha256": "95f89554c659712c7591a2a3d61178c9c0c0ef2c26e133005f24e2366a10f9b8"
+      },
+      {
+        "fichier": "blender/source/polyhaven/Lantern_01/textures/Lantern_01_brass_diff_1k.jpg",
+        "taille_octets": 140998,
+        "sha256": "d19d4c9417719a89ad824ce3a142f38f5e58c47b8640edca5eacca66918b608e"
+      }
+    ]
+  },
+  {
+    "id": "rock_07",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/rock_07/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/rock_07)",
+    "page": "https://polyhaven.com/a/rock_07",
+    "version": "glTF 1K, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Jenelle van Heerden",
+    "utilise": "rocher, variante 1",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/rock_07/rock_07_1k.gltf",
+        "taille_octets": 2979,
+        "sha256": "efcc2dcaa133ff8ad5c865dc2135772e8f5dbc83fa38db2ee2cf25382436b6e6"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_07/rock_07.bin",
+        "taille_octets": 468936,
+        "sha256": "e4a532a6d6cf4a08c288f501b790f32cba0528136a29959ce774c3cd39369e7e"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_07/textures/rock_07_arm_1k.jpg",
+        "taille_octets": 309735,
+        "sha256": "1ed76e9a8542c76bdc6b7b018720ae1f52cd75d9f5ae719f613de3f5032cf4da"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_07/textures/rock_07_diff_1k.jpg",
+        "taille_octets": 635452,
+        "sha256": "8ff1965aa1664cc4abcc0131c44ee2b97ab14d6e131d7a51429ff261eeb101c8"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_07/textures/rock_07_nor_gl_1k.jpg",
+        "taille_octets": 766986,
+        "sha256": "57cb2210951aeb376164fce5f7c65f03e5599def04873b56cad0f173c275d78d"
+      }
+    ]
+  },
+  {
+    "id": "rock_09",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/rock_09/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/rock_09)",
+    "page": "https://polyhaven.com/a/rock_09",
+    "version": "glTF 1K, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Jenelle van Heerden",
+    "utilise": "rocher, variante 2",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/rock_09/rock_09_1k.gltf",
+        "taille_octets": 2745,
+        "sha256": "636e57eb0090889627da18edaec202ff9f65f83101b94f91b7da4d21dc080ab9"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_09/textures/rock_09_arm_1k.jpg",
+        "taille_octets": 322950,
+        "sha256": "594e2cec49e6bb40bd9bab2649e37dcc261079456cf4d6f680f56770c19db5ea"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_09/textures/rock_09_nor_gl_1k.jpg",
+        "taille_octets": 757031,
+        "sha256": "2195b5c7da3a23af2a5f93dbb20f38bc069028509b106397bc8d2aee0bc55729"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_09/textures/rock_09_diff_1k.jpg",
+        "taille_octets": 595103,
+        "sha256": "afb7ae5ae82238d304aba589391ac6bc87f7cf1dbfe50980c21f762cfdd87efd"
+      },
+      {
+        "fichier": "blender/source/polyhaven/rock_09/rock_09.bin",
+        "taille_octets": 286592,
+        "sha256": "780c37d6fc11ca3a01c3763535ef883908b6007271a46bd446d2289ded820751"
+      }
+    ]
+  },
+  {
+    "id": "boulder_01",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/boulder_01/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/boulder_01)",
+    "page": "https://polyhaven.com/a/boulder_01",
+    "version": "glTF 1K, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "Rico Cilliers",
+    "utilise": "rocher, variante 3",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/boulder_01/boulder_01_1k.gltf",
+        "taille_octets": 2773,
+        "sha256": "51487934db898b4c24072780a451e34eca5c02e3ada24a62bbc600bbc4019e92"
+      },
+      {
+        "fichier": "blender/source/polyhaven/boulder_01/textures/boulder_01_arm_1k.jpg",
+        "taille_octets": 659386,
+        "sha256": "c57187c5746b6be913fa53846cb44ff78743e7ca5000f131c9627b99563c2b87"
+      },
+      {
+        "fichier": "blender/source/polyhaven/boulder_01/textures/boulder_01_diff_1k.jpg",
+        "taille_octets": 987467,
+        "sha256": "c38f0e918f6dc16b8d386ba3cdd89805c78320c119a1ceec85856f82b09a65b8"
+      },
+      {
+        "fichier": "blender/source/polyhaven/boulder_01/boulder_01.bin",
+        "taille_octets": 2938808,
+        "sha256": "7f5b06503d62bd95bfe9c6b8a354a5cc8ff04a4d271a8cf87a3e3125db4232d7"
+      },
+      {
+        "fichier": "blender/source/polyhaven/boulder_01/textures/boulder_01_nor_gl_1k.jpg",
+        "taille_octets": 1183552,
+        "sha256": "0810cf6e89d89bb6eb065b4d2e2855288f5dcbd2c15c6e40ab90d462021b50aa"
+      }
+    ]
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/book_encyclopedia_set_01)",
+    "page": "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "version": "glTF 1K, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "John Malcolm",
+    "utilise": "livres de la bibliothèque",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+        "taille_octets": 55011,
+        "sha256": "89eb80fffd619ebbe5043d632bd8cf25b2d68a3614aee2f356e850c69ae498ba"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_diff_1k.jpg",
+        "taille_octets": 126794,
+        "sha256": "a456aae6ef0ab24769527cccac5313a802ad253584c49fc10a377ce75969d382"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+        "taille_octets": 2547932,
+        "sha256": "bbc726698b6e40ab5537b73e082f7bb4db97b9e6f978f52cdaf763dddc85d9ba"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg",
+        "taille_octets": 193390,
+        "sha256": "705f4380c654c44d086ceb120595078e562438c6e4ba01458d2d23fd61483d9d"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_arm_1k.jpg",
+        "taille_octets": 189997,
+        "sha256": "ab19b627092da77770de2212a04785940feb2df0957cab8993742a6b8b3f7bff"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg",
+        "taille_octets": 19941,
+        "sha256": "17ad410f2d1aab487e47c729a5b988ea4e4d196679c8696331b7960e77a91c17"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_diff_1k.jpg",
+        "taille_octets": 115297,
+        "sha256": "b552d6829b75db7a75012bb761068c63507b69e8e944597ea53f6d1a70efa36c"
+      },
+      {
+        "fichier": "blender/source/polyhaven/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg",
+        "taille_octets": 12684,
+        "sha256": "62d875e9427f5d71f1bb4d9dc9569e34465bfd3067b8b13f5644b73e23a09fa3"
+      }
+    ]
+  },
+  {
+    "id": "ceramic_vase_02",
+    "phase": "03",
+    "fichier": "blender/source/polyhaven/ceramic_vase_02/ (hors Git, comme tout blender/source/)",
+    "source": "https://dl.polyhaven.org (API https://api.polyhaven.com/files/ceramic_vase_02)",
+    "page": "https://polyhaven.com/a/ceramic_vase_02",
+    "version": "glTF 1K, téléchargé le 2026-12-09",
+    "licence": "CC0 1.0 (https://polyhaven.com/license)",
+    "auteurs": "James Ray Cock",
+    "utilise": "vase de la branche de sapin",
+    "accord": "prompts/03-reponses-plan.md, réponse 4",
+    "fichiers": [
+      {
+        "fichier": "blender/source/polyhaven/ceramic_vase_02/ceramic_vase_02_1k.gltf",
+        "taille_octets": 2716,
+        "sha256": "1bda047833b68c2c1b190ee53a55b1aa42d30748c84739909b6ca65b2f2d76c9"
+      },
+      {
+        "fichier": "blender/source/polyhaven/ceramic_vase_02/textures/ceramic_vase_02_nor_gl_1k.jpg",
+        "taille_octets": 164130,
+        "sha256": "29fc2dc6f236d29d403367517249a32c87eb7ce4b70d79ba9ee22d7571eb153f"
+      },
+      {
+        "fichier": "blender/source/polyhaven/ceramic_vase_02/textures/ceramic_vase_02_diff_1k.jpg",
+        "taille_octets": 98894,
+        "sha256": "12320e404c744095945b164293e522baadb6a0b393648f5908bfea2903f7fcc0"
+      },
+      {
+        "fichier": "blender/source/polyhaven/ceramic_vase_02/ceramic_vase_02.bin",
+        "taille_octets": 293776,
+        "sha256": "b8e13a9fc140b563526afd11bb233d3a838f03abc779824504d89186dfaacd3a"
+      },
+      {
+        "fichier": "blender/source/polyhaven/ceramic_vase_02/textures/ceramic_vase_02_rough_1k.jpg",
+        "taille_octets": 190645,
+        "sha256": "137ffbd61551654d94aebfd5f0b18fe9d85ed5c1515d32cca65c9db62fccd01b"
+      }
+    ]
+  },
+  {
+    "id": "ktx-software",
+    "phase": "03",
+    "type": "outil",
+    "fichier": "C:\\Program Files\\KTX-Software\\bin\\ktx.exe (installé par Kerem, hors dépôt, ajouté au PATH utilisateur)",
+    "source": "https://github.com/KhronosGroup/KTX-Software/releases/tag/v4.4.2 (KTX-Software-4.4.2-Windows-x64.exe)",
+    "version": "v4.4.2 (ktx --version), vérifié le 10/12/2026",
+    "licence": "Apache 2.0",
+    "utilise": "compression des textures en KTX2 (Basis Universal : UASTC et ETC1S) par @gltf-transform/cli",
+    "taille_octets": 2034592,
+    "sha256_ktx_exe": "9718ed380605db33e18a74621978434cedaf119fa4fe25e142a30cabe02c34ef"
+  },
+  {
+    "id": "nasa-missions",
+    "phase": "03",
+    "fichier": "blender/source/nasa/missions.png (hors Git, comme tout blender/source/)",
+    "source": "https://github.com/krm3z/nasa-data-pipeline/blob/main/docs/missions.png",
+    "version": "commit du 16/10/2026 « Page Missions Power BI et README complet »",
+    "licence": "dépôt de Kerem ; image créée par Kerem (sa partie du projet NASA, confirmé le 10/12/2026 : prompts/03-reponses-arret1.md)",
+    "utilise": "écran de l’intérieur et rendu fixe des compétences, en ambre monochrome (blender/textures/scene/ecran-missions-ambre.png)",
+    "taille_octets": 49554,
+    "sha256": "2ba20a707ff0822fd938a2975a19d36b01b9fbed4b2e6a1de9f9d1ae86c0bef2"
   }
 ]

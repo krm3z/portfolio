@@ -1,0 +1,32 @@
+{
+  "arrivee-bureau": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "accueil-bureau": {
+    "appels": "32 scène · 77 avec lueur et post-traitement",
+    "triangles": "142 713",
+    "textures": "37",
+    "ips": "61"
+  },
+  "arrivee-chemin-bureau": {
+    "appels": "22 scène · 58 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "arrivee-mobile": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "accueil-mobile": {
+    "appels": "34 scène · 81 avec lueur et post-traitement",
+    "triangles": "142 955",
+    "textures": "39",
+    "ips": "60"
+  }
+}

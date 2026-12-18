@@ -1,0 +1,26 @@
+{
+  "arrivee-mobile": {
+    "appels": "25 scène · 65 avec lueur et post-traitement",
+    "triangles": "138 518",
+    "textures": "34",
+    "ips": "60"
+  },
+  "accueil-mobile": {
+    "appels": "36 scène · 85 avec lueur et post-traitement",
+    "triangles": "153 903",
+    "textures": "42",
+    "ips": "61"
+  },
+  "competences-mobile": {
+    "appels": "35 scène · 83 avec lueur et post-traitement",
+    "triangles": "129 612",
+    "textures": "40",
+    "ips": "60"
+  },
+  "contact-mobile": {
+    "appels": "29 scène · 72 avec lueur et post-traitement",
+    "triangles": "133 886",
+    "textures": "38",
+    "ips": "60"
+  }
+}

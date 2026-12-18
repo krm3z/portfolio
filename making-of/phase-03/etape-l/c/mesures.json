@@ -1,0 +1,20 @@
+{
+  "accueil-bureau": {
+    "appels": "32 scène · 77 avec lueur et post-traitement",
+    "triangles": "142 713",
+    "textures": "37",
+    "ips": "61"
+  },
+  "sphere-cuite-bureau": {
+    "appels": "23 scène · 60 avec lueur et post-traitement",
+    "triangles": "133 296",
+    "textures": "37",
+    "ips": "60"
+  },
+  "accueil-mobile": {
+    "appels": "34 scène · 81 avec lueur et post-traitement",
+    "triangles": "142 955",
+    "textures": "39",
+    "ips": "60"
+  }
+}

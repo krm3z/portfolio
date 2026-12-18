@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1560" viewBox="0 0 2400 1560">
+<rect width="2400" height="1560" fill="#0E0F11"/>
+<text x="56" y="70" font-family="Consolas, monospace" font-size="30" font-weight="500" fill="#EDEDEA">Phase 03 · cabane A-frame · proposition à valider (v1, avant modélisation)</text>
+<text x="56" y="104" font-family="Consolas, monospace" font-size="16" fill="#9A9C9F">Repère Blender : X à droite, Y en profondeur, Z en haut · origine au pied de la façade, au centre · cotes en mètres · ambre = sources de lumière</text>
+<text x="45.2" y="248.6" font-family="Consolas, 'Geist Mono', monospace" font-size="18" font-weight="500" fill="#EDEDEA" text-anchor="start">PLAN AU SOL · façade en bas (-Y)</text>
+<polygon points="116,1180.8 824,1180.8 824,366.6 116,366.6" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="824" y="360.6" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">bord du toit (débord 0,6 devant, 0,3 derrière)</text>
+<polygon points="172.72,1095.84 767.28,1095.84 767.28,419.7 172.72,419.7" fill="#16171A" stroke="#EDEDEA" stroke-width="2"/>
+<line x1="223.29" y1="1095.84" x2="223.29" y2="419.7" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="716.71" y1="1095.84" x2="716.71" y2="419.7" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="720.71" y="531.8" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#9A9C9F" text-anchor="start">1,0 m</text>
+<line x1="263.75" y1="1095.84" x2="263.75" y2="419.7" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<line x1="676.25" y1="1095.84" x2="676.25" y2="419.7" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="680.25" y="567.2" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#9A9C9F" text-anchor="start">1,8 m</text>
+<text x="45.2" y="289.9" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">tirets verticaux : hauteur libre de 1,0 et 1,8 m sous les pans</text>
+<text x="45.2" y="311.14" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">pans du toit = murs latéraux : rien de haut contre eux</text>
+<line x1="172.72" y1="1102.92" x2="767.28" y2="1102.92" fill="none" stroke="#EDEDEA" stroke-width="3" />
+<polygon points="291.23,1110 300.67,1110 300.67,1095.84 291.23,1095.84" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<polygon points="403.33,1110 412.77,1110 412.77,1095.84 403.33,1095.84" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<polygon points="465.28,1110 474.72,1110 474.72,1095.84 465.28,1095.84" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<polygon points="612.78,1110 622.22,1110 622.22,1095.84 612.78,1095.84" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<line x1="295.95" y1="1102.92" x2="408.05" y2="1102.92" stroke="#0E0F11" stroke-width="5"/>
+<line x1="295.95" y1="1095.84" x2="295.95" y2="983.74" fill="none" stroke="#EDEDEA" stroke-width="2" />
+<path d="M295.95 983.74 A 112.1 112.1 0 0 1 408.05 1095.84" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="198.6" y="1147.76" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="start">PORTE 0,95 × 2,05</text>
+<text x="198.6" y="1169" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">charnière à gauche</text>
+<text x="198.6" y="1190.24" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">ouvre vers l’intérieur</text>
+<text x="588" y="1147.76" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="start">FENETRE : façade vitrée</text>
+<circle cx="352" cy="1174.9" r="5.9" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="360" y="1178.9" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#EDEDEA" text-anchor="start">ANCHOR_DOOR</text>
+<circle cx="499.5" cy="1113.54" r="5.9" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="507.5" y="1127.54" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#EDEDEA" text-anchor="start">ANCHOR_WINDOW_OUT</text>
+<polygon points="192.7,1269.3 576.2,1269.3 576.2,1110 192.7,1110" fill="none" stroke="#9A9C9F" stroke-width="1.2" />
+<text x="576.2" y="1285.3" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">perron (plancher à 0,36)</text>
+<polygon points="281.2,1304.7 422.8,1304.7 422.8,1269.3 281.2,1269.3" fill="none" stroke="#9A9C9F" stroke-width="1.2" />
+<polygon points="281.2,1340.1 422.8,1340.1 422.8,1304.7 281.2,1304.7" fill="none" stroke="#9A9C9F" stroke-width="1.2" />
+<text x="275.2" y="1322.4" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">2 marches</text>
+<circle cx="425.16" cy="1119.44" r="8.26" fill="#F2A33A" fill-opacity="1" stroke="none"/>
+<text x="435.16" y="1113.44" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#F2A33A" text-anchor="start">lanterne</text>
+<polygon points="310.7,879.9 611.6,879.9 611.6,596.7 310.7,596.7" fill="#EDEDEA" fill-opacity="0.04" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="605.6" y="612.7" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">tapis</text>
+<polygon points="357.9,856.3 446.4,856.3 446.4,667.5 357.9,667.5" fill="#9A9C9F" fill-opacity="0.25" stroke="#EDEDEA" stroke-width="1.5"/>
+<text x="357.9" y="659.5" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">bureau 1,6 × 0,75 · plateau 0,655</text>
+<line x1="365.94" y1="808.26" x2="387.62" y2="727.34" stroke="#F2A33A" stroke-width="5"/>
+<text x="376.78" y="834.9" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#F2A33A" text-anchor="middle">écran 32″</text>
+<polygon points="424.33,793.17 440.85,793.17 440.85,741.25 424.33,741.25" fill="none" stroke="#EDEDEA" stroke-width="1" />
+<circle cx="387.4" cy="693.46" r="14.16" fill="#F2A33A" fill-opacity="0.9" stroke="none"/>
+<text x="399.4" y="697.46" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#F2A33A" text-anchor="start">lampe</text>
+<circle cx="428.7" cy="835.06" r="5.9" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<polygon points="396.84,844.5 420.44,844.5 420.44,811.46 396.84,811.46" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<circle cx="499.5" cy="756" r="38.94" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<polygon points="470,785.5 529,785.5 529,726.5 470,726.5" fill="#EDEDEA" fill-opacity="0.12" stroke="#EDEDEA" stroke-width="1.5"/>
+<polygon points="467.64,732.4 531.36,732.4 531.36,717.06 467.64,717.06" fill="#EDEDEA" fill-opacity="0.7" stroke="none"/>
+<line x1="499.5" y1="756" x2="499.5" y2="791.4" stroke="#EDEDEA" stroke-width="2" marker-end="url(#fl)"/>
+<line x1="499.5" y1="756" x2="464.1" y2="756" stroke="#9A9C9F" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#fl)"/>
+<text x="548.34" y="741.84" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="start">CHAISE_PIVOT · ANCHOR_SEAT</text>
+<text x="548.34" y="761.9" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">assise 0,315</text>
+<text x="548.34" y="781.96" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">repos : face à la vitre</text>
+<text x="548.34" y="802.02" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">taper : -90°, face au bureau</text>
+<circle cx="455.84" cy="1045.1" r="25.96" fill="none" stroke="#EDEDEA" stroke-width="1.5" />
+<text x="455.84" y="1089.1" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="middle">ANCHOR_COAT</text>
+<line x1="609.24" y1="1086.4" x2="639.92" y2="1081.68" stroke="#9A9C9F" stroke-width="3"/>
+<text x="645.92" y="1078.6" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">skis</text>
+<polygon points="287.1,461 452.3,461 452.3,419.7 287.1,419.7" fill="#9A9C9F" fill-opacity="0.3" stroke="#EDEDEA" stroke-width="1.5"/>
+<text x="369.7" y="477" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">bibliothèque 1,4 × 1,95</text>
+<polygon points="523.1,466.9 676.5,466.9 676.5,419.7 523.1,419.7" fill="#9A9C9F" fill-opacity="0.45" stroke="#EDEDEA" stroke-width="1.5"/>
+<polygon points="534.9,520 664.7,520 664.7,466.9 534.9,466.9" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<polygon points="564.4,462.18 635.2,462.18 635.2,431.5 564.4,431.5" fill="#F2A33A" fill-opacity="0.85" stroke="none"/>
+<text x="599.8" y="536" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">cheminée · foyer surélevé</text>
+<polygon points="588,496.4 658.8,496.4 658.8,425.6 588,425.6" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<polygon points="499.5,1060.44 633.95,425.52 365.05,425.52" fill="#EDEDEA" fill-opacity="0.05" stroke="#EDEDEA" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="499.5" cy="1060.44" r="8.26" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="507.5" y="1052.44" font-family="Consolas, 'Geist Mono', monospace" font-size="13" font-weight="400" fill="#EDEDEA" text-anchor="start">CAM_ACCUEIL 85 mm</text>
+<polygon points="672.96,938.9 527.9,628.97 336.47,876.62" fill="#9A9C9F" fill-opacity="0.05" stroke="#9A9C9F" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="672.96" cy="938.9" r="8.26" fill="#9A9C9F" fill-opacity="1" stroke="none"/>
+<text x="680.96" y="930.9" font-family="Consolas, 'Geist Mono', monospace" font-size="13" font-weight="400" fill="#9A9C9F" text-anchor="start">CAM_COMPETENCES 35 mm</text>
+<polyline points="352,1021.5 416.9,986.1 588,815 499.5,799.66" fill="none" stroke="#EDEDEA" stroke-width="1.2" stroke-dasharray="2 6"/>
+<circle cx="352" cy="1021.5" r="5.31" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="359" y="1035.5" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#EDEDEA" text-anchor="start">W1</text>
+<circle cx="416.9" cy="986.1" r="5.31" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="423.9" y="1000.1" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#EDEDEA" text-anchor="start">W2</text>
+<circle cx="588" cy="815" r="5.31" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="595" y="829" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#EDEDEA" text-anchor="start">W3</text>
+<circle cx="499.5" cy="799.66" r="5.31" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="475.5" y="813.66" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#EDEDEA" text-anchor="start">W4</text>
+<text x="45.2" y="879.9" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="start">ANCHOR_WALK_DESK W1→W4</text>
+<text x="45.2" y="901.14" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">W4 : 0,37 m devant l’assise,</text>
+<text x="45.2" y="922.38" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">face à -Y (départ de standToSit)</text>
+<line x1="116" y1="1387.3" x2="824" y2="1387.3" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<text x="470" y="1405.3" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">largeur au sol 6,0 · plancher intérieur 5,0</text>
+<line x1="853.5" y1="1110" x2="853.5" y2="402" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<text x="861.5" y="756" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">profondeur 6,0</text>
+<text x="487.7" y="938.9" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">vitre → assise 3,00 m</text>
+<text x="1164.6" y="178" font-family="Consolas, 'Geist Mono', monospace" font-size="18" font-weight="500" fill="#EDEDEA" text-anchor="start">FAÇADE · vue depuis -Y</text>
+<path d="M1126.2 693.2 Q 1235 667.6 1292.6 683.6 L 1471.8 683.6 Q 1587 664.4 1663.8 690" fill="none" stroke="#9A9C9F" stroke-width="1.2" />
+<polygon points="1395,242 1203,690 1587,690" fill="#16171A" stroke="#EDEDEA" stroke-width="2"/>
+<polygon points="1395,290.74 1223.89,690 1566.11,690" fill="#F2A33A" fill-opacity="0.07" stroke="#EDEDEA" stroke-width="1.2"/>
+<polygon points="1459,391.33 1459,357.2 1497.4,357.2 1497.4,480.93" fill="#9A9C9F" fill-opacity="0.55" stroke="#EDEDEA" stroke-width="1.2"/>
+<polygon points="1455.8,357.2 1500.6,357.2 1500.6,346.96 1455.8,346.96" fill="#EDEDEA" fill-opacity="0.85" stroke="none"/>
+<polygon points="1395,242 1379.96,277.09 1364.92,312.19 1349.88,347.28 1334.84,382.37 1319.8,417.47 1304.76,452.56 1289.72,487.65 1274.68,522.75 1259.64,557.84 1244.6,592.93 1229.56,628.03 1214.52,663.12 1192.8,653.81 1208.67,619.07 1224.54,584.34 1240.41,549.6 1256.28,514.86 1272.15,480.12 1288.02,445.38 1303.89,410.65 1319.76,375.91 1335.63,341.17 1351.5,306.43 1367.37,271.7 1383.23,236.96" fill="#EDEDEA" fill-opacity="0.85" stroke="none"/>
+<polygon points="1395,242 1410.04,277.09 1425.08,312.19 1440.12,347.28 1455.16,382.37 1470.2,417.47 1485.24,452.56 1500.28,487.65 1515.32,522.75 1530.36,557.84 1545.4,592.93 1560.44,628.03 1575.48,663.12 1597.2,653.81 1581.33,619.07 1565.46,584.34 1549.59,549.6 1533.72,514.86 1517.85,480.12 1501.98,445.38 1486.11,410.65 1470.24,375.91 1454.37,341.17 1438.5,306.43 1422.63,271.7 1406.77,236.96" fill="#EDEDEA" fill-opacity="0.85" stroke="none"/>
+<text x="1511" y="354" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">cheminée 0,6 × 0,6 · ANCHOR_FUMEE</text>
+<polygon points="1334.2,627.6 1382.2,627.6 1382.2,625.04 1334.2,625.04" fill="#9A9C9F" fill-opacity="0.8" stroke="none"/>
+<polygon points="1341.88,613.52 1347,613.52 1347,587.92 1341.88,587.92" fill="#F2A33A" fill-opacity="0.9" stroke="none"/>
+<circle cx="1409.72" cy="590.16" r="7.04" fill="#0E0F11" fill-opacity="0.95" stroke="none"/>
+<path d="M1418.68 646.8 L 1419.96 599.76 Q 1407.8 595.28 1403.32 606.16 L 1391.8 621.2 L 1404.6 631.76 L 1393.08 634.96 L 1391.8 666.96 L 1399.48 666.96 L 1407.8 643.6 Z" fill="#0E0F11" fill-opacity="0.95" stroke="none"/>
+<polygon points="1418.68,646.8 1426.36,646.8 1426.36,609.36 1418.68,609.36" fill="#0E0F11" fill-opacity="0.95" stroke="none"/>
+<circle cx="1350.2" cy="598.16" r="5.76" fill="#F2A33A" fill-opacity="0.95" stroke="none"/>
+<line x1="1300.6" y1="666.96" x2="1300.6" y2="530" fill="none" stroke="#EDEDEA" stroke-width="2.2" />
+<line x1="1361.4" y1="666.96" x2="1361.4" y2="530" fill="none" stroke="#EDEDEA" stroke-width="2.2" />
+<line x1="1395" y1="666.96" x2="1395" y2="290.74" fill="none" stroke="#EDEDEA" stroke-width="2.2" />
+<line x1="1475" y1="666.96" x2="1475" y2="530" fill="none" stroke="#EDEDEA" stroke-width="2.2" />
+<line x1="1292.46" y1="530" x2="1497.54" y2="530" fill="none" stroke="#EDEDEA" stroke-width="2.2" />
+<line x1="1330.04" y1="442.32" x2="1459.96" y2="442.32" fill="none" stroke="#EDEDEA" stroke-width="2.2" />
+<polygon points="1300.6,666.96 1361.4,666.96 1361.4,535.76 1300.6,535.76" fill="#16171A" stroke="#EDEDEA" stroke-width="1.5"/>
+<line x1="1312.76" y1="663.76" x2="1312.76" y2="538.96" fill="none" stroke="#9A9C9F" stroke-width="0.8" />
+<line x1="1324.92" y1="663.76" x2="1324.92" y2="538.96" fill="none" stroke="#9A9C9F" stroke-width="0.8" />
+<line x1="1337.08" y1="663.76" x2="1337.08" y2="538.96" fill="none" stroke="#9A9C9F" stroke-width="0.8" />
+<line x1="1349.24" y1="663.76" x2="1349.24" y2="538.96" fill="none" stroke="#9A9C9F" stroke-width="0.8" />
+<line x1="1300.6" y1="666.32" x2="1361.4" y2="666.32" stroke="#F2A33A" stroke-width="2.5" stroke-opacity="0.8"/>
+<text x="1331" y="529.76" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="middle">PORTE</text>
+<circle cx="1370.68" cy="565.2" r="5.12" fill="#F2A33A" fill-opacity="1" stroke="none"/>
+<polygon points="1244.6,670.8 1452.6,670.8 1452.6,666.96 1244.6,666.96" fill="#9A9C9F" fill-opacity="0.7" stroke="none"/>
+<polygon points="1292.6,678.48 1369.4,678.48 1369.4,674.64 1292.6,674.64" fill="#9A9C9F" fill-opacity="0.6" stroke="none"/>
+<polygon points="1292.6,690 1369.4,690 1369.4,686.16 1292.6,686.16" fill="#9A9C9F" fill-opacity="0.5" stroke="none"/>
+<line x1="1622.2" y1="690" x2="1622.2" y2="242" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<text x="1630.2" y="466" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">faîtage 7,0</text>
+<text x="1630.2" y="488.4" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">pente 66,8°</text>
+<line x1="1203" y1="718.8" x2="1587" y2="718.8" fill="none" stroke="#9A9C9F" stroke-width="1" />
+<text x="1395" y="736.8" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">6,0</text>
+<text x="1164.6" y="280.4" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">traverses à 2,50 (tête de porte) et 3,87</text>
+<text x="1164.6" y="299.6" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">montant central jusqu’au faîtage (DA)</text>
+<text x="1840.2" y="178" font-family="Consolas, 'Geist Mono', monospace" font-size="18" font-weight="500" fill="#EDEDEA" text-anchor="start">COUPE À Y = 3,0 · par l’avatar</text>
+<polygon points="2045,242 1853,690 1873.89,690 2045,290.74 2216.11,690 2237,690" fill="#9A9C9F" fill-opacity="0.35" stroke="#EDEDEA" stroke-width="1.5"/>
+<polygon points="1883.76,672.08 2206.24,672.08 2206.24,666.96 1883.76,666.96" fill="#EDEDEA" fill-opacity="0.8" stroke="none"/>
+<line x1="1991.83" y1="414.8" x2="2098.17" y2="414.8" stroke="#9A9C9F" stroke-width="6"/>
+<text x="2045" y="404.8" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">entrait (poutre apparente) à 4,3</text>
+<line x1="1911.19" y1="602.96" x2="2178.81" y2="602.96" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="2184.81" y="606.96" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#9A9C9F" text-anchor="start">1,0</text>
+<line x1="1933.13" y1="551.76" x2="2156.87" y2="551.76" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="2162.87" y="555.76" font-family="Consolas, 'Geist Mono', monospace" font-size="11" font-weight="400" fill="#9A9C9F" text-anchor="start">1,8</text>
+<polygon points="1984.2,627.6 2032.2,627.6 2032.2,625.04 1984.2,625.04" fill="#EDEDEA" fill-opacity="0.8" stroke="none"/>
+<polygon points="1986.12,666.96 1988.68,666.96 1988.68,627.6 1986.12,627.6" fill="#EDEDEA" fill-opacity="0.6" stroke="none"/>
+<polygon points="2027.72,666.96 2030.28,666.96 2030.28,627.6 2027.72,627.6" fill="#EDEDEA" fill-opacity="0.6" stroke="none"/>
+<polygon points="1991.88,613.52 1995.72,613.52 1995.72,587.92 1991.88,587.92" fill="#F2A33A" fill-opacity="1" stroke="none"/>
+<polygon points="2045,651.92 2077,651.92 2077,646.8 2045,646.8" fill="#EDEDEA" fill-opacity="0.7" stroke="none"/>
+<polygon points="2073.8,646.8 2080.2,646.8 2080.2,608.4 2073.8,608.4" fill="#EDEDEA" fill-opacity="0.7" stroke="none"/>
+<line x1="2061" y1="666.96" x2="2061" y2="651.92" fill="none" stroke="#EDEDEA" stroke-width="2" />
+<circle cx="2059.72" cy="590.16" r="7.04" fill="#0E0F11" fill-opacity="1" stroke="none"/>
+<path d="M2068.68 646.8 L 2069.96 599.76 L 2053.32 606.16 L 2041.8 621.2 L 2054.6 631.76 L 2041.8 666.96 L 2057.8 646.8 Z" fill="#0E0F11" stroke="#EDEDEA" stroke-width="1"/>
+<text x="1978.2" y="629.04" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">plateau 0,655</text>
+<text x="2087.4" y="650.8" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">assise 0,315</text>
+<circle cx="2155.08" cy="574.16" r="4.48" fill="#9A9C9F" fill-opacity="1" stroke="none"/>
+<text x="2163.08" y="566.16" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">CAM_COMPETENCES</text>
+<text x="1840.2" y="280.4" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">bureau et écran sous 1,3 m : loin des pans</text>
+<text x="1840.2" y="299.6" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">pas de mezzanine</text>
+<text x="1299.2" y="832.4" font-family="Consolas, 'Geist Mono', monospace" font-size="18" font-weight="500" fill="#EDEDEA" text-anchor="start">COUPE À X = 0,25 · cadrage de l’accueil (vue depuis +X)</text>
+<line x1="1170.4" y1="1435" x2="1980" y2="1435" fill="none" stroke="#9A9C9F" stroke-width="1.2" />
+<polygon points="1354.4,1409.24 1892.6,1409.24 1892.6,1401.88 1354.4,1401.88" fill="#EDEDEA" fill-opacity="0.8" stroke="none"/>
+<line x1="1299.2" y1="891.73" x2="1934" y2="891.73" fill="none" stroke="#EDEDEA" stroke-width="2" />
+<line x1="1354.4" y1="914.73" x2="1892.6" y2="914.73" fill="none" stroke="#9A9C9F" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="1892.6" y="906.73" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">dessous du toit à 5,66</text>
+<polygon points="1354.4,1401.88 1365.44,1401.88 1365.44,914.73 1354.4,914.73" fill="#F2A33A" fill-opacity="0.05" stroke="#EDEDEA" stroke-width="1.5"/>
+<text x="1359" y="906.73" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">vitre</text>
+<polygon points="1892.6,1435 1906.4,1435 1906.4,914.73 1892.6,914.73" fill="#9A9C9F" fill-opacity="0.3" stroke="#EDEDEA" stroke-width="1.2"/>
+<line x1="1593.6" y1="1039.4" x2="1630.4" y2="1039.4" stroke="#9A9C9F" stroke-width="7"/>
+<line x1="1648.8" y1="1039.4" x2="1685.6" y2="1039.4" stroke="#9A9C9F" stroke-width="7"/>
+<polygon points="1230.2,1418.44 1354.4,1418.44 1354.4,1401.88 1230.2,1401.88" fill="#9A9C9F" fill-opacity="0.6" stroke="none"/>
+<polygon points="1552.2,1345.3 1699.4,1345.3 1699.4,1341.62 1552.2,1341.62" fill="#EDEDEA" fill-opacity="0.75" stroke="none"/>
+<polygon points="1671.8,1341.62 1681,1341.62 1681,1302.98 1671.8,1302.98" fill="#F2A33A" fill-opacity="0.9" stroke="none"/>
+<polygon points="1607.4,1380.26 1653.4,1380.26 1653.4,1372.9 1607.4,1372.9" fill="#EDEDEA" fill-opacity="0.6" stroke="none"/>
+<polygon points="1646.96,1372.9 1658,1372.9 1658,1317.7 1646.96,1317.7" fill="#EDEDEA" fill-opacity="0.6" stroke="none"/>
+<circle cx="1635" cy="1291.48" r="10.12" fill="#0E0F11" fill-opacity="1" stroke="none"/>
+<rect x="1619.36" y="1302.52" width="27.6" height="69" fill="#0E0F11" stroke="#EDEDEA" stroke-width="1"/>
+<polygon points="1814.4,1401.88 1892.6,1401.88 1892.6,1369.68 1814.4,1369.68" fill="#9A9C9F" fill-opacity="0.7" stroke="none"/>
+<polygon points="1855.8,1369.68 1892.6,1369.68 1892.6,1273.08 1855.8,1273.08" fill="#9A9C9F" fill-opacity="0.5" stroke="none"/>
+<polygon points="1860.4,1365.08 1888,1365.08 1888,1323.68 1860.4,1323.68" fill="#F2A33A" fill-opacity="0.9" stroke="none"/>
+<polygon points="1846.6,1282.28 1892.6,1282.28 1892.6,1274.92 1846.6,1274.92" fill="#EDEDEA" fill-opacity="0.7" stroke="none"/>
+<text x="1851.2" y="1265.08" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="end">cheminée et bibliothèque</text>
+<polygon points="1393.04,1298.84 1892.6,1382.04 1892.6,1262.77" fill="#EDEDEA" fill-opacity="0.05" stroke="#EDEDEA" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="1393.04" cy="1298.84" r="5.52" fill="#EDEDEA" fill-opacity="1" stroke="none"/>
+<text x="1401.04" y="1288.84" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#EDEDEA" text-anchor="start">CAM_ACCUEIL</text>
+<text x="1630.4" y="1252.84" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="middle">buste : 0,62 m de haut à 2,58 m</text>
+<text x="1179.6" y="1410.44" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">perron</text>
+<text x="1552.2" y="1333.62" font-family="Consolas, 'Geist Mono', monospace" font-size="12" font-weight="400" fill="#9A9C9F" text-anchor="start">bureau</text>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EDEDEA"/></marker></defs>
+</svg>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visionneuse des scènes · phase 03</title>
+  <meta name="description" content="Visionneuse de test des scènes 3D (phase 03, étape K) : extérieur et intérieur, tombée de la nuit, caméras des ancres, avatar assis, sphère de contrôle.">
+  <!-- Phase 03 · étape K. Servie en local depuis la racine du dépôt (npx serve, ou scripts/scene-visionneuse-captures.mjs). -->
+  <link rel="stylesheet" href="../design/tokens.css">
+  <link rel="stylesheet" href="../design/src/vendor/geist-mono.css">
+  <style>
+    html, body { margin: 0; height: 100%; background: var(--night); color: var(--snow); }
+    body { font-family: var(--font-mono); font-size: var(--fs-etiquette); overflow: hidden; }
+    canvas { display: block; width: 100vw; height: 100vh; touch-action: none; }
+    .panneau {
+      position: fixed; top: 16px; left: 16px; width: min(300px, calc(100vw - 32px));
+      max-height: calc(100vh - 32px); overflow: auto; padding: 16px; box-sizing: border-box;
+      background: color-mix(in srgb, var(--night-2) 88%, transparent); border: 1px solid var(--line); border-radius: 8px;
+    }
+    h1 { margin: 0 0 12px; font-size: var(--fs-etiquette); font-weight: 500; letter-spacing: var(--ls-etiquette); text-transform: uppercase; }
+    fieldset { margin: 0 0 12px; padding: 0; border: 0; }
+    legend, label { color: var(--mist); letter-spacing: var(--ls-etiquette); text-transform: uppercase; }
+    legend { margin-bottom: 6px; }
+    .rangee { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    button, select {
+      font: inherit; color: var(--snow); background: var(--night-3); border: 1px solid var(--line);
+      border-radius: 999px; padding: 6px 10px; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    select { width: 100%; border-radius: 8px; }
+    button:hover { background: var(--night); }
+    button[aria-pressed="true"] { background: var(--amber-soft); border-color: var(--amber); }
+    input[type="range"] { width: 100%; accent-color: var(--amber); }
+    input[type="checkbox"] { accent-color: var(--amber); }
+    .case { display: flex; gap: 6px; align-items: center; text-transform: none; letter-spacing: 0; color: var(--snow); }
+    :focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 12px 0 0; color: var(--mist); }
+    dd { margin: 0; color: var(--snow); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+    #etat { position: fixed; bottom: 16px; left: 16px; right: 16px; margin: 0; color: var(--mist); }
+    body.capture .panneau, body.capture #etat { display: none; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./scene-viewer.mjs"></script>
+</head>
+<body>
+  <canvas id="scene" role="img" tabindex="0" aria-label="Scène 3D de test : la cabane, son terrain et son intérieur"></canvas>
+  <section class="panneau" aria-labelledby="titre">
+    <h1 id="titre">Scènes · phase 03</h1>
+    <fieldset>
+      <legend>Scène</legend>
+      <div class="rangee" id="scenes"></div>
+    </fieldset>
+    <fieldset>
+      <legend><label for="camera">Caméra (ancre)</label></legend>
+      <select id="camera"></select>
+    </fieldset>
+    <label for="nuit">Tombée de la nuit</label>
+    <input id="nuit" type="range" min="0" max="2" step="0.01" value="2" aria-describedby="nom-ambiance">
+    <label for="pivot">Pivot de la chaise</label>
+    <input id="pivot" type="range" min="-180" max="180" step="1" value="0" aria-describedby="angle-pivot">
+    <fieldset>
+      <legend>Avatar</legend>
+      <div class="rangee" id="clips"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Affichage</legend>
+      <label class="case"><input type="checkbox" id="genese"> Genèse (filaire et points)</label>
+      <label class="case"><input type="checkbox" id="chemin"> Chemin de l'avatar</label>
+      <div class="rangee" id="spheres" aria-label="Sphère de contrôle"></div>
+    </fieldset>
+    <dl>
+      <dt>Ambiance</dt><dd id="nom-ambiance">Nuit tombée</dd>
+      <dt>Pivot</dt><dd id="angle-pivot">0°</dd>
+      <dt>Appels</dt><dd id="appels">-</dd>
+      <dt>Triangles</dt><dd id="triangles">-</dd>
+      <dt>Textures</dt><dd id="textures">-</dd>
+      <dt>Images/s</dt><dd id="ips">-</dd>
+    </dl>
+  </section>
+  <p id="etat" role="status" aria-live="polite">Chargement…</p>
+</body>
+</html>

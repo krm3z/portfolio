@@ -1,0 +1,72 @@
+{
+  "facteur_de_lumiere": 0.1747,
+  "interieur": {
+    "octets": 2471076,
+    "objets_avant_fusion": 36,
+    "triangles": 14995,
+    "appels": 12,
+    "textures": [
+      {
+        "nom": "CUISSON_INTERIEUR_8",
+        "format": "image/ktx2",
+        "taille": "2048×2048",
+        "octets": 1613418,
+        "gpu_octets": 5592405
+      },
+      {
+        "nom": "cuir-normale",
+        "format": "image/ktx2",
+        "taille": "512×512",
+        "octets": 298670,
+        "gpu_octets": 349525
+      },
+      {
+        "nom": "cuir-couleur",
+        "format": "image/ktx2",
+        "taille": "512×512",
+        "octets": 192174,
+        "gpu_octets": 349525
+      },
+      {
+        "nom": "ecran-missions-ambre",
+        "format": "image/ktx2",
+        "taille": "1024×576",
+        "octets": 74527,
+        "gpu_octets": 786432
+      },
+      {
+        "nom": "ombre-chaise",
+        "format": "image/ktx2",
+        "taille": "256×256",
+        "octets": 18409,
+        "gpu_octets": 87381
+      },
+      {
+        "nom": "CUISSON_SPHERE_8",
+        "format": "image/ktx2",
+        "taille": "256×256",
+        "octets": 33457,
+        "gpu_octets": 87381
+      }
+    ]
+  },
+  "dans_la_piece": {
+    "avatar": {
+      "octets": 1301672,
+      "triangles": 26535,
+      "appels": 6
+    },
+    "manteau": {
+      "octets": 67832,
+      "triangles": 3999,
+      "appels": 1
+    }
+  },
+  "appels_de_dessin_piece_entiere": 19,
+  "budgets": {
+    "scene_octets": 3145728,
+    "scene_ok": true,
+    "appels": 40,
+    "appels_ok": true
+  }
+}

@@ -39,6 +39,8 @@ references/photos/
 references/stylise/
 # Phase 02 : vues dérivées des images stylisées (miroirs), même règle
 references/stylise-prepare/
+# Phase 03 : images stylisées d'origine, même règle
+references/stylise-originaux/
 
 # Phase 02 : fichiers intermédiaires de l'avatar (essais générés, FBX Mixamo, exports, cuissons)
 blender/source/
@@ -63,3 +65,8 @@ npm-debug.log*
 
 # Cache local des outils de la phase 01
 .cache/
+
+# Phase 03 : sphère de contrôle pour la visionneuse (refaite par scripts/scene-optimiser.mjs)
+dev/tranche/
+# modèles du test de réalisme L2 (étape L2 ; le mode test de scene-optimiser.mjs a été retiré à l’étape M)
+dev/test-l2/

@@ -1,0 +1,11 @@
+{
+  "zone": {
+    "left": 830,
+    "top": 330,
+    "width": 150,
+    "height": 290
+  },
+  "flou_px": 4,
+  "avant": 3.15,
+  "apres": 1.11
+}

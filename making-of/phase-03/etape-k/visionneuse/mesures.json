@@ -1,0 +1,122 @@
+{
+  "arrivee-bureau": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "genese-bureau": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "large-bureau": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "accueil-bureau": {
+    "appels": "32 scène · 77 avec lueur et post-traitement",
+    "triangles": "137 990",
+    "textures": "37",
+    "ips": "61"
+  },
+  "apropos-bureau": {
+    "appels": "31 scène · 75 avec lueur et post-traitement",
+    "triangles": "132 585",
+    "textures": "36",
+    "ips": "60"
+  },
+  "competences-bureau": {
+    "appels": "34 scène · 81 avec lueur et post-traitement",
+    "triangles": "132 661",
+    "textures": "37",
+    "ips": "60"
+  },
+  "contact-bureau": {
+    "appels": "38 scène · 89 avec lueur et post-traitement",
+    "triangles": "137 191",
+    "textures": "40",
+    "ips": "60"
+  },
+  "large-jour-bureau": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "large-heure-bleue-bureau": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "genese-filaire-bureau": {
+    "appels": "3 scène · 19 avec lueur et post-traitement",
+    "triangles": "960",
+    "textures": "14",
+    "ips": "60"
+  },
+  "arrivee-chemin-bureau": {
+    "appels": "22 scène · 58 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "sphere-cuite-bureau": {
+    "appels": "23 scène · 60 avec lueur et post-traitement",
+    "triangles": "128 573",
+    "textures": "37",
+    "ips": "60"
+  },
+  "sphere-code-bureau": {
+    "appels": "23 scène · 60 avec lueur et post-traitement",
+    "triangles": "131 581",
+    "textures": "36",
+    "ips": "60"
+  },
+  "arrivee-mobile": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "genese-mobile": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "large-mobile": {
+    "appels": "21 scène · 57 avec lueur et post-traitement",
+    "triangles": "95 616",
+    "textures": "32",
+    "ips": "60"
+  },
+  "accueil-mobile": {
+    "appels": "34 scène · 81 avec lueur et post-traitement",
+    "triangles": "138 232",
+    "textures": "39",
+    "ips": "60"
+  },
+  "apropos-mobile": {
+    "appels": "32 scène · 77 avec lueur et post-traitement",
+    "triangles": "132 609",
+    "textures": "38",
+    "ips": "60"
+  },
+  "competences-mobile": {
+    "appels": "34 scène · 81 avec lueur et post-traitement",
+    "triangles": "131 361",
+    "textures": "37",
+    "ips": "60"
+  },
+  "contact-mobile": {
+    "appels": "29 scène · 72 avec lueur et post-traitement",
+    "triangles": "135 827",
+    "textures": "36",
+    "ips": "60"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "sitIdle": {
+    "clip": "sitIdle",
+    "images": [
+      1,
+      13,
+      25,
+      37,
+      49,
+      61,
+      73,
+      85,
+      97,
+      109,
+      121,
+      133,
+      145,
+      157,
+      169
+    ],
+    "pieds_min_z": 0.3592,
+    "assise_enfoncement_max": 0.0109,
+    "sommets_dans_accoudoirs": 0,
+    "sommets_dans_dossier": 0,
+    "dossier_enfoncement_max": 0.0,
+    "sommets_dans_plateau": 0,
+    "jeu_sous_plateau_min": null,
+    "doigts_au_dessus_clavier_min": null,
+    "pieds_sous_le_plancher": 0.0008
+  },
+  "typing": {
+    "clip": "typing",
+    "images": [
+      1,
+      21,
+      41,
+      61,
+      81,
+      101,
+      121,
+      141,
+      161,
+      181,
+      201,
+      221,
+      241,
+      261,
+      281,
+      301,
+      321,
+      341,
+      361,
+      381,
+      401,
+      421
+    ],
+    "pieds_min_z": 0.3593,
+    "assise_enfoncement_max": 0.0107,
+    "sommets_dans_accoudoirs": 0,
+    "sommets_dans_dossier": 0,
+    "dossier_enfoncement_max": 0.0,
+    "sommets_dans_plateau": 0,
+    "jeu_sous_plateau_min": 0.5365,
+    "doigts_au_dessus_clavier_min": 0.0173,
+    "pieds_sous_le_plancher": 0.0007
+  },
+  "standToSit": {
+    "clip": "standToSit",
+    "images": [
+      1,
+      7,
+      13,
+      19,
+      25,
+      31,
+      37,
+      43,
+      49,
+      55,
+      61,
+      67,
+      73,
+      79
+    ],
+    "pieds_min_z": 0.3569,
+    "assise_enfoncement_max": 0.0117,
+    "sommets_dans_accoudoirs": 0,
+    "sommets_dans_dossier": 0,
+    "dossier_enfoncement_max": 0.0,
+    "sommets_dans_plateau": 0,
+    "jeu_sous_plateau_min": null,
+    "doigts_au_dessus_clavier_min": null,
+    "pieds_sous_le_plancher": 0.0031
+  },
+  "references": {
+    "plancher_z": 0.36,
+    "assise_z": 0.675,
+    "dessus_clavier_z": 1.065,
+    "dessous_plateau_z": 0.975,
+    "tolerance_m": 0.01,
+    "objets_avatar": [
+      "AVATAR_interieur",
+      "LUNETTES",
+      "MONTRE",
+      "RIG_interieur"
+    ],
+    "objets_manteau": [
+      "MANTEAU_cintre"
+    ]
+  }
+}

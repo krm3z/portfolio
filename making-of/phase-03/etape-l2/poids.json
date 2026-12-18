@@ -1,0 +1,326 @@
+{
+  "scenes": [
+    {
+      "nom": "exterior",
+      "fichier": "dev/test-l2/exterior.glb",
+      "octets": 8128744,
+      "objets_avant": 78,
+      "preparation": {
+        "terrain": {
+          "texture": "2048×2048",
+          "moyennes": {
+            "R": 0.751,
+            "G": 0.11,
+            "B": 0.002,
+            "A": 0.399
+          }
+        },
+        "glace": "transmission retirée",
+        "detail_terrain": {
+          "neige_moyenne": 0.3795,
+          "roche_moyenne": 0.0218,
+          "contraste_neige": 0.45,
+          "neige_loin": [
+            0.21428571428571427,
+            0.35
+          ],
+          "centre_xz": [
+            0,
+            -2.45
+          ],
+          "rayons_m": [
+            35,
+            50
+          ]
+        },
+        "donnees_terrain_ktx2": {
+          "format": "UASTC RGBA, linéaire",
+          "moyennes_decodees": {
+            "R": 0.749,
+            "G": 0.109,
+            "B": 0.002,
+            "A": 0.398
+          },
+          "moyennes_cuisson": {
+            "R": 0.751,
+            "G": 0.11,
+            "B": 0.002,
+            "A": 0.399
+          }
+        }
+      },
+      "triangles": 137565,
+      "appels": 29,
+      "dont_lignes_et_points": 3,
+      "textures": [
+        {
+          "nom": "bois-exterieur-normale",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 206599,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "bois-exterieur-couleur",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 210898,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "pierre-normale",
+          "format": "image/ktx2",
+          "taille": "256×256",
+          "octets": 82131,
+          "gpu_octets": 87381
+        },
+        {
+          "nom": "pierre-couleur",
+          "format": "image/ktx2",
+          "taille": "256×256",
+          "octets": 71075,
+          "gpu_octets": 87381
+        },
+        {
+          "nom": "lanterne-normale",
+          "format": "image/ktx2",
+          "taille": "256×256",
+          "octets": 58250,
+          "gpu_octets": 87381
+        },
+        {
+          "nom": "lanterne-couleur",
+          "format": "image/ktx2",
+          "taille": "256×256",
+          "octets": 47336,
+          "gpu_octets": 87381
+        },
+        {
+          "nom": "neige-normale",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 316088,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "neige-couleur-douce",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 134408,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "rocher-07-normale",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 291578,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "rocher-07-couleur",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 187297,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "bloc-01-normale",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 328449,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "bloc-01-couleur",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 236382,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "rocher-09-normale",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 292599,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "rocher-09-couleur",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 187896,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "donnees-terrain",
+          "format": "image/ktx2",
+          "taille": "1024×1024",
+          "octets": 598942,
+          "gpu_octets": 1398101
+        },
+        {
+          "nom": "terrain-detail-couleur",
+          "format": "image/ktx2",
+          "taille": "2048×2048",
+          "octets": 3385981,
+          "gpu_octets": 5592405
+        },
+        {
+          "nom": "terrain-detail-roche",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 255495,
+          "gpu_octets": 349525
+        }
+      ],
+      "validation": {
+        "validateur": "2.0.0-dev.3.10",
+        "erreurs": 0,
+        "avertissements": 47,
+        "infos": 85,
+        "messages": [
+          "VALUE_NOT_IN_LIST /images/0/mimeType",
+          "VALUE_NOT_IN_LIST /images/1/mimeType",
+          "VALUE_NOT_IN_LIST /images/2/mimeType",
+          "VALUE_NOT_IN_LIST /images/3/mimeType",
+          "VALUE_NOT_IN_LIST /images/4/mimeType",
+          "VALUE_NOT_IN_LIST /images/5/mimeType",
+          "VALUE_NOT_IN_LIST /images/6/mimeType",
+          "VALUE_NOT_IN_LIST /images/7/mimeType",
+          "VALUE_NOT_IN_LIST /images/8/mimeType",
+          "VALUE_NOT_IN_LIST /images/9/mimeType",
+          "VALUE_NOT_IN_LIST /images/10/mimeType",
+          "VALUE_NOT_IN_LIST /images/11/mimeType"
+        ]
+      },
+      "horsSite": false
+    },
+    {
+      "nom": "interior",
+      "fichier": "dev/test-l2/interior.glb",
+      "octets": 4418072,
+      "objets_avant": 35,
+      "preparation": {
+        "facteur_de_lumiere": 0.1746,
+        "cuir": "rugosité fixe 0,75",
+        "flammes": "CHALEUR en COLOR_0 (1 primitive)"
+      },
+      "triangles": 18758,
+      "appels": 13,
+      "dont_lignes_et_points": 0,
+      "textures": [
+        {
+          "nom": "cuisson-detail-8",
+          "format": "image/ktx2",
+          "taille": "2048×2048",
+          "octets": 1678790,
+          "gpu_octets": 5592405
+        },
+        {
+          "nom": "CUISSON_INTERIEUR_8",
+          "format": "image/ktx2",
+          "taille": "2048×2048",
+          "octets": 1816859,
+          "gpu_octets": 5592405
+        },
+        {
+          "nom": "cuir-normale",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 298670,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "cuir-couleur",
+          "format": "image/ktx2",
+          "taille": "512×512",
+          "octets": 192174,
+          "gpu_octets": 349525
+        },
+        {
+          "nom": "ecran-missions-ambre",
+          "format": "image/ktx2",
+          "taille": "1024×576",
+          "octets": 74527,
+          "gpu_octets": 786432
+        },
+        {
+          "nom": "ombre-chaise",
+          "format": "image/ktx2",
+          "taille": "256×256",
+          "octets": 18409,
+          "gpu_octets": 87381
+        }
+      ],
+      "validation": {
+        "validateur": "2.0.0-dev.3.10",
+        "erreurs": 0,
+        "avertissements": 13,
+        "infos": 32,
+        "messages": [
+          "VALUE_NOT_IN_LIST /images/0/mimeType",
+          "VALUE_NOT_IN_LIST /images/1/mimeType",
+          "VALUE_NOT_IN_LIST /images/2/mimeType",
+          "VALUE_NOT_IN_LIST /images/3/mimeType",
+          "VALUE_NOT_IN_LIST /images/4/mimeType",
+          "VALUE_NOT_IN_LIST /images/5/mimeType",
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/5/primitives/0/material",
+          "IMAGE_UNRECOGNIZED_FORMAT /images/0",
+          "IMAGE_UNRECOGNIZED_FORMAT /images/1",
+          "IMAGE_UNRECOGNIZED_FORMAT /images/2",
+          "IMAGE_UNRECOGNIZED_FORMAT /images/3",
+          "IMAGE_UNRECOGNIZED_FORMAT /images/4"
+        ]
+      },
+      "horsSite": false
+    }
+  ],
+  "avatars": [
+    {
+      "fichier": "avatar.glb",
+      "role": "avatar assis",
+      "octets": 1301672,
+      "triangles": 26535,
+      "appels": 6,
+      "dont_lignes_et_points": 0,
+      "gpu_octets": 6990506
+    },
+    {
+      "fichier": "avatar-coat.glb",
+      "role": "avatar en manteau",
+      "octets": 383736,
+      "triangles": 11643,
+      "appels": 4,
+      "dont_lignes_et_points": 0,
+      "gpu_octets": 2796202
+    },
+    {
+      "fichier": "coat.glb",
+      "role": "manteau sur cintre",
+      "octets": 67832,
+      "triangles": 3999,
+      "appels": 1,
+      "dont_lignes_et_points": 0,
+      "gpu_octets": 1398101
+    }
+  ],
+  "total": {
+    "octets": 14300056,
+    "gpu_octets": 35127287,
+    "triangles": 198500,
+    "appels": 53
+  },
+  "budgets": {
+    "scene_octets": 3145728,
+    "avant_accueil_octets": 8388608,
+    "appels": 150,
+    "gpu_octets": 157286400
+  },
+  "verdicts": {
+    "scenes_sous_3_mo": false,
+    "avant_accueil_sous_8_mo": false,
+    "appels_sous_150": true,
+    "textures_sous_150_mo": true,
+    "validation_sans_erreur": true
+  }
+}

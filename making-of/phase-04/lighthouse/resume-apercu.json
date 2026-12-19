@@ -1,0 +1,117 @@
+{
+  "outil": "Lighthouse 13.9.1, Chrome headless, prévisualisation Vercel protégée (en-tête de contournement, barre Vercel retirée)",
+  "url": "https://portfolio-2r7p2xffm-lelon1.vercel.app",
+  "date": "2026-12-19",
+  "mesures": [
+    {
+      "page": "accueil-en-ordinateur",
+      "performance": 86,
+      "accessibilite": 100,
+      "bonnesPratiques": 92,
+      "seo": 54,
+      "fcpMs": 293,
+      "lcpMs": 293,
+      "tbtMs": 325,
+      "cls": 0.0001,
+      "siMs": 551,
+      "poidsTransfereKio": 10344,
+      "echecsBonnesPratiques": [
+        "errors-in-console",
+        "inspector-issues"
+      ],
+      "echecsSeo": [
+        "is-crawlable",
+        "robots-txt",
+        "canonical"
+      ]
+    },
+    {
+      "page": "accueil-mobile",
+      "performance": 72,
+      "accessibilite": 100,
+      "bonnesPratiques": 92,
+      "seo": 54,
+      "fcpMs": 1063,
+      "lcpMs": 1063,
+      "tbtMs": 1943,
+      "cls": 0,
+      "siMs": 1543,
+      "poidsTransfereKio": 7751,
+      "echecsBonnesPratiques": [
+        "errors-in-console",
+        "inspector-issues"
+      ],
+      "echecsSeo": [
+        "is-crawlable",
+        "robots-txt",
+        "canonical"
+      ]
+    },
+    {
+      "page": "accueil-ordinateur",
+      "performance": 90,
+      "accessibilite": 100,
+      "bonnesPratiques": 92,
+      "seo": 54,
+      "fcpMs": 290,
+      "lcpMs": 290,
+      "tbtMs": 262,
+      "cls": 0.0001,
+      "siMs": 681,
+      "poidsTransfereKio": 10344,
+      "echecsBonnesPratiques": [
+        "errors-in-console",
+        "inspector-issues"
+      ],
+      "echecsSeo": [
+        "is-crawlable",
+        "robots-txt",
+        "canonical"
+      ]
+    },
+    {
+      "page": "projets-mobile",
+      "performance": 99,
+      "accessibilite": 100,
+      "bonnesPratiques": 92,
+      "seo": 50,
+      "fcpMs": 914,
+      "lcpMs": 914,
+      "tbtMs": 114,
+      "cls": 0,
+      "siMs": 1298,
+      "poidsTransfereKio": 397,
+      "echecsBonnesPratiques": [
+        "errors-in-console",
+        "inspector-issues"
+      ],
+      "echecsSeo": [
+        "is-crawlable",
+        "robots-txt",
+        "canonical"
+      ]
+    },
+    {
+      "page": "projets-ordinateur",
+      "performance": 100,
+      "accessibilite": 100,
+      "bonnesPratiques": 92,
+      "seo": 50,
+      "fcpMs": 281,
+      "lcpMs": 281,
+      "tbtMs": 56,
+      "cls": 0,
+      "siMs": 459,
+      "poidsTransfereKio": 413,
+      "echecsBonnesPratiques": [
+        "errors-in-console",
+        "inspector-issues"
+      ],
+      "echecsSeo": [
+        "is-crawlable",
+        "robots-txt",
+        "canonical"
+      ]
+    }
+  ]
+}

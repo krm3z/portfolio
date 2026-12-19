@@ -70,3 +70,24 @@ npm-debug.log*
 dev/tranche/
 # modèles du test de réalisme L2 (étape L2 ; le mode test de scene-optimiser.mjs a été retiré à l’étape M)
 dev/test-l2/
+
+# Phase 04 : fichiers refaits à l'installation ou au build (jamais dans Git)
+# décodeurs 3D copiés depuis three (scripts/copier-decodeurs.mjs)
+public/basis/
+public/draco/
+# General Sans : licence ITF, pas de redistribution (scripts/polices.mjs)
+public/fonts/general-sans/
+src/styles/general-sans.ts
+# CLI Vercel et Lighthouse
+.lighthouseci/
+
+# Phase 04 : builds de capture et sorties de Playwright
+.next-capture/
+test-results/
+playwright-report/
+
+# Sons sources téléchargés (Kenney, OpenGameArt) : seuls les fichiers convertis de public/audio/ vont dans Git
+audio-sources/
+
+# Rapports Lighthouse complets (environ 600 Ko chacun) : seul le résumé resume.json va dans Git
+making-of/phase-04/lighthouse/*.report.html

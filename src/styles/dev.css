@@ -1,0 +1,18 @@
+/* Visionneuses de développement (/dev/scene, /dev/avatar) : canvas plein écran, panneau de réglages en haut à gauche. */
+.dev-visionneuse__toile { position: fixed; inset: 0; }
+.dev-visionneuse__panneau {
+  position: fixed; top: var(--space-16); left: var(--space-16); z-index: 1;
+  display: grid; gap: var(--space-12); max-width: 360px; padding: var(--space-16);
+  border: 1px solid var(--color-border); border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--night) 82%, transparent); color: var(--color-text);
+  font: var(--fw-texte) 12px/1.5 var(--font-mono);
+}
+.dev-visionneuse__panneau h1 { font: var(--fw-titre) 18px/1.2 var(--font-sans); }
+.dev-visionneuse__rangee { display: flex; flex-wrap: wrap; gap: 6px; }
+.dev-visionneuse__panneau button {
+  min-height: 32px; padding: 0 10px; border: 1px solid var(--color-border); border-radius: var(--radius-sm);
+  background: transparent; color: var(--color-text-muted); cursor: pointer; font: inherit;
+}
+.dev-visionneuse__panneau button[aria-pressed="true"] { border-color: var(--amber); color: var(--color-text); }
+.dev-visionneuse__panneau label { display: grid; gap: 4px; }
+.dev-visionneuse__panneau label:has(input[type="checkbox"]) { display: flex; align-items: center; gap: 8px; }

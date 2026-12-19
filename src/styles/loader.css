@@ -1,0 +1,78 @@
+/*
+ * Loader (référence B1 adaptée) : fond neige, nom en haut à gauche, bouton son sombre en haut à droite, texte géant
+ * qui défile en 18 s, pilule night de 56 px « CHARGEMENT 42 % » qui devient « ▌ ENTRER ».
+ */
+.loader {
+  position: fixed; inset: 0; z-index: var(--z-loader);
+  display: grid; place-items: center; overflow: hidden;
+  background: var(--color-bg); color: var(--color-text);
+  transition: opacity var(--dur-sortie-loader) var(--ease-in-out), visibility 0s linear var(--dur-sortie-loader);
+}
+/* Après « Entrer » : fondu de 0,6 s sur le fond neige, puis plus rien. Lien profond : jamais affiché. */
+.loader[data-sortie="oui"] { opacity: 0; pointer-events: none; }
+html[data-etape="site"] .loader { opacity: 0; visibility: hidden; pointer-events: none; }
+html[data-lien-profond] .loader { display: none; }
+
+.loader__nom {
+  position: absolute; top: var(--space-24); left: var(--marge); margin: 0;
+  font-size: var(--fs-etiquette); font-weight: var(--fw-moyen);
+  color: color-mix(in srgb, var(--night) 70%, transparent);
+}
+.loader__son { position: absolute; top: calc(var(--space-24) - 12px); right: calc(var(--marge) - var(--space-12)); }
+
+/* Bande qui défile : piste dupliquée, translateX de 0 à -50 % par tour (motion.json → defilementLoader) */
+.loader__bande { position: absolute; inset: 50% 0 auto; transform: translateY(-50%); overflow: hidden; pointer-events: none; }
+.loader__piste {
+  display: flex; width: max-content;
+  font-family: var(--font-sans); font-weight: var(--fw-titre); font-size: clamp(64px, 9vw, 150px);
+  line-height: 1; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap;
+}
+.loader__piste span { padding-right: 0.3em; }
+html[data-boucles="marche"] .loader__piste { animation: defilement-loader 18s linear infinite; }
+@keyframes defilement-loader { to { transform: translateX(-50%); } }
+
+.loader__centre { position: relative; display: grid; justify-items: center; gap: var(--space-16); }
+
+/* Pilule de chargement */
+.pilule {
+  display: inline-flex; align-items: center; height: 56px; padding-inline: 22px; border-radius: var(--radius-pilule);
+  background: var(--night); color: var(--snow);
+  transition: background-color var(--dur-micro) var(--ease-out-expo);
+}
+.pilule[data-pret="oui"] { padding-inline: 0; }
+.pilule__progression, .pilule__bouton {
+  display: inline-flex; align-items: center; height: 56px;
+  font-family: var(--font-mono); font-size: var(--fs-etiquette); font-weight: var(--fw-moyen);
+  letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+}
+.pilule__progression { gap: 0; }
+.pilule__pourcent { min-width: 5ch; margin-left: 28px; margin-right: 10px; text-align: right; font-variant-numeric: tabular-nums; }
+.pilule__curseur { display: inline-block; width: 6px; height: 14px; background: currentColor; }
+html[data-boucles="marche"] .pilule__curseur--clignote { animation: clignote 1s steps(1, end) infinite; }
+@keyframes clignote { 50% { opacity: 0; } }
+.pilule__bouton {
+  gap: 12px; padding-inline: 22px; border: 0; border-radius: var(--radius-pilule);
+  background: transparent; color: inherit; cursor: pointer;
+}
+/* Survol : fond ambre, texte night (bouton principal de la DA) */
+@media (hover: hover) and (pointer: fine) {
+  .pilule:has(.pilule__bouton:hover) { background: var(--amber); color: var(--night); }
+}
+
+.loader__raccourci {
+  position: fixed; left: 50%; bottom: var(--space-24); transform: translateX(-50%); white-space: nowrap;
+  min-height: 44px; padding: 0 var(--space-12); border: 0; background: none; cursor: pointer;
+  font-family: var(--font-mono); font-size: var(--fs-etiquette-sm); letter-spacing: var(--ls-etiquette); text-transform: uppercase;
+  color: color-mix(in srgb, var(--night) 78%, transparent);
+  text-decoration: underline; text-underline-offset: 4px;
+}
+
+/* Mouvement réduit : fondu sur l'image fixe de l'entrée, puis arrivée à l'accueil */
+.loader__voile { position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity var(--dur-sortie-loader) var(--ease-in-out); }
+.loader__voile img { width: 100%; height: 100%; object-fit: cover; }
+html[data-mouvement="reduit"] .loader[data-sortie="oui"] { opacity: 1; }
+html[data-mouvement="reduit"] .loader[data-sortie="oui"] .loader__voile { opacity: 1; }
+html[data-mouvement="reduit"][data-etape="site"] .loader { opacity: 0; }
+
+/* Page dessous immobile pendant le loader */
+html.defilement-bloque, html.defilement-bloque body { overflow: hidden; }

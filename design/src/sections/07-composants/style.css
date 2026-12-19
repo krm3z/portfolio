@@ -253,7 +253,7 @@
 .loader { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-32); width: 100%; padding-block: var(--space-48); border-radius: var(--radius-tuile); background: var(--color-bg); color: var(--color-text); overflow: hidden; }
 .loader__bande { display: flex; width: max-content; font-size: clamp(48px, 7vw, 96px); font-weight: var(--fw-moyen); letter-spacing: var(--ls-display); line-height: 1; white-space: nowrap; }
 .loader__bande span { padding-right: 0.4em; }
-.loader.en-boucle .loader__bande { animation: defilement 34s linear infinite; }
+.loader.en-boucle .loader__bande { animation: defilement 18s linear infinite; /* boucle de 18 s : motion.json → defilementLoader.cycle */ }
 @keyframes defilement { to { transform: translateX(-50%); } }
 .loader__pilules { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-16); padding-inline: var(--space-24); }
 .pilule-chargement { display: inline-flex; align-items: center; gap: var(--space-8); min-height: 44px; padding: 0 var(--space-24); border-radius: var(--radius-pilule); background: var(--night); color: var(--snow); }

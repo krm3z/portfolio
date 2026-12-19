@@ -1,0 +1,134 @@
+{
+  "entree-still": {
+    "taille": [
+      1920,
+      1080
+    ],
+    "octets": 103234,
+    "qualite": 95,
+    "ambre_pct": 2.99,
+    "camera": "CAM_ARRIVEE",
+    "focale_rendu": 31.5
+  },
+  "entree-still-mobile": {
+    "taille": [
+      1080,
+      1920
+    ],
+    "octets": 87412,
+    "qualite": 95,
+    "ambre_pct": 1.6,
+    "camera": "CAM_ARRIVEE_MOBILE",
+    "focale_rendu": 42.7172
+  },
+  "accueil": {
+    "taille": [
+      1920,
+      1080
+    ],
+    "octets": 123122,
+    "qualite": 95,
+    "ambre_pct": 0.21,
+    "camera": "CAM_ACCUEIL",
+    "focale_rendu": 63
+  },
+  "accueil-mobile": {
+    "taille": [
+      1080,
+      1920
+    ],
+    "octets": 98120,
+    "qualite": 95,
+    "ambre_pct": 0.11,
+    "camera": "CAM_ACCUEIL_MOBILE",
+    "focale_rendu": 82.1485
+  },
+  "apropos": {
+    "taille": [
+      1920,
+      1080
+    ],
+    "octets": 120986,
+    "qualite": 95,
+    "ambre_pct": 0.13,
+    "camera": "CAM_APROPOS",
+    "focale_rendu": 45
+  },
+  "apropos-mobile": {
+    "taille": [
+      1080,
+      1920
+    ],
+    "octets": 109196,
+    "qualite": 95,
+    "ambre_pct": 0.04,
+    "camera": "CAM_APROPOS_MOBILE",
+    "focale_rendu": 51.7536
+  },
+  "competences": {
+    "taille": [
+      1920,
+      1080
+    ],
+    "octets": 116016,
+    "qualite": 95,
+    "ambre_pct": 1.04,
+    "camera": "CAM_COMPETENCES",
+    "focale_rendu": 27
+  },
+  "competences-mobile": {
+    "taille": [
+      1080,
+      1920
+    ],
+    "octets": 80864,
+    "qualite": 95,
+    "ambre_pct": 0.39,
+    "camera": "CAM_COMPETENCES_MOBILE",
+    "focale_rendu": 32.8594
+  },
+  "contact": {
+    "taille": [
+      1920,
+      1080
+    ],
+    "octets": 134786,
+    "qualite": 92,
+    "ambre_pct": 0.46,
+    "camera": "CAM_CONTACT",
+    "focale_rendu": 25.2
+  },
+  "contact-mobile": {
+    "taille": [
+      1080,
+      1920
+    ],
+    "octets": 101968,
+    "qualite": 95,
+    "ambre_pct": 0,
+    "camera": "CAM_CONTACT_MOBILE",
+    "focale_rendu": 45.1817
+  },
+  "projets": {
+    "taille": [
+      1920,
+      1080
+    ],
+    "octets": 37762,
+    "qualite": 95,
+    "ambre_pct": 0,
+    "camera": "CAM_ACCUEIL",
+    "focale_rendu": 63
+  },
+  "projets-mobile": {
+    "taille": [
+      1080,
+      1920
+    ],
+    "octets": 36780,
+    "qualite": 95,
+    "ambre_pct": 0.02,
+    "camera": "CAM_ACCUEIL_MOBILE",
+    "focale_rendu": 82.1485
+  }
+}

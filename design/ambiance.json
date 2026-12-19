@@ -7,6 +7,7 @@
     "brouillard": "FogExp2 : part de brouillard = 1 − exp(−(densité × distance)²) ; visibilite95 = 1,7308 / densité",
     "saturationMax": "8 % en HSL pour les gris de la scène (ciel, brouillard, neige, roche, couleurs des lumières froides)",
     "albedo": "couleur de base d'une matière sous une lumière neutre d'intensité 1 et une exposition de 1 ; le bois (désaturé) est le même dans tous les états",
+    "fenetre": "intensiteEmissive = rapport d'allumage (le site multiplie les émissifs du glTF par intensiteEmissive / 5) ; emissionVitre = émission de la vitre (MAT_VITRE, face extérieure) à la nuit tombée, réglée dans la visionneuse en phase 03 (0,18), multipliée par le même rapport pendant la tombée de la nuit",
     "lumieres": "ambiante, hémisphère et directionnelle = multiplicateurs sans unité ; lampe intérieure en candela ; lueur de fenêtre sur la neige en nits (RectAreaLight)",
     "post": "noms génériques ; correspondance avec @react-three/postprocessing : bloom = <Bloom intensity luminanceThreshold mipmapBlur>, grain = <Noise opacity>, vignette = <Vignette offset darkness>, aberration = <ChromaticAberration offset> (transitions seulement)",
     "interface": "micro-texte posé sur la 3D en Geist Mono 500, 12 px ; couleur par zone (haut = sur le ciel, bas = sur la neige du premier plan) ; voileBas = opacité d'un voile noir en dégradé sur les 22 % du bas de l'image, sous le micro-texte du bas ; contrasteMin = contraste le plus faible sous le micro-texte, calculé avec les formules de la scène (brouillard, vignettage, voile) et arrondi en dessous ; scripts/da-ambiances.mjs mesure aussi le contraste rendu (pixels réellement dessinés)",
@@ -124,7 +125,7 @@
         "directionnelle": { "couleur": "#C8CBCE", "intensite": 0.35, "role": "clair de lune très faible" },
         "interieure": { "couleur": "#F2A33A", "intensite": 200, "unite": "candela" }
       },
-      "fenetre": { "emissif": "#F2A33A", "intensiteEmissive": 5, "lueurNits": 12 },
+      "fenetre": { "emissif": "#F2A33A", "intensiteEmissive": 5, "lueurNits": 12, "emissionVitre": 0.18 },
       "exposition": 0.85,
       "toneMapping": "AgX",
       "post": {
@@ -211,7 +212,8 @@
       "fenetre": {
         "emissif": "#F2A33A",
         "intensiteEmissive": 5,
-        "lueurNits": 12
+        "lueurNits": 12,
+        "emissionVitre": 0.18
       },
       "exposition": 0.85,
       "toneMapping": "AgX",

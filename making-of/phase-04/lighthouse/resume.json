@@ -1,0 +1,71 @@
+{
+  "outil": "Lighthouse 13.9.1, Chrome headless, serveur next start local",
+  "date": "2026-12-19",
+  "mesures": [
+    {
+      "page": "accueil-en-ordinateur",
+      "performance": 90,
+      "accessibilite": 100,
+      "bonnesPratiques": 100,
+      "seo": 63,
+      "fcpMs": 252,
+      "lcpMs": 252,
+      "tbtMs": 264,
+      "cls": 0.0001,
+      "siMs": 445,
+      "poidsTransfereKio": 10322
+    },
+    {
+      "page": "accueil-mobile",
+      "performance": 74,
+      "accessibilite": 100,
+      "bonnesPratiques": 100,
+      "seo": 63,
+      "fcpMs": 908,
+      "lcpMs": 908,
+      "tbtMs": 1550,
+      "cls": 0,
+      "siMs": 1408,
+      "poidsTransfereKio": 7732
+    },
+    {
+      "page": "accueil-ordinateur",
+      "performance": 94,
+      "accessibilite": 100,
+      "bonnesPratiques": 100,
+      "seo": 63,
+      "fcpMs": 253,
+      "lcpMs": 253,
+      "tbtMs": 196,
+      "cls": 0.0001,
+      "siMs": 431,
+      "poidsTransfereKio": 10322
+    },
+    {
+      "page": "projets-mobile",
+      "performance": 97,
+      "accessibilite": 100,
+      "bonnesPratiques": 100,
+      "seo": 60,
+      "fcpMs": 758,
+      "lcpMs": 758,
+      "tbtMs": 206,
+      "cls": 0,
+      "siMs": 951,
+      "poidsTransfereKio": 403
+    },
+    {
+      "page": "projets-ordinateur",
+      "performance": 100,
+      "accessibilite": 100,
+      "bonnesPratiques": 100,
+      "seo": 60,
+      "fcpMs": 212,
+      "lcpMs": 212,
+      "tbtMs": 28,
+      "cls": 0,
+      "siMs": 325,
+      "poidsTransfereKio": 423
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+# Liste blanche (phase 04) : la CLI Vercel n'envoie que ce dont le build a besoin.
+# Jamais envoyés : references/ (photos de Kerem), blender/ (sauf deux JSON), prompts/, making-of/, audio-sources/,
+# .venv/, .claude/, e2e/, dev/ (sauf les modules lus par le site). Vérification : node scripts/verifier-envoi-vercel.mjs
+/*
+!/src
+!/public
+!/content
+!/types
+!/package.json
+!/package-lock.json
+!/next.config.ts
+!/next-env.d.ts
+!/tsconfig.json
+
+# design/ : les sources de vérité lues par le site, et la fonction de typographie
+!/design
+/design/*
+!/design/tokens.css
+!/design/motion.json
+!/design/ambiance.json
+!/design/src
+/design/src/*
+!/design/src/lib
+
+# blender/ : seulement les ancres et les décalages de l'avatar
+!/blender
+/blender/*
+!/blender/anchors.json
+!/blender/avatar-offsets.json
+
+# dev/ : les modules des visionneuses que le site réutilise (phase 03, inchangés)
+!/dev
+/dev/*
+!/dev/lib
+!/dev/lueur.mjs
+!/dev/lueur.d.mts
+!/dev/terrain-detail.mjs
+!/dev/terrain-detail.d.mts
+
+# scripts/ : ceux de l'installation et du build
+!/scripts
+/scripts/*
+!/scripts/polices.mjs
+!/scripts/manifeste-modeles.mjs
+!/scripts/copier-decodeurs.mjs
+!/scripts/lib
+/scripts/lib/*
+!/scripts/lib/journal.mjs
+
+# Produits sur place, comme pour un déploiement depuis Git : police (licence ITF, téléchargée au build), décodeurs
+/public/fonts/general-sans
+/src/styles/general-sans.ts
+/public/basis/basis_transcoder.js
+/public/basis/basis_transcoder.wasm
+/public/basis/ktx2-worker.js
+/public/draco

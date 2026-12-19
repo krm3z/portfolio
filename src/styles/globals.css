@@ -1,0 +1,31 @@
+/*
+ * Feuille globale du site.
+ * - Tokens : design/tokens.css (source unique de la phase 01, importée telle quelle, jamais copiée) ;
+ * - Tailwind v4 limité à src/ (sinon il analyserait .claude/ et ses milliers de fichiers) ;
+ * - aucune couleur en dur : tout passe par les variables des tokens (un test le vérifie).
+ */
+@import "tailwindcss" source("../");
+@import "../../design/tokens.css";
+@import "./site.css";
+@import "./interface.css";
+@import "./loader.css";
+@import "./chapitres.css";
+
+/* Thème Tailwind relié aux tokens. Les couleurs et polices par défaut de Tailwind sont retirées :
+   seules celles de la DA existent (bg-night, text-snow, text-amber, font-texte, font-code…). */
+@theme inline {
+  --color-*: initial;
+  --font-*: initial;
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+  --color-night-3: var(--night-3);
+  --color-line: var(--line);
+  --color-mist: var(--mist);
+  --color-snow: var(--snow);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --font-texte: var(--font-sans);
+  --font-code: var(--font-mono);
+  --ease-expo: var(--ease-out-expo);
+  --ease-inout: var(--ease-in-out);
+}

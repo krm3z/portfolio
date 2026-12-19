@@ -1,0 +1,57 @@
+{
+  "note": "généré par scripts/manifeste-modeles.mjs : ne pas modifier à la main",
+  "fichiers": {
+    "/models/exterior.glb": {
+      "url": "/models/exterior.glb",
+      "octets": 5520224,
+      "sha8": "f72d9421"
+    },
+    "/models/interior.glb": {
+      "url": "/models/interior.glb",
+      "octets": 3130648,
+      "sha8": "365cea39"
+    },
+    "/models/avatar.glb": {
+      "url": "/models/avatar.glb",
+      "octets": 1301672,
+      "sha8": "c94ea1b1"
+    },
+    "/models/avatar-coat.glb": {
+      "url": "/models/avatar-coat.glb",
+      "octets": 383736,
+      "sha8": "8c239645"
+    },
+    "/models/coat.glb": {
+      "url": "/models/coat.glb",
+      "octets": 67832,
+      "sha8": "dfa02b21"
+    },
+    "/models/mobile/exterior.glb": {
+      "url": "/models/mobile/exterior.glb",
+      "octets": 4221720,
+      "sha8": "4f265d18"
+    },
+    "/models/mobile/interior.glb": {
+      "url": "/models/mobile/interior.glb",
+      "octets": 1788860,
+      "sha8": "4777c0b2"
+    },
+    "/basis/ktx2-worker.js": {
+      "url": "/basis/ktx2-worker.js",
+      "octets": 68807,
+      "sha8": "58c196a6"
+    },
+    "/basis/basis_transcoder.wasm": {
+      "url": "/basis/basis_transcoder.wasm",
+      "octets": 527333,
+      "sha8": "6cf17dc8"
+    }
+  },
+  "sons": [
+    "clavier",
+    "clic",
+    "feu",
+    "porte",
+    "vent"
+  ]
+}

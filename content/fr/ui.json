@@ -12,10 +12,12 @@
     "competences": "Compétences",
     "projets": "Projets",
     "contact": "Contact",
+    "chapitres": "Chapitres",
     "ouvrirMenu": "Ouvrir le menu",
     "fermerMenu": "Fermer le menu",
     "changerLangue": "FR / EN",
-    "changerLangueLabel": "Voir le site en anglais"
+    "changerLangueLabel": "Voir le site en anglais",
+    "defiler": "DÉFILER"
   },
   "chapitres": {
     "loader": "Chargement",
@@ -40,11 +42,14 @@
     "texteDefilant": "DATA ANALYST • KEREM UYSAL • IA & DATA •",
     "chargement": "Chargement",
     "entrer": "Entrer",
-    "entrerLabel": "Entrer sur le site"
+    "entrerLabel": "Entrer sur le site",
+    "allerAccueil": "Aller directement à l'accueil"
   },
   "entree": {
     "passerIntro": "Passer l'intro",
     "invitationScroll": "Faites défiler",
+    "region": "RÉGION LYONNAISE · FR",
+    "progression": "ENTRÉE {n} %",
     "microTexte": {
       "ligne1": "// Portfolio © 2026",
       "ligne2": "Kerem Uysal",

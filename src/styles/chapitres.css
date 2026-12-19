@@ -1,0 +1,149 @@
+/*
+ * Chapitres de l'accueil (squelettes jusqu'aux phases 05 à 10), scène 3D fixe, images de secours, pages simples.
+ */
+
+/* ----- Scène 3D : canvas fixe derrière le DOM ----- */
+.scene {
+  position: fixed; inset: 0; z-index: var(--z-scene);
+  opacity: 0; transition: opacity var(--dur-apparition) var(--ease-out-expo), filter var(--dur-apparition) var(--ease-out-expo);
+}
+.scene canvas { display: block; width: 100%; height: 100%; }
+html[data-scene="prete"] .scene { opacity: 1; }
+.scene[data-active="non"] { visibility: hidden; }
+/* Parcours, projets, stack : la scène passe en arrière-plan, floue et assombrie (CLAUDE.md, section E) */
+html[data-plan="arriere"] .scene { filter: blur(8px) brightness(0.45); }
+/* Sortie du loader vers l'entrée : voile neige sur le canvas, de la couleur du loader (ΔE ≈ 0 au raccord), qui s'efface
+   en 0,9 s. Sans lui, passer du fond snow du loader à la brume rendue faisait un saut de ΔE 2000 de 8 à 11 (étape 10). */
+.scene__voile { position: absolute; inset: 0; background: var(--snow); opacity: 0; pointer-events: none; }
+html[data-chapitre="entree"]:is([data-etape="loader"], [data-etape="sortie-loader"]) .scene__voile { opacity: 1; }
+html[data-chapitre="entree"][data-etape="site"] .scene__voile { transition: opacity var(--dur-apparition) var(--ease-in-out); }
+
+/* ----- Chapitres ----- */
+.chapitres { position: relative; z-index: var(--z-contenu); }
+.chapitre { position: relative; min-height: var(--hauteur-ordi, auto); }
+@media (max-width: 767px) { .chapitre { min-height: var(--hauteur-mobile, auto); } }
+.chapitre__contenu {
+  position: relative; z-index: 1;
+  padding: calc(var(--barre) + var(--space-48)) var(--marge) var(--space-96);
+}
+/* Chapitres courts : le texte reste à l'écran pendant que la scène joue (sticky) */
+.chapitre--accueil .chapitre__contenu, .chapitre--apropos .chapitre__contenu, .chapitre--contact .chapitre__contenu {
+  position: sticky; top: 0; min-height: 100svh; display: grid; align-content: center;
+}
+.chapitre--entree .chapitre__contenu { position: absolute; inset: 0; padding: 0; }
+
+/* Image fixe de secours : sans JS, sans WebGL 2, ou en mouvement réduit. Avec 3D, jamais téléchargée. */
+.chapitre__secours { position: sticky; top: 0; display: block; height: 100svh; margin-bottom: -100svh; overflow: hidden; }
+.chapitre__secours img { width: 100%; height: 100%; object-fit: cover; }
+.chapitre__secours::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to right, color-mix(in srgb, var(--night) 72%, transparent), color-mix(in srgb, var(--night) 30%, transparent));
+}
+.chapitre--entree .chapitre__secours::after { background: none; }
+html.js:not([data-3d="non"]) .chapitre__secours { display: none; }
+html:not(.js) .chapitre--entree, html[data-3d="non"] .chapitre--entree { min-height: 100svh; }
+
+/* ----- Typographie des chapitres ----- */
+.ambre { color: var(--amber); }
+.titre-section { margin: 0 0 var(--space-32); font-size: var(--fs-h1); line-height: var(--lh-h1); letter-spacing: var(--ls-h1); font-weight: var(--fw-titre); }
+.bloc { display: grid; gap: var(--space-16); max-width: 1200px; }
+.bloc__surtitre { margin: 0; color: var(--color-text-muted); }
+.bloc__texte { margin: 0; max-width: var(--mesure); font-size: var(--fs-texte); }
+@media (min-width: 1024px) { .bloc--droite { margin-left: 50%; } }
+
+/* Accueil */
+.accueil { display: grid; gap: var(--space-32); }
+.accueil__bonjour { margin: 0 0 var(--space-8); font-size: var(--fs-h3); color: var(--color-text-muted); }
+.accueil__titre {
+  margin: 0; font-size: var(--fs-display); line-height: var(--lh-display); letter-spacing: var(--ls-display);
+  font-weight: var(--fw-titre); text-transform: uppercase;
+}
+.accueil__recherche { margin: 0 0 var(--space-8); color: var(--color-text-muted); }
+.accueil__mots { margin: 0; padding: 0; list-style: none; }
+.accueil__mot { font-size: var(--fs-h1); line-height: var(--lh-h1); letter-spacing: var(--ls-h1); font-weight: var(--fw-titre); }
+.accueil__mot--ambre { color: var(--amber); }
+/* Mot qui alterne (phase 06) : un seul visible, les autres restent lisibles par les lecteurs d'écran */
+.accueil__mot:not(:first-child) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.accueil__pitch { margin: 0; max-width: 34ch; font-size: var(--fs-h3); line-height: var(--lh-h3); }
+@media (min-width: 1024px) {
+  .accueil { grid-template-columns: 1fr 1fr; align-items: end; }
+  .accueil__metier { text-align: right; }
+}
+
+/* À propos : chiffres clés */
+.chiffres { display: grid; gap: var(--space-16); margin: var(--space-24) 0 0; }
+.chiffres__ligne { display: flex; flex-direction: column-reverse; gap: 2px; }
+.chiffres__libelle { color: var(--color-text-muted); font-size: var(--fs-petit); }
+.chiffres__valeur { margin: 0; font-size: var(--fs-h2); color: var(--amber); }
+
+/* Compétences et stack */
+.groupe { display: grid; gap: var(--space-12); margin-bottom: var(--space-32); }
+.groupe__titre { margin: 0; color: var(--color-text-muted); }
+.groupe__liste { display: grid; gap: var(--space-12); margin: 0; padding: 0; list-style: none; }
+.groupe__ligne { display: grid; gap: 4px; padding-bottom: var(--space-12); border-bottom: var(--trait) solid var(--color-border); }
+.preuves { margin: 0; font-size: var(--fs-petit); color: var(--color-text-muted); }
+/* Liens dans le texte : trait fin permanent (comme le lien de la DA), qui s'éclaire au survol et au focus clavier ;
+   la couleur seule ne suffit pas à les distinguer du texte (WCAG 1.4.1). */
+.preuves a {
+  color: var(--color-text); text-decoration: underline 1px var(--line-fort); text-underline-offset: 3px;
+  transition: text-decoration-color var(--dur-interface) var(--ease-out-expo);
+}
+.preuves a:focus-visible { text-decoration-color: var(--snow); }
+@media (hover: hover) and (pointer: fine) { .preuves a:hover { text-decoration-color: var(--snow); } }
+.tuiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--gouttiere); margin: 0; padding: 0; list-style: none; }
+.tuile { display: grid; gap: var(--space-8); align-content: start; padding: var(--space-16); border-radius: var(--radius-tuile); background: var(--color-surface); border: var(--trait) solid var(--color-border); }
+.tuile__nom { font-weight: var(--fw-moyen); }
+.tuile__detail { font-size: var(--fs-petit); color: var(--color-text-muted); }
+
+/* Parcours */
+.frise { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; max-width: 900px; }
+.frise__etape { display: grid; gap: 4px; padding: var(--space-24) 0; border-top: var(--trait) solid var(--color-border); }
+.frise__type { color: var(--color-text-muted); }
+.frise__periode { font-size: var(--fs-h3); }
+.frise__etape--ambre .frise__periode, .frise__etape--ambre .frise__type { color: var(--amber); }
+.frise__detail { color: var(--color-text-muted); font-size: var(--fs-petit); }
+
+/* Projets */
+.cartes { display: grid; gap: var(--gouttiere); margin: 0; padding: 0; list-style: none; }
+@media (min-width: 1024px) { .cartes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cartes--grille { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.carte {
+  display: grid; gap: var(--space-12); align-content: start; padding: var(--space-24); border-radius: var(--radius-tuile);
+  background: var(--carte-fond); border: var(--trait) solid var(--carte-contour);
+}
+.carte__numero { font-size: clamp(36px, 3.4vw, 52px); line-height: 1; color: var(--color-text-muted); letter-spacing: -0.02em; }
+.carte__titre { margin: 0; font-size: var(--fs-h3); font-weight: var(--fw-titre); }
+.carte__titre a { text-decoration: none; }
+.carte__categorie, .carte__outils-titre { margin: 0; color: var(--color-text-muted); }
+.carte__question { margin: 0; font-size: var(--fs-petit); color: var(--color-text-muted); }
+.carte__outils { margin: 0; font-size: var(--fs-etiquette); }
+.voir-plus { display: grid; gap: var(--space-12); justify-items: start; margin-top: var(--space-48); }
+.voir-plus__titre { margin: 0; font-size: var(--fs-h2); font-weight: var(--fw-titre); }
+.voir-plus p { margin: 0; color: var(--color-text-muted); }
+
+/* Contact */
+.contact { display: grid; gap: var(--space-32); }
+.contact__nom { margin: 0; font-size: var(--fs-display); line-height: var(--lh-display); letter-spacing: var(--ls-display); font-weight: var(--fw-titre); text-transform: uppercase; }
+.contact__colonnes { display: grid; gap: var(--space-24); margin: 0; }
+.contact__colonnes dd { display: grid; gap: var(--space-8); justify-items: start; margin: var(--space-8) 0 0; }
+.contact__colonnes dt { color: var(--color-text-muted); }
+.contact__reseaux a { display: inline-flex; align-items: center; gap: 4px; text-underline-offset: 4px; }
+.contact__credit { margin: 0; color: var(--color-text-muted); }
+@media (min-width: 768px) { .contact__colonnes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ----- Pages simples (projets, projet, making-of, 404) ----- */
+.page-simple { display: grid; gap: var(--space-16); justify-items: start; max-width: 1200px; margin: 0 auto; padding: calc(var(--barre) + var(--space-48)) var(--marge) var(--space-96); }
+.page-simple > p, .page-simple > ul { max-width: var(--mesure); margin: 0; }
+.page-simple__titre { margin: var(--space-16) 0 0; font-size: var(--fs-h1); line-height: var(--lh-h1); letter-spacing: var(--ls-h1); font-weight: var(--fw-titre); }
+.page-simple__sous-titre { color: var(--color-text-muted); }
+.page-simple h2.etiquette { margin: var(--space-24) 0 0; color: var(--color-text-muted); font-weight: var(--fw-moyen); }
+.page-simple .cartes { width: 100%; }
+
+/* Panneau de perf (développement seulement) */
+.panneau-perf {
+  position: fixed; right: var(--space-12); bottom: var(--space-12); z-index: var(--z-toast);
+  margin: 0; padding: var(--space-8) var(--space-12);
+  font: var(--fw-texte) 11px/1.5 var(--font-mono); font-variant-numeric: tabular-nums;
+  color: var(--color-text); background: color-mix(in srgb, var(--night) 82%, transparent);
+  border: var(--trait) solid var(--color-border); border-radius: var(--radius-sm, 4px);
+  pointer-events: none; white-space: pre;
+}

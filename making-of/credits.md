@@ -32,6 +32,33 @@ Source : Poly Haven ; licence de tous les assets : CC0 1.0 ([polyhaven.com/licen
 
 Les sapins (deux modèles d'étages, et le sapin en volume de l'étape L2), les montagnes, le terrain et la cabane sont modélisés par les scripts de `scripts/scene/` : pas d'asset tiers.
 
+## Phase 04 · Site
+
+### Sons
+
+Téléchargés le 19/12/2026 avec l’accord de Kerem (sources CC0 de Kenney et d’OpenGameArt seulement). Fichiers d’origine hors Git, dans `audio-sources/` ; conversion reproductible par `scripts/sons.mjs` (ffmpeg) vers `public/audio/` en mp3 et ogg : boucles ramenées à −26 LUFS, sons ponctuels à une crête fixe, 300 Ko maximum chacun. Empreinte : 16 premiers caractères du SHA-256 du fichier téléchargé.
+
+| Son | Fichier d’origine | Auteur | Licence | Page | Empreinte |
+|---|---|---|---|---|---|
+| vent (boucle) | `wind woosh loop.ogg` | SketchMan3 | CC0 | [opengameart.org/content/wind-whoosh-loop](https://opengameart.org/content/wind-whoosh-loop) | 0cfdbd3f21ed4496 |
+| feu de cheminée (boucle) | `fire.wav`, « Fireplace Sound loop » | PagDev | CC0 | [opengameart.org/content/fireplace-sound-loop](https://opengameart.org/content/fireplace-sound-loop) | 85ca0cc60d0c037f |
+| clavier (boucle) | `Human Typing/human_vel-005.wav` du « Keyboard Soundpack #1 » (fondus de 30 ms au raccord) | unicaegames | CC0 | [opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes](https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes) | 935eae2fa5c3742e (zip) |
+| porte qui s’ouvre (une fois) | `Audio/doorOpen_2.ogg` du pack « RPG Audio » | Kenney | CC0 | [kenney.nl/assets/rpg-audio](https://kenney.nl/assets/rpg-audio) | 6dbeaf8544da958d (zip) |
+| clic d’interface très doux (une fois) | `Audio/tick_001.ogg` du pack « Interface Sounds » | Kenney | CC0 | [kenney.nl/assets/interface-sounds](https://kenney.nl/assets/interface-sounds) | f2193d072726d675 (zip) |
+
+Écartés pour leur licence : « Wind Loop » (CC-BY 3.0) et « Keyboard Typing » (CC-BY-SA 4.0), sur OpenGameArt. Aucun emplacement vide : les cinq sons du prompt sont fournis.
+
+### Polices, icônes et décodeurs
+
+| Élément | Auteur | Licence | Utilisé pour | Page |
+|---|---|---|---|---|
+| General Sans (fichier variable) | Indian Type Foundry | ITF Free Font License 2.0 (auto-hébergement permis, redistribution interdite) : téléchargée au build par `scripts/polices.mjs`, jamais dans Git | titres et textes | [fontshare.com/fonts/general-sans](https://www.fontshare.com/fonts/general-sans) |
+| Geist Mono (paquet `geist`) | Vercel | SIL Open Font License 1.1 | chiffres, étiquettes, navigation | [github.com/vercel/geist-font](https://github.com/vercel/geist-font) |
+| Icônes Lucide (`lucide-react`) | Lucide Contributors | ISC (les icônes reprises de Feather : MIT) | icônes d’interface, trait de 1,5 px | [lucide.dev/license](https://lucide.dev/license) |
+| Transcodeur Basis Universal (`public/basis/`) | Binomial | Apache 2.0 | textures KTX2 | [github.com/BinomialLLC/basis_universal](https://github.com/BinomialLLC/basis_universal) |
+| Décodeur Draco (`public/draco/`) | Google | Apache 2.0 | configuré, aucun modèle ne l’utilise | [github.com/google/draco](https://github.com/google/draco) |
+| Décodeur meshoptimizer (dans three.js) | Arseny Kapoulkine | MIT | géométries compressées | [github.com/zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) |
+
 ## Génération par IA
 
 | Élément | Outil | Conditions | Mention à publier |

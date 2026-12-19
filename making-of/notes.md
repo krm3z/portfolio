@@ -483,3 +483,68 @@ Une entrée par phase : ce qui a été demandé, ce qui a été refait et pourqu
   - netteté : neige 0,32 en 1K comme en 2K (écart moyen de 0,14 niveau sur 255) ; pierre 1,58 / 1,26 (site validé 1,55 / 1,23) ;
   - deux recuissons, de 5 min 41 s puis 5 min 55 s ; optimisation des deux variantes en 41 s.
 - Où j'en suis : phase 03 terminée, commitée (« phase 03 : scènes 3D ») et poussée. La suite est pour la phase 05 : choix de la variante selon l'appareil, neige de nuit et pistes de réalisme (`etape-m.md`).
+
+## Phase 04 · Base du site et loader (validée le 19/12/2026)
+
+Validée par Kerem le 19/12/2026 : le loader, le passage à la 3D, la navigation, FR/EN, la copie de l'email et le son lui conviennent. Prompts mot pour mot : `prompts/04-base.md`, `04-ajouts.md`, `04-reponses-plan.md`, `04-reponses-rapport.md`, `04-reponses-validation.md`.
+
+- Prévisualisation : https://portfolio-2r7p2xffm-lelon1.vercel.app (protégée par l'authentification Vercel).
+- Décision de Kerem sur Vercel : projet « portfolio » dans l'équipe `lelon1`, son seul espace Vercel (le compte n'a plus d'espace personnel krm3z). Protection des prévisualisations gardée. Dépôt GitHub lié au projet après le commit de validation.
+
+- Étapes 1 à 9 faites : versions, jetons et polices, langues, contenu, interface globale, loader, images de secours, scroll par chapitres, canvas 3D. Puis 10 (passage du loader à la 3D et secours testés), 11 (sécurité, tests, revues), 12 (sons, Vercel, Lighthouse, rapport).
+- Canvas (étape 9) : la scène du site reprend la visionneuse de la phase 03 (matières, lueur × 2/3, chemise × 0,86, lampe, vitre en dégradé, émission 0,18) ; captures `making-of/phase-04/captures/etape09-*`.
+  - Worker KTX2 servi comme fichier (`public/basis/ktx2-worker.js`, écrit par `scripts/copier-decodeurs.mjs`) avec sa propre CSP : le transcodeur appelle `new Function`, et un worker créé depuis un blob hérite de la CSP de la page, qui reste sans 'unsafe-eval'.
+  - Vignettage : formule de la DA (postprocessing, `facteurVignette`) ; le VignetteShader de three.js éclaircissait les nuits (mélange vers un gris).
+  - L'extérieur reste visible depuis l'intérieur, comme dans la visionneuse (la façade vitrée est dans `exterior.glb`).
+  - Écart avec la visionneuse, au centre de l'image (hors vignettage, que la visionneuse n'a pas) : moins de 3 % sur 6 vues sur 7 ; compétences −6,2 % (pose de frappe capturée à un autre instant).
+  - Micro-texte de l'entrée : night sur le brouillard clair, snow à partir de t = 0,85 (mesuré sur les pixels rendus), voile bas jusqu'à 0,4 à l'heure bleue (`src/lib/surface.ts`). Zone la plus faible : autour de 45 % de l'entrée, 3,8:1 mesuré (borne basse, lettres lissées) ; à revoir en phase 05.
+  - Mesures : 60 images/s ; 23 à 104 appels de dessin ; 26 Mio de textures (20 Mio en mobile) ; 362 000 triangles au plus.
+  - Poids au premier chargement, cache vide (gzip local) : ordinateur 6,32 Mio bloquants, 10,08 Mio avant l'accueil (dont 8,85 Mio de modèles) ; mobile 5,07 et 7,55 Mio (6,34 Mio de modèles).
+  - Avertissement restant en console : « THREE.Clock » déprécié, créé par React Three Fiber 9.8.2 lui-même (store), sans effet.
+  - Visionneuses portées en R3F : `/dev/scene` (chapitres, progression, caméra libre, `?modeles=mobile`) et `/dev/avatar` (modèles, clips, suivi de la souris).
+- Étape 10 faite : passage du loader à la 3D mesuré (ΔE 2000 de 8,4 à 11,4 entre le fond du loader et la brume rendue) ; voile neige sur le canvas, de la couleur du loader, qui s'efface en 0,9 s : plus grand écart d'une image à la suivante 1,25. Suite Playwright créée (`playwright.config.ts`, `e2e/`, `scripts/servir-capture.mjs`) : mouvement réduit (ordinateur, mobile), sans WebGL, raccord 3D : 5 tests verts. Captures des deux modes de secours : `captures/etape10-secours`, console propre.
+
+- Étape 11 faite : mesure de l'ambre, cinq revues d'agents, corrections, suite de tests renforcée.
+  - Ambre (pixels « ambre » + « teinte » de `design/src/lib/ambre.mjs`) : au-dessus de 5 % sur quatre vues de l'intérieur (compétences mobile 33,3 %, contact 23,5 %, compétences 21,3 %, projets 8,0 %). L'ambre pur reste sous 1,34 % partout ; les autres vues sont sous 3,7 %, les images de secours sous 1,7 %. Le reste, c'est la lumière chaude cuite sur les murs et le bureau, validée en phase 03 (« ambre adouci ») : non modifiée (règle 8), question posée à Kerem.
+  - Revues : code-reviewer, typescript-reviewer, react-reviewer, security-reviewer, e2e-runner (relancés après la limite de quota). Constat critique corrigé : revenir à l'accueil depuis /projets remontait le loader, qui rendait le contenu inerte et bloquait le défilement. Autres corrections : chargement qui reculait à « -1 % » (premier pas de temps négatif, test écrit d'abord), arrêt d'un téléchargement sans données au bout de 20 s, navigation qui s'arrêtait sur « apropos », menu mobile qui rend le focus, libellés du son et de la pause, en-tête HSTS sans preload, garde contre `NEXT_PUBLIC_OUTILS_CAPTURE` sur Vercel.
+  - JavaScript initial : 310,7 Ko gzip au premier relevé ; Motion chargé à part (`LazyMotion`), polyfills `noModule` exclus de la mesure : 242,8 Ko sur / et /en, 228,4 Ko sur /projets (`npm run budget:js`).
+  - axe : 12 sur 12 après deux corrections (liens des preuves soulignés en permanence, libellé du bouton de langue qui commence par le texte visible).
+  - Tests : un contrôle commun à tous les tests Playwright fait échouer toute violation de CSP, erreur de page ou erreur de console ; forme du contenu vérifiée par Vitest (slugs, statuts, liens, étapes du parcours).
+- Étape 12 faite : sons, Vercel, Lighthouse.
+  - Sons : les cinq du prompt, tous CC0 (Kenney et OpenGameArt, détail dans `credits.md`), aucun emplacement vide. Conversion par `scripts/sons.mjs` : boucles à −26 LUFS, porte et clic à une crête fixe (clic à −20 dBFS, « très doux »). Poids mp3 / ogg : vent 71 / 57 Kio, feu 229 / 253, clavier 59 / 77, porte 17 / 17, clic 1 / 4. Sources hors Git (`audio-sources/`).
+  - Vercel : `.vercelignore` en liste blanche ; `scripts/verifier-envoi-vercel.mjs` liste l'envoi (203 fichiers, 18,42 Mio, aucun fichier privé). Build réussi sur une copie qui ne contient que ces fichiers : décodeurs et General Sans produits sur place.
+  - Lighthouse 13.9.1 (Chrome headless, `next start` local) : trois défauts trouvés et corrigés.
+    - CLS de 1 sur l'accueil. Le script d'état initial (`<Script beforeInteractive>`) ne s'exécutait que vers 110 ms, après la lecture du body : l'entrée était d'abord mise en page « sans JS » (100svh), puis passait à 600vh. Script déplacé dans `<head>` : CLS 0,0001. Test de non-régression ajouté.
+    - Erreur de console : `/favicon.ico` en 404. Icône SVG provisoire ajoutée (monogramme KU, snow sur night), à finaliser en phase 11.
+    - hreflang en URL relative : `metadataBase` ajoutée (domaine de production Vercel, sinon localhost). En vérifiant, un autre défaut : posés dans le layout, les hreflang faisaient désigner l'accueil par toutes les pages. Ils sont maintenant calculés par page, avec l'adresse canonique (`src/lib/adresses.ts`, testé).
+  - Limite d'erreur autour de la scène 3D (`LimiteErreur3d`, testée) : une erreur pendant le rendu de la scène retire la 3D et passe aux images fixes. Sans elle, Next aurait remplacé toute la page par son écran d'erreur (pas de `error.tsx`).
+  - Après corrections (performance · accessibilité · bonnes pratiques · SEO) : accueil ordinateur 94 · 100 · 100 · 63 (LCP 0,25 s, TBT 196 ms) ; accueil mobile 74 · 100 · 100 · 63 (LCP 0,91 s, TBT 1 550 ms) ; /projets ordinateur 100, mobile 97 ; /en ordinateur 90. SEO limité par le `noindex` voulu sur les prévisualisations. Résumé : `phase-04/lighthouse/resume.json` (rapports HTML en local, hors Git).
+  - TBT mobile : l'analyse de three.js (885 Ko) et des chargeurs glTF et KTX2 (435 Ko) pendant le loader, plus longue tâche 623 ms sous ralentissement × 4. À découper en phase 05 ou 11 (performance-optimizer).
+- Réponses de Kerem au rapport (19/12/2026) : la règle des 5 % vise l'ambre pur (interface, accents), pas les surfaces éclairées par le feu et la lampe ; pas de désaturation de la cuisson, jugement à l'œil à l'étalonnage de la phase 05. Clé `navigation.chapitres` gardée. Icône provisoire gardée jusqu'à la phase 11.
+- Mise en ligne de test :
+  - Le compte Vercel de Kerem n'a plus d'espace personnel : `--scope krm3z` est refusé. Sur décision de Kerem, le projet `portfolio` est dans l'équipe `lelon1`, sans dépôt Git lié. Il a été créé par l'API, avec Next.js comme framework, puis déployé avec `VERCEL_ORG_ID` et `VERCEL_PROJECT_ID`, sans dossier `.vercel`.
+  - Le premier déploiement d'un projet part en production chez Vercel, même sans `--prod`. La prévisualisation vient donc d'un second déploiement.
+  - Défaut trouvé : la barre d'outils que Vercel injecte sur les prévisualisations est bloquée par la CSP, ce qui fait une erreur de console. Décision de Kerem : la désactiver dans les réglages du projet (liste ci-dessous).
+  - Tests sur la prévisualisation : 41 réussis, 4 sautés. Les 6 échecs viennent de `window.__portfolio`, absent hors capture, comme voulu. Le parcours complet passe sur ordinateur et sur mobile.
+  - Lighthouse : accueil 90 sur ordinateur et 72 sur mobile, /projets 100 et 99, accessibilité 100 partout. Résumé : `phase-04/lighthouse/resume-apercu.json`.
+- Choix techniques notés en cours de phase :
+  - `cacheComponents` non activé ; une seule police General Sans variable pour les graisses 400 à 600.
+  - Post-traitement par les modules de `three/addons` (RenderPass, lueur, SMAA, vignettage de la DA, OutputPass).
+  - Densité de pixels maximale : 1,75 sur ordinateur, 1,5 sur mobile, 1,25 au palier moyen, 1 au palier bas.
+  - En mouvement réduit, pas de 3D : les images fixes de secours, et le curseur suit sans retard.
+  - Menu des chapitres sous 1 024 px. Fichiers de déclaration `.d.mts` à côté des modules de `dev/`, laissés inchangés.
+  - Chemise : le facteur 0,86 n'est appliqué que dans le shader du site, pas dans les rendus Cycles de secours (Cycles est la référence).
+  - `npm audit` : 4 vulnérabilités modérées, toutes dans l'outil de développement `@gltf-transform/cli` (glob, minimatch) ; aucune dans les dépendances du site.
+- Chiffres de la phase : Vitest 165 tests ; Playwright 47 réussis, 4 sautés volontairement sur mobile (email de la barre, lien d'évitement, décodage des sons, état initial : vérifiés une fois sur ordinateur). Captures finales : `phase-04/captures/final/` (15 points, deux écrans, planches), hors Git comme toutes les captures brutes ; sélection avant, intermédiaire et après en WebP dans `phase-04/selection/` (18 images, 0,63 Mio). Rapport de livraison : `phase-04/rapport.md`. Poids au premier chargement de l'accueil, mesuré par Lighthouse : 10,1 Mio sur ordinateur, 7,6 Mio sur mobile.
+
+### À traiter en phase 05
+
+Constaté par Kerem sur la prévisualisation (19/12/2026) :
+- Écran du PC (COMPÉTENCES) surexposé : surface laiteuse, halo qui mange le graphique. Baisser sa luminosité d'environ la moitié, la rapprocher du rendu Blender (0,108 contre 0,34 sur le site), rendre les barres du graphique plus claires que le fond, puis régler le bloom à l'œil en comparant avec Blender.
+- Anticrénelage (SMAA) : bords dentelés visibles sur la cheminée, les lunettes et la tête de l'avatar.
+- Fenêtre de la cabane vue de près à l'arrivée : plaque orange plate, sans rien de l'intérieur. Prévoir des reflets et des indices de l'intérieur.
+- Abat-jour de la lampe : orange uni, sans volume.
+- Caméra de COMPÉTENCES inclinée sur la cheminée : vérifier si c'est voulu.
+- Texte de l'accueil collé au monogramme KU : à régler avec les sections (phases 06 à 10).
+- TBT mobile de l'accueil (1,55 s) : analyse de three.js pendant le loader.
+- Barre d'outils Vercel (vercel.live) bloquée par la CSP sur les prévisualisations : à désactiver dans les réglages du projet.

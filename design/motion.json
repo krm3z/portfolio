@@ -163,7 +163,7 @@
     },
     "defilementLoader": {
       "terme": "Marquee", "frequence": "boucle", "but": "occuper le chargement avec le nom et le métier",
-      "proprietes": ["transform"], "vitesse": "60 px par seconde", "courbe": "lineaire",
+      "proprietes": ["transform"], "cycle": 18000, "piste": "texte dupliqué, translateX de 0 à -50 % par tour", "courbe": "lineaire", "note": "boucle de 18 s (prompt de la phase 04, validé par Kerem le 18/12/2026 ; avant : 60 px par seconde)",
       "pause": "bouton pause, onglet caché",
       "accessibilite": "texte complet lu une fois ; la bande animée est masquée aux lecteurs d'écran",
       "reduit": { "boucle": false, "note": "texte fixe" }

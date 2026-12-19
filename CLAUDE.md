@@ -11,12 +11,13 @@ Les sections B à G ci-dessous sont recopiées intégralement depuis `prompts/00
 4. [Décisions validées en phase 02](#décisions-validées-en-phase-02)
 5. [Décisions validées en phase 03](#décisions-validées-en-phase-03)
 6. [Repères du dépôt](#repères-du-dépôt)
-7. [B. Le projet](#b-le-projet)
-8. [C. Les deux références, décrites plan par plan](#c-les-deux-références-décrites-plan-par-plan)
-9. [D. Direction artistique (obligatoire)](#d-direction-artistique-obligatoire)
-10. [E. Plan du site et chapitres (ordre réel d'affichage)](#e-plan-du-site-et-chapitres-ordre-réel-daffichage)
-11. [F. Contenu (source unique)](#f-contenu-source-unique)
-12. [G. Technique, conventions, budgets, skills et règles de travail](#g-technique-conventions-budgets-skills-et-règles-de-travail)
+7. [Versions](#versions)
+8. [B. Le projet](#b-le-projet)
+9. [C. Les deux références, décrites plan par plan](#c-les-deux-références-décrites-plan-par-plan)
+10. [D. Direction artistique (obligatoire)](#d-direction-artistique-obligatoire)
+11. [E. Plan du site et chapitres (ordre réel d'affichage)](#e-plan-du-site-et-chapitres-ordre-réel-daffichage)
+12. [F. Contenu (source unique)](#f-contenu-source-unique)
+13. [G. Technique, conventions, budgets, skills et règles de travail](#g-technique-conventions-budgets-skills-et-règles-de-travail)
 
 ## Phases et statuts
 
@@ -28,7 +29,7 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 | 01 | Direction artistique | validée (08/11/2026) | prompts/01-direction-artistique.md · prompts/01-reponses-plan.md · prompts/01-reponses-validation.md |
 | 02 | Avatar | validée (27/11/2026) | prompts/02-avatar.md · prompts/02-consignes-prealables.md · prompts/02-reponses-plan.md · prompts/02-etape-f.md · prompts/02-reponses-validation.md (et les autres prompts/02-*.md) |
 | 03 | Scènes 3D Blender | validée (18/12/2026) | prompts/03-scene.md · prompts/03-consignes-prealables.md · prompts/03-reponses-plan.md · prompts/03-reponses-etape-l2.md (et les autres prompts/03-*.md) |
-| 04 | Base du site et loader | à faire | |
+| 04 | Base du site et loader | validée (19/12/2026) | prompts/04-base.md · prompts/04-ajouts.md · prompts/04-reponses-plan.md · prompts/04-reponses-rapport.md · prompts/04-reponses-validation.md |
 | 05 | Entrée cinématique | à faire | |
 | 06 | Accueil et À propos | à faire | |
 | 07 | Compétences au bureau | à faire | |
@@ -103,6 +104,37 @@ Statuts possibles : à faire · en cours · validée. Mis à jour à la fin de c
 - `references/photos/` : photos de Kerem. Ne jamais modifier. `references/stylise/` : planches stylisées déposées par Kerem (avatar, extérieur, intérieur, manteau). Ne jamais modifier.
 - `.claude/` : skills, agents, commandes, règles ECC copiés depuis github.com/krm3z/Lelon (282 skills, 71 agents, 98 commandes au 07/11/2026). Règles ECC : `.claude/rules/ecc/` garde common, python, react, typescript, web. Skills du compte : site-3d-immersif, mentor-data, dataviz, deep-research, etc.
 - Environnement : Windows 11, PowerShell. Node 26, npm 11, git 2.56, gh 2.103 connecté au compte krm3z. Dossier du projet : `C:\dev\portfolio`. Blender 5.2.3 LTS (addon MCP 0.5.0). Python 3.14 par la commande `py` (dans Git Bash, `python` pointe vers le raccourci du Microsoft Store) ; uv 0.13. Outils de la phase 02 : `.venv/` à la racine (hors Git ; rembg, Pillow, numpy ; versions dans `scripts/avatar/requirements.txt`) ; `@gltf-transform/cli` 4.5.1 et `sharp` 0.35.5 (dépendances de développement).
+
+## Versions
+
+Versions exactes installées en phase 04 (vérifiées avec `npm view` le 18/12/2026 ; `package.json` sans ^ ni ~).
+
+| Paquet | Version | Note |
+|---|---|---|
+| next | 16.5.3 | App Router, Turbopack ; `cacheComponents` non activé |
+| react, react-dom | 19.3.1 | |
+| typescript | 6.0.3 | strict, `noUncheckedIndexedAccess` |
+| tailwindcss | 4.3.5 | chargé par `@tailwindcss/turbopack` 4.3.5 (loader du gabarit Next 16.5, à la place de `@tailwindcss/postcss`) |
+| three | 0.187.0 | WebGL 2 seulement ; `@types/three` 0.187.0 |
+| @react-three/fiber | 9.8.2 | |
+| @react-three/drei | 10.7.9 | |
+| @react-three/postprocessing | 3.2.2 | postprocessing 6.39.6 |
+| gsap | 3.15.1 | licence « Standard no charge » (gratuite, ScrollTrigger compris) ; @gsap/react 2.1.2 |
+| lenis | 1.3.31 | lerp 0,08 |
+| motion | 15.0.3 | import depuis `motion/react` |
+| zustand | 5.1.0 | |
+| next-intl | 4.17.4 | FR sans préfixe, /en, pas de détection automatique |
+| geist | 1.10.0 | Geist Mono (SIL OFL 1.1) |
+| lucide-react | 1.94.0 | sans logos de marques : GitHub et LinkedIn en SVG locaux |
+| eslint | 10.17.0 | eslint-config-next 16.5.3 |
+| vitest | 5.1.0 | |
+| @playwright/test, playwright | 1.65.0 | |
+| tsx | 4.23.16 | `npm run capture` |
+| @gltf-transform/cli | 4.5.1 | outil des phases 02 et 03 |
+| sharp | 0.35.5 | |
+| ignore | 7.0.18 | ajouté le 19/12/2026 : lecture du `.vercelignore` par `scripts/verifier-envoi-vercel.mjs` |
+
+General Sans : fichier variable officiel de Fontshare, téléchargé au build par `scripts/polices.mjs` (licence ITF FFL 2.0 lue : auto-hébergement permis, redistribution interdite), hors Git ; repli sur la police système si le téléchargement échoue, sans faire échouer le build.
 
 ---
 
